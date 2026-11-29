@@ -53,26 +53,7 @@ export default async function ResearchPage() {
                 href={`/ota/${encodeURIComponent(documentId)}`}
                 style={{ textDecoration: 'none', color: 'inherit' }}
               >
-                <article style={{
-                  borderRadius: 16,
-                  padding: '32px 36px',
-                  border: '1.5px solid var(--border)',
-                  background: 'var(--panel)',
-                  boxShadow: '0 4px 20px rgba(30,78,140,.06)',
-                  transition: 'box-shadow .2s, border-color .2s',
-                  cursor: 'pointer',
-                }}
-                  onMouseEnter={e => {
-                    const el = e.currentTarget as HTMLElement;
-                    el.style.boxShadow = '0 12px 40px rgba(30,78,140,.13)';
-                    el.style.borderColor = 'var(--gold)';
-                  }}
-                  onMouseLeave={e => {
-                    const el = e.currentTarget as HTMLElement;
-                    el.style.boxShadow = '0 4px 20px rgba(30,78,140,.06)';
-                    el.style.borderColor = 'var(--border)';
-                  }}
-                >
+                <article className="research-doc-card">
                   <span style={{
                     fontFamily: 'var(--font-mono)', fontSize: 10,
                     color: 'var(--muted)', letterSpacing: '1.5px',
