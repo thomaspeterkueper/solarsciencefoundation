@@ -26,6 +26,7 @@ Thomas, 29.11.2026: Artikel zu Mondlavaröhren, durchquerbarem Wurmloch, Rekordk
 | `learning/nanokugel-einzelne-gasstoesse.md` | Nanokugel misst einzelne Gasstöße (PRL 2026, Yale) | Studie nicht gelesen |
 | `learning/raumstationen-probleme-loesungen.md` | Vakuum, Luft, Vibration, Wärme; geprüft gegen NASA/NTRS/Presse | teils bestätigt |
 | `learning/station-am-leben-halten.md` | Lernpfad-Entwurf (fünf Schritte) | Entwurf |
+| `learning/ki-in-der-mathematik.md` | KI und Mathematik (Erdős-Probleme, Lean, Provenienz), Pfad „Was ist ein Beweis – und wer prüft ihn?“ | Spiegel-Artikel nicht lesbar; aus anderen Quellen, teils [P] |
 
 ## Gewünschte Änderung
 
