@@ -1,5 +1,5 @@
 import { getPrerequisiteView, getPrerequisites, type PrerequisiteView } from './prerequisites';
-import { getKxfLearningModules } from './kxf';
+import { fetchKxfSnapshot, getKxfLearningModules } from './kxf';
 import { resolveKgId, fetchKgExport } from './api/kg';
 
 export type OtaDocumentView = {
@@ -36,21 +36,39 @@ function toDisplayDocumentId(documentId: string) {
   return documentId.startsWith('DOC:OTA:') ? documentId.slice('DOC:OTA:'.length) : documentId;
 }
 
+/**
+ * Titel aus den KG-Dokumentdatensätzen (records.documents des KXF-Exports).
+ * Passt auf die kanonische ID (DOC:OTA:…) oder auf canonicalId (OTA-…).
+ */
+export function titleFromKxfDocuments(documents: unknown[] | undefined, canonicalId: string): string | null {
+  const displayId = toDisplayDocumentId(canonicalId);
+  for (const item of documents ?? []) {
+    if (!item || typeof item !== 'object') continue;
+    const record = item as { id?: unknown; canonicalId?: unknown; title?: unknown };
+    if (record.id === canonicalId || record.canonicalId === displayId) {
+      return asString(record.title);
+    }
+  }
+  return null;
+}
+
 function fallbackTitle(documentId: string) {
   return toDisplayDocumentId(documentId).replace(/-/g, ' ');
 }
 
 export async function getOtaDocumentView(documentId: string): Promise<OtaDocumentView> {
   const canonicalId = toCanonicalOtaId(documentId);
-  const [resolved, prerequisiteView, modules] = await Promise.all([
+  const [resolved, prerequisiteView, modules, kxf] = await Promise.all([
     resolveKgId<ResolvedDocument>(canonicalId),
     getPrerequisiteView(canonicalId),
-    getKxfLearningModules()
+    getKxfLearningModules(),
+    fetchKxfSnapshot()
   ]);
 
   const title = asString(resolved.data?.title)
     ?? asString(resolved.data?.name)
     ?? asString(resolved.data?.label)
+    ?? titleFromKxfDocuments(kxf.data?.records?.documents, canonicalId)
     ?? fallbackTitle(documentId);
 
   const prerequisiteCodes = new Set(prerequisiteView.prerequisites.map((item) => item.code));
