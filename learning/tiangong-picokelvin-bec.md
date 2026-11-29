@@ -1,4 +1,4 @@
-> Authoring-Quelle (kein Lernpfad im Code). Herkunft: noxiagame `tiangong-picokelvin-bec.md`, Stand 29.11.2026, im Auftrag von Thomas direkt in SSF abgelegt. Kanonische KG-Identitäten fehlen noch; Anfrage siehe `external-tasks/open/EXT-NOXIA-SSF-20261129-001-wissensfaelle-und-raumstationen.md`.
+> Authoring-Quelle (kein Lernpfad im Code). Herkunft: noxiagame `docs/ssf-tiangong-picokelvin-bec-learning-path.md`, Stand 29.11.2026, im Auftrag von Thomas direkt in SSF abgelegt. Kanonische KG-Identitäten fehlen noch; Anfrage siehe `external-tasks/open/EXT-NOXIA-SSF-20261129-001-wissensfaelle-und-raumstationen.md`.
 
 # SSF/KG Research Case – Rekord-Kälte: Bose-Einstein-Kondensat auf Tiangong (9,7 Pikokelvin, 2026)
 

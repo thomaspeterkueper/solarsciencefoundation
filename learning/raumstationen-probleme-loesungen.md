@@ -1,4 +1,4 @@
-> Authoring-Quelle (kein Lernpfad im Code). Herkunft: noxiagame `raumstationen-probleme-loesungen.md`, Stand 29.11.2026, im Auftrag von Thomas direkt in SSF abgelegt. Kanonische KG-Identitäten fehlen noch; Anfrage siehe `external-tasks/open/EXT-NOXIA-SSF-20261129-001-wissensfaelle-und-raumstationen.md`.
+> Authoring-Quelle (kein Lernpfad im Code). Herkunft: noxiagame `docs/ssf-raumstationen-probleme-loesungen.md`, Stand 29.11.2026, im Auftrag von Thomas direkt in SSF abgelegt. Kanonische KG-Identitäten fehlen noch; Anfrage siehe `external-tasks/open/EXT-NOXIA-SSF-20261129-001-wissensfaelle-und-raumstationen.md`.
 
 # SSF/KG/NOXIA – Raumstationen: Probleme und Lösungen (Vakuum, Atmosphäre, Vibration, Wärme)
 
