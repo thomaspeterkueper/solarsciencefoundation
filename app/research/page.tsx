@@ -110,6 +110,10 @@ export default async function ResearchPage() {
               </Link>
             ))}
           </div>
+        ) : registeredCount === null ? (
+          <p style={{ color: 'var(--muted)' }}>
+            The Knowledge Graph is currently unreachable, so the document overview can&apos;t be loaded. Please try again later.
+          </p>
         ) : (
           <p style={{ color: 'var(--muted)' }}>
             No document currently has a published prerequisite path — check back soon.
@@ -132,8 +136,10 @@ export default async function ResearchPage() {
             color: 'var(--muted)', fontSize: 15, lineHeight: 1.7,
             maxWidth: '62ch', margin: 0
           }}>
-            {registeredCount} documents are registered in the Knowledge
-            Graph. Most don&apos;t have a published prerequisite path yet —
+            {registeredCount === null
+              ? 'The number of registered documents is not available right now.'
+              : `${registeredCount} documents are registered in the Knowledge Graph.`}{' '}
+            Most don&apos;t have a published prerequisite path yet —
             registering a document and connecting it to what you need to
             know first are two different steps, moving at different speeds.
             This page only shows documents that are genuinely ready to lead

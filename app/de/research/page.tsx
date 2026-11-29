@@ -110,6 +110,10 @@ export default async function ResearchPageDe() {
               </Link>
             ))}
           </div>
+        ) : registeredCount === null ? (
+          <p style={{ color: 'var(--muted)' }}>
+            Der Knowledge Graph ist zurzeit nicht erreichbar, deshalb kann die Dokumentübersicht nicht geladen werden. Bitte versuche es später noch einmal.
+          </p>
         ) : (
           <p style={{ color: 'var(--muted)' }}>
             Für kein Dokument ist aktuell ein Lernpfad veröffentlicht — schau bald wieder vorbei.
@@ -132,7 +136,9 @@ export default async function ResearchPageDe() {
             color: 'var(--muted)', fontSize: 15, lineHeight: 1.7,
             maxWidth: '62ch', margin: 0
           }}>
-            {registeredCount} Dokumente sind im Knowledge Graph registriert.
+            {registeredCount === null
+              ? 'Die Zahl der registrierten Dokumente ist gerade nicht abrufbar.'
+              : `${registeredCount} Dokumente sind im Knowledge Graph registriert.`}{' '}
             Die meisten haben noch keinen veröffentlichten Lernpfad —
             Registrierung und Verknüpfung mit dem nötigen Vorwissen sind
             zwei getrennte Schritte, die unterschiedlich schnell vorangehen.

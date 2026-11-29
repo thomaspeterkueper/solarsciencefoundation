@@ -94,7 +94,8 @@ export type ResearchDocumentSummary = {
 
 export type ResearchOverview = {
   featured: ResearchDocumentSummary[];
-  registeredCount: number;
+  /** Anzahl registrierter Dokumente; null, wenn der Knowledge Graph nicht gelesen werden konnte. */
+  registeredCount: number | null;
 };
 
 type EntityRegistryExport = {
@@ -116,9 +117,9 @@ export async function getResearchOverview(): Promise<ResearchOverview> {
     }))
   );
 
-  const registeredCount = (registry.data?.records ?? []).filter((record) =>
-    record.id.startsWith('DOC:')
-  ).length;
+  const registeredCount = registry.loaded
+    ? (registry.data?.records ?? []).filter((record) => record.id.startsWith('DOC:')).length
+    : null;
 
   return { featured, registeredCount };
 }

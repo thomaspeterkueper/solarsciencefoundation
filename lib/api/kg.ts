@@ -7,6 +7,7 @@
  */
 
 const KG_RAW_BASE = 'https://raw.githubusercontent.com/thomaspeterkueper/kueper-knowledge-graph/main';
+const KG_CONTENTS_BASE = 'https://api.github.com/repos/thomaspeterkueper/kueper-knowledge-graph/contents';
 
 type KgFetchResult<T> = {
   data: T | null;
@@ -32,6 +33,20 @@ export function kgRawExportUrl(exportPath: string) {
   return `${KG_RAW_BASE}${normalisePath(exportPath)}`;
 }
 
+/**
+ * Das KG-Repository ist privat. raw.githubusercontent.com liefert ohne
+ * Zugangsdaten deshalb 404. Ist KUEPER_KG_GITHUB_TOKEN gesetzt (fein
+ * granuliertes Token, nur Lesezugriff "Contents" auf kueper-knowledge-graph),
+ * wird der Export stattdessen über die GitHub-Contents-API abgerufen.
+ */
+export function kgGithubToken() {
+  return process.env.KUEPER_KG_GITHUB_TOKEN?.trim() || null;
+}
+
+export function kgContentsUrl(exportPath: string) {
+  return `${KG_CONTENTS_BASE}${normalisePath(exportPath)}?ref=main`;
+}
+
 function candidateLiveUrls(exportPath: string) {
   const base = kgLiveApiBaseUrl();
   if (!base) return [];
@@ -47,11 +62,14 @@ function candidateLiveUrls(exportPath: string) {
   ];
 }
 
-async function fetchJson<T>(sourceUrl: string): Promise<{ data: T | null; error?: string }> {
+async function fetchJson<T>(
+  sourceUrl: string,
+  headers: Record<string, string> = { accept: 'application/json' }
+): Promise<{ data: T | null; error?: string }> {
   try {
     const response = await fetch(sourceUrl, {
       next: { revalidate: 300 },
-      headers: { accept: 'application/json' }
+      headers
     });
 
     if (!response.ok) {
@@ -79,8 +97,14 @@ async function fetchJson<T>(sourceUrl: string): Promise<{ data: T | null; error?
  */
 export async function fetchKgExport<T>(exportPath: string): Promise<KgFetchResult<T>> {
   const errors: string[] = [];
-  const rawUrl = kgRawExportUrl(exportPath);
-  const raw = await fetchJson<T>(rawUrl);
+  const token = kgGithubToken();
+  const rawUrl = token ? kgContentsUrl(exportPath) : kgRawExportUrl(exportPath);
+  const raw = await fetchJson<T>(
+    rawUrl,
+    token
+      ? { accept: 'application/vnd.github.raw+json', authorization: `Bearer ${token}`, 'x-github-api-version': '2022-11-28' }
+      : undefined
+  );
 
   if (raw.data) {
     return {
