@@ -75,6 +75,7 @@ import HydrogenBondExperiment from './HydrogenBondExperiment';
 import OsmosisExperiment from './OsmosisExperiment';
 import BatteryManagementExperiment from './BatteryManagementExperiment';
 import BatteryFastChargeExperiment from './BatteryFastChargeExperiment';
+import BotanicalNpcKitchenScene from './BotanicalNpcKitchenScene';
 import { GearboxCastingExperiment, GearboxAssemblyExperiment } from './GearboxHousingExperiment';
 import { PressureLeakExperiment, AirlockCycleExperiment, Co2BuildupExperiment, ThermalDriftExperiment, RadiationShelterExperiment, MonitoringTrendExperiment, RedundancyCommonCauseExperiment, MarsStormExperiment, SmeltingFurnaceExperiment, RobotDrillExperiment, CalibrationSeriesExperiment, CollateralFrameExperiment, ArbitrageRouteExperiment, LandValuePaybackExperiment } from './habitat/HabitatModelExperiments';
 
@@ -221,6 +222,7 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:NOX:LAND-VALUE-PAYBACK': { component: LandValuePaybackExperiment, modelType: 'calculator' },
   'EXP:GEHAEUSE-SANDGUSS': { component: GearboxCastingExperiment, modelType: 'visualization', concepts: ['CON:MTL:sand-casting','CON:ENG:design-for-casting'] },
   'EXP:GETRIEBE-MONTAGE': { component: GearboxAssemblyExperiment, modelType: 'visualization', concepts: ['CON:ENG:assembly-sequence','CON:ENG:locating-floating-bearing'] },
+  'EXP:HEALTH:BOTANICAL-NPC': { component: BotanicalNpcKitchenScene, modelType: 'interactive-model' },
 };
 
 export function getExperimentDefinition(id: string | undefined): ExperimentDefinition | undefined { return id ? registry[id] : undefined; }

@@ -35,6 +35,9 @@ Traditionell werden Knoblauch, Ingwer und Zitrone in Hausmitteln verwendet. Die 
 6. **Sicherheitsentscheidung:** die unbelegte Aussage „vier Monate haltbar“ erkennen und zurückweisen.
 7. **Transfer:** Spieler erklärt einem NPC den Unterschied zwischen persönlicher Erfahrung und allgemein belastbarer Wirksamkeit.
 
+## Technische Einbindung (Prototyp)
+Der Prototyp ist als Lernpfad `PATH:SSF:HEALTH-BOTANICAL-0001` in `lib/learningPaths/botanicalHealth.ts` angelegt und über `lib/learningPathRegistry.ts` registriert. Er ist damit über `/learning-paths/PATH:SSF:HEALTH-BOTANICAL-0001` erreichbar. Der Kurztest nutzt den kanonischen Vertrag aus `lib/learningQuiz.ts` (drei Fragen mit je vier Antwortoptionen). Schritt 7 ist als deterministische NPC-Dialogscheibe umgesetzt (`lib/health/botanicalNpc.ts`, `components/learning/BotanicalNpcKitchenScene.tsx`): gleiche Antwort, gleiche Rückmeldung, kein Zufall. `unlocks` bleibt leer; es gibt kein medizinisches oder pharmazeutisches Unlock. Die Schritte 1–6 sind als Beobachtungs-, Erklärungs-, Übungs- und Prüfabschnitte umgesetzt; eine numerische Simulation entfällt bewusst, solange keine belastbaren Messdaten vorliegen.
+
 ## Prüffragen und Akzeptanz
 - Warum ist Allicinbildung kein Nachweis einer klinischen antiviralen Wirkung?
 - Welche Schlussfolgerungen erlaubt ein einzelner Versuch mit 146 Personen nicht?
@@ -63,4 +66,4 @@ Freischaltung nur nach evidenzgerechter Antwort; kein medizinisches oder pharmaz
 - NCCIH, *Garlic: Usefulness and Safety*: https://www.nccih.nih.gov/health/garlic
 - NIH ODS, *Dietary Supplements for Immune Function and Infectious Diseases*: https://ods.od.nih.gov/factsheets/ImmuneFunction-HealthProfessional/
 
-Review: SSF-Fachprüfung + KG-Provenienzabgleich vor Publikation; periodische Aktualisierung. Offen: originale Thieme-Quelle identifizieren; lebensmitteltechnische Quellen für Lagerung ergänzen; Lernrenderer und Fortschritts-API verbinden.
+Review: SSF-Fachprüfung + KG-Provenienzabgleich vor Publikation; periodische Aktualisierung. Offen: originale Thieme-Quelle identifizieren; lebensmitteltechnische Quellen für Lagerung ergänzen.
