@@ -110,10 +110,11 @@ export function learningModulesUrl() {
 
 async function fetchCustomUrl(sourceUrl: string): Promise<KxfSnapshot> {
   try {
-    const response = await fetch(sourceUrl, {
+    const init: RequestInit & { next?: { revalidate?: number } } = {
       next: { revalidate: 300 },
       headers: { accept: 'application/json' }
-    });
+    };
+    const response = await fetch(sourceUrl, init);
     if (!response.ok) {
       return { sourceUrl, sourceType: 'custom-url', loaded: false, error: `HTTP ${response.status}` };
     }

@@ -67,10 +67,11 @@ async function fetchJson<T>(
   headers: Record<string, string> = { accept: 'application/json' }
 ): Promise<{ data: T | null; error?: string }> {
   try {
-    const response = await fetch(sourceUrl, {
+    const init: RequestInit & { next?: { revalidate?: number } } = {
       next: { revalidate: 300 },
       headers
-    });
+    };
+    const response = await fetch(sourceUrl, init);
 
     if (!response.ok) {
       return { data: null, error: `HTTP ${response.status}` };

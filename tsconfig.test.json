@@ -27,6 +27,7 @@
     "lib/learningPaths/**/*.ts",
     "tests/research-watch/**/*.ts",
     "tests/learningQuiz.test.ts",
+    "tests/kgPrerequisites.test.ts",
     "tests/learningPathRegistry.test.ts",
     "tests/noxiaScientificObservation.test.ts",
     "tests/noxiaPrerequisites.test.ts",
