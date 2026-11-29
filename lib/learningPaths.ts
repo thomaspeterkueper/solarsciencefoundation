@@ -91,8 +91,8 @@ export type LearningPath = {
 export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WAVE-SPECTRUM-0001',
-    title: 'Was Schwingungen erzaehlen',
-    subtitle: 'Von der klingenden Kaffeetasse zu Sternspektren: Schwingungsstruktur als Informationstraeger.',
+    title: 'Was Schwingungen erzählen',
+    subtitle: 'Von der klingenden Kaffeetasse zu Sternspektren: Schwingungsstruktur als Informationsträger.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-1101',
     kxfModuleId: 'LRN:SSF:PHY-1101',
@@ -125,17 +125,17 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:KLANG',
         title: 'Klang & Resonanz',
         entryQuestion: 'Warum klingt eine Kaffeetasse anders, je nachdem wie voll sie ist?',
-        takeaway: 'Der Ton einer Kaffeetasse entsteht durch eine stehende Welle in der Luftsaeule ueber dem Wasser. Je mehr Wasser, desto kuerzer die Luftsaeule — desto hoeher der Ton. Dasselbe Prinzip steckt in Orgelpfeifen, Floeten und Stimmgabeln.',
+        takeaway: 'Der Ton einer Kaffeetasse entsteht durch eine stehende Welle in der Luftsäule über dem Wasser. Je mehr Wasser, desto kürzer die Luftsäule — desto höher der Ton. Dasselbe Prinzip steckt in Orgelpfeifen, Flöten und Stimmgabeln.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:LICHT' },
         sections: [
           {
             id: 'OBS:KAFFEETASSE',
             kind: 'observation',
             title: 'Die klingende Tasse',
-            summary: 'Klopf mit einem Loeffel leicht an eine halb gefuellte Kaffeetasse. Dann trink die Haelfte. Klopf nochmal. Der Ton ist jetzt tiefer — obwohl die Tasse schwerer ist, nicht leichter. Warum bestimmt die Fluessigkeit die Tonhoehe, wenn es doch die Tasse ist die schwingt?',
+            summary: 'Klopf mit einem Löffel leicht an eine halb gefüllte Kaffeetasse. Dann trink die Hälfte. Klopf nochmal. Der Ton ist jetzt tiefer — obwohl die Tasse schwerer ist, nicht leichter. Warum bestimmt die Flüssigkeit die Tonhöhe, wenn es doch die Tasse ist die schwingt?',
             image: {
               src: '/images/observations/kaffeetasse-tku.jpg',
-              alt: 'Weisse Porzellanasse mit Goldverzierung, Untertasse und Loeffel auf Holztisch',
+              alt: 'Weiße Porzellanasse mit Goldverzierung, Untertasse und Löffel auf Holztisch',
               credit: 'Thomas Kueper'
             },
             depthPoints: 5
@@ -144,30 +144,30 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:KAFFEETASSE',
             kind: 'experiment',
             title: 'Experiment: Die Tasse als Resonator',
-            summary: 'Verschiebe den Fuelstand-Slider von 0% bis 100%. Hoere wie der Ton steigt je voller die Tasse wird. Veraendere auch Breite und Wanddicke: breitere Tasse klingt tiefer, dickere Waende ebenfalls. Klicke "Ton abspielen" um den echten Ton zu hoeren.',
+            summary: 'Verschiebe den Füllstand-Slider von 0% bis 100%. Höre wie der Ton steigt je voller die Tasse wird. Verändere auch Breite und Wanddicke: breitere Tasse klingt tiefer, dickere Wände ebenfalls. Klicke "Ton abspielen" um den echten Ton zu hören.',
             interactive: true,
             depthPoints: 8
           },
           {
             id: 'QUIZ:KLANG',
             kind: 'quiz',
-            title: 'Quiz: Resonanz und Luftsaeule',
-            summary: 'Warum klingt eine volle Tasse hoeher als eine leere? Was passiert wenn man Wasser einfriert — klingt sie dann anders? Was hat eine Tasse mit einer Orgelpfeife gemeinsam?',
+            title: 'Quiz: Resonanz und Luftsäule',
+            summary: 'Warum klingt eine volle Tasse höher als eine leere? Was passiert wenn man Wasser einfriert — klingt sie dann anders? Was hat eine Tasse mit einer Orgelpfeife gemeinsam?',
             depthPoints: 12
           }
         ]
       },
       {
         id: 'UNIT:LICHT',
-        title: 'Licht als Informationstraeger',
-        entryQuestion: 'Was erzaehlt uns Licht — ueber Dinge, die wir nie beruehren werden?',
+        title: 'Licht als Informationsträger',
+        entryQuestion: 'Was erzählt uns Licht — über Dinge, die wir nie berühren werden?',
         takeaway: 'Licht ist eine Welle: Es beugt sich an Spalten und Gittern und lässt sich in Farben zerlegen. Jede Farbe hat eigene Wellenlänge, Frequenz und Energie (c = λ · f, E = h · f). Jedes Element absorbiert und sendet charakteristische Linien, wie die Fraunhofer-Linien im Sonnenspektrum zeigen, und der Doppler-Effekt verschiebt sie je nach Bewegung der Quelle. So verrät Licht Zusammensetzung, Temperatur und Bewegung ferner Objekte.',
         sections: [
           {
             id: 'OBS:JALOUSIE',
             kind: 'observation',
             title: 'Beobachtung: Licht durch Jalousienritze',
-            summary: 'Beugung und Farbsaeume an Lichtstreifen — Licht verhaelt sich wie eine Welle.',
+            summary: 'Beugung und Farbsäume an Lichtstreifen — Licht verhält sich wie eine Welle.',
             image: {
               src: '/images/observations/rolladen-tku.jpg',
               alt: 'Rolladen-Lamellen mit Lichtstreifen — sichtbare Spektren durch Beugung und Dispersion',
@@ -179,7 +179,7 @@ export const learningPaths: LearningPath[] = [
             id: 'OBS:CD-SPEKTRUM',
             kind: 'observation',
             title: 'Beobachtung: CD im Sonnenlicht',
-            summary: 'Eine CD zerlegt weisses Sonnenlicht in alle Farben des Spektrums — nicht durch Brechung wie ein Prisma, sondern durch Interferenz an den winzigen Rillen des Beugungsgitters.',
+            summary: 'Eine CD zerlegt weißes Sonnenlicht in alle Farben des Spektrums — nicht durch Brechung wie ein Prisma, sondern durch Interferenz an den winzigen Rillen des Beugungsgitters.',
             image: {
               src: '/images/observations/cd-spektrum-tku.jpg',
               alt: 'CD an einer Hauswand im Sonnenlicht — das gesamte sichtbare Spektrum als Interferenzmuster sichtbar',
@@ -192,7 +192,7 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:LICHTSPEKTRUM',
             kind: 'experiment',
             title: 'Experiment 3: Licht als Frequenz',
-            summary: 'Wellenlaengen-Slider 380–700 nm mit Farbe, Frequenz (THz) und Energie (eV) live. Fraunhofer-Linien annotiert.',
+            summary: 'Wellenlängen-Slider 380–700 nm mit Farbe, Frequenz (THz) und Energie (eV) live. Fraunhofer-Linien annotiert.',
             interactive: true,
             depthPoints: 4
           },
@@ -206,15 +206,15 @@ export const learningPaths: LearningPath[] = [
           {
             id: 'OBS:DOPPLER-AUTO',
             kind: 'observation',
-            title: 'Beobachtung: Doppler-Effekt im Strassenverkehr',
-            summary: 'Ton eines Autos: hoeher beim Naeherkommen, tiefer beim Entfernen. Bei Licht: blau/rot statt hoeher/tiefer.',
+            title: 'Beobachtung: Doppler-Effekt im Straßenverkehr',
+            summary: 'Ton eines Autos: höher beim Näherkommen, tiefer beim Entfernen. Bei Licht: blau/rot statt höher/tiefer.',
             depthPoints: 3
           },
           {
             id: 'BRANCH:LICHTPHYSIK',
             kind: 'branch',
             title: 'Seitenast: Licht physikalisch',
-            summary: 'c = lambda mal f, E = h mal f, Wien-Gesetz: Farbe als Thermometer fuer Sterntemperatur.',
+            summary: 'c = lambda mal f, E = h mal f, Wien-Gesetz: Farbe als Thermometer für Sterntemperatur.',
             optional: true,
             depthPoints: 10
           },
@@ -232,7 +232,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-SKY-0001',
     title: 'Warum ist der Himmel blau',
-    subtitle: 'Von Rayleigh-Streuung zu Sonnenuntergaengen und Mondfinsternissen — dasselbe Prinzip, zwei Perspektiven.',
+    subtitle: 'Von Rayleigh-Streuung zu Sonnenuntergängen und Mondfinsternissen — dasselbe Prinzip, zwei Perspektiven.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-1103',
     kxfModuleId: 'LRN:SSF:PHY-1103',
@@ -240,33 +240,33 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['Prerequisite link to PATH:SSF:PHY-WAVE-SPECTRUM-0001', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
-      ssf: ['Rayleigh-Experiment (lambda^-4 live)', 'Atmosphaeren-Weglaengen-Slider', 'Seitenast Mie-Streuung']
+      ssf: ['Rayleigh-Experiment (lambda^-4 live)', 'Atmosphären-Weglängen-Slider', 'Seitenast Mie-Streuung']
     },
     unlocks: ['SENSOR:ATMOSPHERE', 'NAV:ORBITAL'],
     units: [
       {
         id: 'UNIT:HIMMEL-BLAU',
         title: 'Warum blau?',
-        entryQuestion: 'Warum ist der Himmel blau — obwohl das Sonnenlicht weiss ist?',
+        entryQuestion: 'Warum ist der Himmel blau — obwohl das Sonnenlicht weiß ist?',
         takeaway: 'Blaues Licht wird von Luftmolekülen ~6× stärker gestreut als rotes — deshalb kommt es von überall, und der Himmel erscheint blau.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:UNTERGANG-ROT' },
         sections: [
-          { id: 'OBS:HIMMEL', kind: 'observation', title: 'Beobachtung: Der blaue Himmel', summary: 'Schau in den Himmel — blau. Die Sonne: weisslich. Dasselbe Licht, zwei Farben. Warum?', depthPoints: 4 },
-          { id: 'EXP:RAYLEIGH', kind: 'experiment', title: 'Experiment: Rayleigh-Streuung', summary: 'Wellenlaengen-Slider: Streuungsintensitaet steigt mit lambda^-4. Balkendiagramm live.', interactive: true, depthPoints: 8 },
-          { id: 'BRANCH:NICHT-VIOLETT', kind: 'branch', title: 'Seitenast: Warum nicht violett?', summary: 'Drei Gruende: Sonnenspektrum, Augenempfindlichkeit, Ozonabsorption.', optional: true, depthPoints: 10 },
+          { id: 'OBS:HIMMEL', kind: 'observation', title: 'Beobachtung: Der blaue Himmel', summary: 'Schau in den Himmel — blau. Die Sonne: weißlich. Dasselbe Licht, zwei Farben. Warum?', depthPoints: 4 },
+          { id: 'EXP:RAYLEIGH', kind: 'experiment', title: 'Experiment: Rayleigh-Streuung', summary: 'Wellenlängen-Slider: Streuungsintensität steigt mit lambda^-4. Balkendiagramm live.', interactive: true, depthPoints: 8 },
+          { id: 'BRANCH:NICHT-VIOLETT', kind: 'branch', title: 'Seitenast: Warum nicht violett?', summary: 'Drei Gründe: Sonnenspektrum, Augenempfindlichkeit, Ozonabsorption.', optional: true, depthPoints: 10 },
           { id: 'QUIZ:HIMMEL-BLAU', kind: 'quiz', title: 'Quiz Rayleigh', summary: 'Warum blau, was ist lambda^-4, warum nicht violett.', depthPoints: 15 }
         ]
       },
       {
         id: 'UNIT:UNTERGANG-ROT',
         title: 'Warum rot beim Untergang?',
-        entryQuestion: 'Warum ist die Sonne beim Untergang rot — obwohl sie mittags weiss ist?',
+        entryQuestion: 'Warum ist die Sonne beim Untergang rot — obwohl sie mittags weiß ist?',
         takeaway: 'Derselbe Mechanismus, längerer Weg — das Blau ist weggefiltert, was bleibt ist Rot. Der blaue Himmel und der rote Untergang sind zwei Seiten derselben Münze.',
         sections: [
-          { id: 'OBS:UNTERGANG', kind: 'observation', title: 'Beobachtung: Sonnenuntergang', summary: 'Dieselbe Sonne, verschiedene Farben — der Weg durch die Atmosphaere entscheidet.', depthPoints: 4 },
+          { id: 'OBS:UNTERGANG', kind: 'observation', title: 'Beobachtung: Sonnenuntergang', summary: 'Dieselbe Sonne, verschiedene Farben — der Weg durch die Atmosphäre entscheidet.', depthPoints: 4 },
           { id: 'EXP:WEGLAENGE', kind: 'experiment', title: 'Experiment: Sonnenwinkel und Farbe', summary: 'Winkel-Slider 2-90 Grad: Wegstrecke und Sonnenfarbe live auf Canvas.', interactive: true, depthPoints: 8 },
-          { id: 'BRANCH:MIE', kind: 'branch', title: 'Seitenast: Mie-Streuung', summary: 'Groessere Partikel (Staub, Asche) streuen anders — Vulkanasche und spektakulaere Untergang.', optional: true, depthPoints: 8 },
-          { id: 'QUIZ:UNTERGANG-ROT', kind: 'quiz', title: 'Quiz Weglaenge', summary: 'Warum laengerer Weg, welche Wellenlaenge bleibt, Mondfinsternis.', depthPoints: 18 }
+          { id: 'BRANCH:MIE', kind: 'branch', title: 'Seitenast: Mie-Streuung', summary: 'Größere Partikel (Staub, Asche) streuen anders — Vulkanasche und spektakuläre Untergang.', optional: true, depthPoints: 8 },
+          { id: 'QUIZ:UNTERGANG-ROT', kind: 'quiz', title: 'Quiz Weglänge', summary: 'Warum längerer Weg, welche Wellenlänge bleibt, Mondfinsternis.', depthPoints: 18 }
         ]
       }
     ]
@@ -282,7 +282,7 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
-      ssf: ['Kugeldichte-Experiment mit Fehler-Balken live', 'Allgemeiner Fehler-Builder (3 Variablen)', 'Seitenast: Gauss vs. lineare Addition']
+      ssf: ['Kugeldichte-Experiment mit Fehler-Balken live', 'Allgemeiner Fehler-Builder (3 Variablen)', 'Seitenast: Gauß vs. lineare Addition']
     },
     unlocks: ['SENSOR:PRECISION', 'ANALYSIS:ERROR'],
     units: [
@@ -294,9 +294,9 @@ export const learningPaths: LearningPath[] = [
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:FEHLER-BUILDER' },
         sections: [
           { id: 'OBS:BACKFEHLER', kind: 'observation', title: 'Beobachtung: Backrezept', summary: 'Waage +-5g, Ofen +-10 Grad — addieren sich diese Fehler einfach?', depthPoints: 3 },
-          { id: 'EXP:KUGELDICHTE', kind: 'experiment', title: 'Experiment: Kugeldichte', summary: 'Slider fuer m, Deltam, r, Deltar — Fehler-Balken zeigen m- und r-Beitrag live. Exponent 3 macht den Unterschied.', interactive: true, depthPoints: 6 },
-          { id: 'BRANCH:BETRAEGE', kind: 'branch', title: 'Seitenast: Warum Betraege?', summary: 'Linearer vs. Gaussscher Fehler — pessimistisch vs. statistisch.', optional: true, depthPoints: 8 },
-          { id: 'QUIZ:FEHLER-1', kind: 'quiz', title: 'Quiz Fehlerfortpflanzung', summary: 'Exponent multipliziert, warum Betraege, welche Groesse verbessern.', depthPoints: 15 }
+          { id: 'EXP:KUGELDICHTE', kind: 'experiment', title: 'Experiment: Kugeldichte', summary: 'Slider für m, Deltam, r, Deltar — Fehler-Balken zeigen m- und r-Beitrag live. Exponent 3 macht den Unterschied.', interactive: true, depthPoints: 6 },
+          { id: 'BRANCH:BETRAEGE', kind: 'branch', title: 'Seitenast: Warum Beträge?', summary: 'Linearer vs. Gaußscher Fehler — pessimistisch vs. statistisch.', optional: true, depthPoints: 8 },
+          { id: 'QUIZ:FEHLER-1', kind: 'quiz', title: 'Quiz Fehlerfortpflanzung', summary: 'Exponent multipliziert, warum Beträge, welche Größe verbessern.', depthPoints: 15 }
         ]
       },
       {
@@ -305,15 +305,15 @@ export const learningPaths: LearningPath[] = [
         entryQuestion: 'Wie findet man den Engpass in jeder Messung?',
         takeaway: 'Den Gesamtfehler bestimmt die Größe mit dem größten Beitrag, also relativer Fehler mal Exponent. Dort lohnt sich eine genauere Messung; Verbesserungen an kleinen Beiträgen ändern das Ergebnis kaum.',
         sections: [
-          { id: 'EXP:BUILDER', kind: 'experiment', title: 'Experiment: Allgemeiner Fehler-Builder', summary: 'Bis zu 3 Groessen, Exponent und relativer Fehler einstellbar — Gesamt-Fehler und dominante Quelle live.', interactive: true, depthPoints: 6 },
-          { id: 'QUIZ:FEHLER-2', kind: 'quiz', title: 'Quiz Fehler-Builder', summary: 'Formel einsetzen, Ausloesche bei Differenzen, n Faktoren mit gleichem Fehler.', depthPoints: 18 }
+          { id: 'EXP:BUILDER', kind: 'experiment', title: 'Experiment: Allgemeiner Fehler-Builder', summary: 'Bis zu 3 Größen, Exponent und relativer Fehler einstellbar — Gesamt-Fehler und dominante Quelle live.', interactive: true, depthPoints: 6 },
+          { id: 'QUIZ:FEHLER-2', kind: 'quiz', title: 'Quiz Fehler-Builder', summary: 'Formel einsetzen, Auslöschung bei Differenzen, n Faktoren mit gleichem Fehler.', depthPoints: 18 }
         ]
       }
     ]
   },
   {
     id: 'PATH:SSF:EL-DIODE-0001',
-    title: 'Warum darf man eine Diode nicht einfach anschliessen',
+    title: 'Warum darf man eine Diode nicht einfach anschließen',
     subtitle: 'Kennlinie, Schleusenspannung, Lastgerade — warum der Arbeitspunkt alles entscheidet.',
     status: 'prototype',
     sourceModuleId: 'SSF-EL-1101',
@@ -329,11 +329,11 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KENNLINIE',
         title: 'Kennlinie & Schleusenspannung',
-        entryQuestion: 'Was passiert wenn man eine Diode direkt an eine Batterie haengt?',
+        entryQuestion: 'Was passiert wenn man eine Diode direkt an eine Batterie hängt?',
         takeaway: 'Eine Diode leitet in Durchlassrichtung erst oberhalb der Schleusenspannung (Silizium etwa 0,7 V, LED etwa 1,8 bis 3 V) und steigt dann steil an. Ohne Vorwiderstand würde der Strom sie zerstören, deshalb gehört immer eine Strombegrenzung davor.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:ARBEITSPUNKT' },
         sections: [
-          { id: 'OBS:DIODE-ALLTAG', kind: 'observation', title: 'Beobachtung: Dioden im Alltag', summary: 'Fernbedienung, Ladegeraet, LED — ueberall Dioden. Direktes Anschliessen zerstoert sie.', depthPoints: 3 },
+          { id: 'OBS:DIODE-ALLTAG', kind: 'observation', title: 'Beobachtung: Dioden im Alltag', summary: 'Fernbedienung, Ladegerät, LED — überall Dioden. Direktes Anschließen zerstört sie.', depthPoints: 3 },
           { id: 'EXP:KENNLINIE', kind: 'experiment', title: 'Experiment: Diodenkennlinie', summary: 'Us und rD als Slider — Kennlinie zeichnet sich live. Dioden-Typ-Erkennung (Ge, Si, Schottky, LED).', interactive: true, depthPoints: 6 },
           { id: 'QUIZ:KENNLINIE', kind: 'quiz', title: 'Quiz Kennlinie', summary: 'Warum kein Direktanschluss, was ist Us, was bedeutet 1/rD.', depthPoints: 15 }
         ]
@@ -341,19 +341,19 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:ARBEITSPUNKT',
         title: 'Arbeitspunkt & Lastgerade',
-        entryQuestion: 'Wo arbeitet die Diode wirklich — und was aendert ein Parallelwiderstand?',
+        entryQuestion: 'Wo arbeitet die Diode wirklich — und was ändert ein Parallelwiderstand?',
         takeaway: 'Der Arbeitspunkt liegt dort, wo Kennlinie und Lastgerade der Schaltung sich schneiden. Quellspannung und Vorwiderstand verschieben die Lastgerade, ein Parallelwiderstand verändert die Stromverteilung. Das einfache Schleusenmodell mit konstantem UD hat Grenzen und muss gegen die Kennlinie geprüft werden.',
         sections: [
-          { id: 'EXP:ARBEITSPUNKT', kind: 'experiment', title: 'Experiment: Lastgerade & Arbeitspunkt', summary: 'Uq, Rv, Rp Slider — Lastgerade und Kennlinie, AP als goldener Punkt live. Alle Stroeme berechnet.', interactive: true, depthPoints: 7 },
-          { id: 'BRANCH:MODELL', kind: 'branch', title: 'Seitenast: Warum bleibt UD bei US?', summary: 'Konsistenzpruefung des Schleusenmodells — wann es bricht.', optional: true, depthPoints: 8 },
-          { id: 'QUIZ:ARBEITSPUNKT', kind: 'quiz', title: 'Quiz Arbeitspunkt', summary: 'Was ist AP, was aendert Rp, wie berechnet man Lastgerade.', depthPoints: 18 }
+          { id: 'EXP:ARBEITSPUNKT', kind: 'experiment', title: 'Experiment: Lastgerade & Arbeitspunkt', summary: 'Uq, Rv, Rp Slider — Lastgerade und Kennlinie, AP als goldener Punkt live. Alle Ströme berechnet.', interactive: true, depthPoints: 7 },
+          { id: 'BRANCH:MODELL', kind: 'branch', title: 'Seitenast: Warum bleibt UD bei US?', summary: 'Konsistenzprüfung des Schleusenmodells — wann es bricht.', optional: true, depthPoints: 8 },
+          { id: 'QUIZ:ARBEITSPUNKT', kind: 'quiz', title: 'Quiz Arbeitspunkt', summary: 'Was ist AP, was ändert Rp, wie berechnet man Lastgerade.', depthPoints: 18 }
         ]
       }
     ]
   },
   {
     id: 'PATH:SSF:MAT-SERIES-0001',
-    title: 'Wann hoert eine unendliche Summe auf zu wachsen',
+    title: 'Wann hört eine unendliche Summe auf zu wachsen',
     subtitle: 'Von Zenons Paradoxon zur Fourier-Synthese: Konvergenz, Reihen und der Klang der Mathematik.',
     status: 'prototype',
     sourceModuleId: 'SSF-MAT-1102',
@@ -362,14 +362,14 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
-      ssf: ['Geometrische Reihe: q-Slider Partialsummen live', 'Fourier-Synthesizer (Saegezahn/Rechteck/Dreieck, N=1..20, Web Audio)', 'Seitenast Taylor-Approximation sin(x)']
+      ssf: ['Geometrische Reihe: q-Slider Partialsummen live', 'Fourier-Synthesizer (Sägezahn/Rechteck/Dreieck, N=1..20, Web Audio)', 'Seitenast Taylor-Approximation sin(x)']
     },
     unlocks: ['SIGNAL:FOURIER', 'SENSOR:WAVE'],
     units: [
       {
         id: 'UNIT:GEOM-REIHE',
         title: 'Geometrische Reihe',
-        entryQuestion: 'Wenn du immer die Haelfte der verbleibenden Strecke gehst — kommst du je an?',
+        entryQuestion: 'Wenn du immer die Hälfte der verbleibenden Strecke gehst — kommst du je an?',
         takeaway: 'Eine geometrische Reihe mit |q| < 1 hat trotz unendlich vieler Summanden die endliche Summe 1 / (1 − q). Deshalb erreicht man im Zenon-Paradoxon das Ziel. Bei |q| ≥ 1 divergiert die Reihe.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:FOURIER' },
         sections: [
@@ -386,9 +386,9 @@ export const learningPaths: LearningPath[] = [
         takeaway: 'Jede periodische Schwingung lässt sich als Summe von Sinuswellen aus Grundton und Obertönen darstellen. Mit mehr Obertönen nähern sich Rechteck, Dreieck und Sägezahn immer besser an. Das ist die Grundlage jedes Klangs und jedes additiven Synthesizers.',
         sections: [
           { id: 'OBS:SYNTHESIZER', kind: 'observation', title: 'Beobachtung: Synthesizer & Klang', summary: 'Jeder Klang ist eine Fourier-Reihe. Ein Synthesizer addiert Sinuswellen.', depthPoints: 3 },
-          { id: 'EXP:FOURIER', kind: 'experiment', title: 'Experiment: Fourier-Synthesizer', summary: 'Saegezahn/Rechteck/Dreieck, N=1..20 Obertoene, Web Audio, 3 Canvas-Ansichten.', interactive: true, depthPoints: 8 },
+          { id: 'EXP:FOURIER', kind: 'experiment', title: 'Experiment: Fourier-Synthesizer', summary: 'Sägezahn/Rechteck/Dreieck, N=1..20 Obertöne, Web Audio, 3 Canvas-Ansichten.', interactive: true, depthPoints: 8 },
           { id: 'BRANCH:TAYLOR', kind: 'branch', title: 'Seitenast: Taylor-Approximation', summary: 'sin(x) als Polynom — Polynomgrad-Slider, Approximation live auf dunklem Canvas.', optional: true, depthPoints: 8 },
-          { id: 'QUIZ:FOURIER', kind: 'quiz', title: 'Quiz Fourier', summary: 'Satz von Fourier, N=1 klingt wie Sinus, Gibbs-Phaenomen.', depthPoints: 18 }
+          { id: 'QUIZ:FOURIER', kind: 'quiz', title: 'Quiz Fourier', summary: 'Satz von Fourier, N=1 klingt wie Sinus, Gibbs-Phänomen.', depthPoints: 18 }
         ]
       }
     ]
@@ -396,7 +396,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:MAT-DIFFGEO-0001',
     title: 'Wie beschreibt man eine Kurve die sich dreht',
-    subtitle: 'Polarkurven, Bogenlange und Kruemmung — von Schneckenhaeusen zu Schmiegekreisen.',
+    subtitle: 'Polarkurven, Bogenlange und Krümmung — von Schneckenhäusen zu Schmiegekreisen.',
     status: 'prototype',
     sourceModuleId: 'SSF-MAT-1103',
     kxfModuleId: 'LRN:SSF:MAT-1103',
@@ -415,28 +415,28 @@ export const learningPaths: LearningPath[] = [
         takeaway: 'In Polarkoordinaten beschreibt man eine Kurve durch den Abstand r in Abhängigkeit vom Winkel φ. Spiralen, Kardioiden, Rosen und Lemniskaten werden dadurch einfach, und ein Kreis wie r = 6 cos φ bekommt eine kurze Formel. Polar wählt man bei Drehsymmetrie, kartesisch bei geraden Bewegungen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:BOGENLANGE' },
         sections: [
-          { id: 'OBS:NATUR-SPIRALE', kind: 'observation', title: 'Beobachtung: Spiralen in der Natur', summary: 'Schneckenhaus, Sonnenblume, Weisskohlwirbel — alle folgen Polarkurven.', depthPoints: 4 },
+          { id: 'OBS:NATUR-SPIRALE', kind: 'observation', title: 'Beobachtung: Spiralen in der Natur', summary: 'Schneckenhaus, Sonnenblume, Weißkohlwirbel — alle folgen Polarkurven.', depthPoints: 4 },
           { id: 'EXP:POLARKURVEN', kind: 'experiment', title: 'Experiment: Polarkurven-Plotter', summary: 'Kardioide, Spirale, Rose(3), Lemniskate — phi-Slider zeichnet Kurve schrittweise. Animation-Button.', interactive: true, depthPoints: 6 },
           { id: 'BRANCH:COORDS', kind: 'branch', title: 'Seitenast: Koordinatenwahl', summary: 'Wann Polar, wann kartesisch? Umrechnung r=6cos(phi) zu Kreis.', optional: true, depthPoints: 7 },
-          { id: 'QUIZ:POLAR', kind: 'quiz', title: 'Quiz Polarkurven', summary: 'Spirale geometrisch, Flaechenformel, warum Polar einfacher.', depthPoints: 15 }
+          { id: 'QUIZ:POLAR', kind: 'quiz', title: 'Quiz Polarkurven', summary: 'Spirale geometrisch, Flächenformel, warum Polar einfacher.', depthPoints: 15 }
         ]
       },
       {
         id: 'UNIT:BOGENLANGE',
-        title: 'Bogenlange & Kruemmung',
+        title: 'Bogenlange & Krümmung',
         entryQuestion: 'Wie misst man eine Kurve — und wie stark biegt sie sich?',
         takeaway: 'Die Bogenlänge misst, wie lang eine Kurve ist, die Krümmung κ, wie stark sie sich biegt. Der Schmiegekreis an einem Punkt hat den Krümmungsradius 1 / κ. Ingenieure begrenzen ihn nach unten, etwa bei Bahnkurven.',
         sections: [
-          { id: 'OBS:SCHIENE', kind: 'observation', title: 'Beobachtung: Eisenbahnkurven', summary: 'Kruemmungsradius darf nicht zu klein sein — Ingenieure brauchen kappa an jedem Punkt.', depthPoints: 3 },
+          { id: 'OBS:SCHIENE', kind: 'observation', title: 'Beobachtung: Eisenbahnkurven', summary: 'Krümmungsradius darf nicht zu klein sein — Ingenieure brauchen kappa an jedem Punkt.', depthPoints: 3 },
           { id: 'EXP:SCHMIEGEKREIS', kind: 'experiment', title: 'Experiment: Schmiegekreis live', summary: 'Parabel, Evolvente, Spirale — Punkt-Slider, Schmiegekreis als blauer Kreis live.', interactive: true, depthPoints: 7 },
-          { id: 'QUIZ:KRUEMMUNG', kind: 'quiz', title: 'Quiz Kruemmung', summary: 'Grosser rK bedeutet, Trick bei Evolvente, warum Polar fuer Spirale.', depthPoints: 18 }
+          { id: 'QUIZ:KRUEMMUNG', kind: 'quiz', title: 'Quiz Krümmung', summary: 'Großer rK bedeutet, Trick bei Evolvente, warum Polar für Spirale.', depthPoints: 18 }
         ]
       }
     ]
   },
   {
     id: 'PATH:SSF:MAT-VEC-0001',
-    title: 'Warum greift man eine Tuer am Rand an',
+    title: 'Warum greift man eine Tür am Rand an',
     subtitle: 'Vektoren als Pfeile mit Richtung und Betrag — Skalarprodukt, Winkel, Kreuzprodukt und Drehmoment.',
     status: 'prototype',
     sourceModuleId: 'SSF-MAT-1104',
@@ -456,9 +456,9 @@ export const learningPaths: LearningPath[] = [
         takeaway: 'Ein Vektor hat Betrag und Richtung: 50 km/h nach Norden ist mehr Information als 50 km/h. Vektoren addiert man komponentenweise oder als Diagonale des Parallelogramms, den Betrag berechnet man mit dem Satz des Pythagoras.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:SKALARPRODUKT' },
         sections: [
-          { id: 'OBS:KRAFT-RICHTUNG', kind: 'observation', title: 'Beobachtung: Kraft braucht Richtung', summary: 'Tisch auf Rollen — schraeg druecken bewegt ihn in anderer Richtung als gerade. Eine Zahl reicht nicht.', depthPoints: 3 },
+          { id: 'OBS:KRAFT-RICHTUNG', kind: 'observation', title: 'Beobachtung: Kraft braucht Richtung', summary: 'Tisch auf Rollen — schräg drücken bewegt ihn in anderer Richtung als gerade. Eine Zahl reicht nicht.', depthPoints: 3 },
           { id: 'EXP:VEC-RECHNER', kind: 'experiment', title: 'Experiment: Vektor-Rechner', summary: 'ax, ay, bx, by als Slider — Parallelogramm-Addition live auf Canvas, Betrag berechnet.', interactive: true, depthPoints: 5 },
-          { id: 'QUIZ:VEC-1', kind: 'quiz', title: 'Quiz Vektoren', summary: 'Skalar vs. Vektor, Betrag von (3,4), Kraeftegleichgewicht.', depthPoints: 12 }
+          { id: 'QUIZ:VEC-1', kind: 'quiz', title: 'Quiz Vektoren', summary: 'Skalar vs. Vektor, Betrag von (3,4), Kräftegleichgewicht.', depthPoints: 12 }
         ]
       },
       {
@@ -468,7 +468,7 @@ export const learningPaths: LearningPath[] = [
         takeaway: 'Das Skalarprodukt a · b = |a| · |b| · cos φ misst, wie weit zwei Vektoren in dieselbe Richtung zeigen. Bei 90° ist es null. Deshalb leistet nur die Kraftkomponente in Bewegungsrichtung Arbeit (W = F · s).',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:KREUZPRODUKT' },
         sections: [
-          { id: 'OBS:KOFFER', kind: 'observation', title: 'Beobachtung: Koffer ziehen', summary: 'Schraeger Griff — Winkel zwischen Kraft und Bewegung bestimmt Effizienz. Bei 90 Grad: keine Arbeit.', depthPoints: 3 },
+          { id: 'OBS:KOFFER', kind: 'observation', title: 'Beobachtung: Koffer ziehen', summary: 'Schräger Griff — Winkel zwischen Kraft und Bewegung bestimmt Effizienz. Bei 90 Grad: keine Arbeit.', depthPoints: 3 },
           { id: 'EXP:SKALAR', kind: 'experiment', title: 'Experiment: Skalarprodukt live', summary: 'Winkel-Slider 0-180 Grad: Projektion und Skalarprodukt live. Bei 90 Grad: springt auf 0.', interactive: true, depthPoints: 5 },
           { id: 'BRANCH:STATIK', kind: 'branch', title: 'Seitenast: Statik-Anwendung', summary: 'Arbeit W=F*s, Leistung P=F*v, schiefe Ebene: Hangabtriebskraft als Projektion.', optional: true, depthPoints: 7 },
           { id: 'QUIZ:VEC-2', kind: 'quiz', title: 'Quiz Skalarprodukt', summary: 'Orthogonalit aet, Arbeit senkrechter Kraft, Winkel (3,0)*(0,4).', depthPoints: 15 }
@@ -477,12 +477,12 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KREUZPRODUKT',
         title: 'Kreuzprodukt & Drehmoment',
-        entryQuestion: 'Warum greift man eine Tuer am Rand an — und nicht an der Angel?',
+        entryQuestion: 'Warum greift man eine Tür am Rand an — und nicht an der Angel?',
         takeaway: 'Das Drehmoment M = r × F wächst mit Hebelarm und Kraft und ist am größten, wenn die Kraft senkrecht zum Hebelarm wirkt. An der Angel ist der Hebelarm null, am Türrand maximal. Das Kreuzprodukt steht senkrecht auf beiden Vektoren und ist antikommutativ: a × b = −b × a.',
         sections: [
-          { id: 'OBS:TUER', kind: 'observation', title: 'Beobachtung: Tuer und Schraubenschluessel', summary: 'Angel: kein Drehmoment. Rand: maximales Drehmoment. Laengerer Schluessel: mehr Moment.', depthPoints: 3 },
+          { id: 'OBS:TUER', kind: 'observation', title: 'Beobachtung: Tür und Schraubenschlüssel', summary: 'Angel: kein Drehmoment. Rand: maximales Drehmoment. Längerer Schlüssel: mehr Moment.', depthPoints: 3 },
           { id: 'EXP:DREHMOMENT', kind: 'experiment', title: 'Experiment: Drehmoment M=r×F', summary: 'Hebelarm r, Kraft F, Winkel alpha als Slider — Drehmoment und Effizienz-Balken live.', interactive: true, depthPoints: 6 },
-          { id: 'BRANCH:KREUZPROD', kind: 'branch', title: 'Seitenast: Kreuzprodukt berechnen', summary: 'Determinante 3x3, Sarrus-Regel, Antikommutativitaet a×b = -b×a.', optional: true, depthPoints: 8 },
+          { id: 'BRANCH:KREUZPROD', kind: 'branch', title: 'Seitenast: Kreuzprodukt berechnen', summary: 'Determinante 3x3, Sarrus-Regel, Antikommutativität a×b = -b×a.', optional: true, depthPoints: 8 },
           { id: 'QUIZ:VEC-3', kind: 'quiz', title: 'Quiz Drehmoment', summary: 'Warum kein Moment an Angel, maximales Moment bei 90 Grad, parallele Vektoren.', depthPoints: 18 }
         ]
       }
@@ -490,8 +490,8 @@ export const learningPaths: LearningPath[] = [
   },
   {
     id: 'PATH:SSF:ENG-EDM-0001',
-    title: 'Wie schneidet man Stahl der haerter ist als jedes Werkzeug',
-    subtitle: 'Erodieren: Funken schneiden was Fraesen nicht kann — Draht, Bohr- und Senkerodieren.',
+    title: 'Wie schneidet man Stahl der härter ist als jedes Werkzeug',
+    subtitle: 'Erodieren: Funken schneiden was Fräsen nicht kann — Draht, Bohr- und Senkerodieren.',
     status: 'prototype',
     sourceModuleId: 'SSF-ENG-1101',
     kxfModuleId: 'LRN:SSF:ENG-1101',
@@ -499,20 +499,20 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
-      ssf: ['Funkenentladung: U/I/t_on Slider → Pulsenergie, Krater-Canvas, Schrupp/Schlicht-Vergleich', 'Draht-Schnitt-Simulator: Kontur + Konuswinkel + Fortschritt live', 'Aspektverhaeltnis-Rechner: d/t Slider → Verfahren + Machbarkeit + Vergleich Menschenhaar']
+      ssf: ['Funkenentladung: U/I/t_on Slider → Pulsenergie, Krater-Canvas, Schrupp/Schlicht-Vergleich', 'Draht-Schnitt-Simulator: Kontur + Konuswinkel + Fortschritt live', 'Aspektverhältnis-Rechner: d/t Slider → Verfahren + Machbarkeit + Vergleich Menschenhaar']
     },
     unlocks: ['TOOL:WIRE-EDM', 'TOOL:SINK-EDM', 'PRECISION:MIKRON'],
     units: [
       {
         id: 'UNIT:EDM-GRUNDPRINZIP',
         title: 'Grundprinzip & Funkenentladung',
-        entryQuestion: 'Wie kann ein duenner Messingdraht polykristallinen Diamant schneiden — ohne ihn zu beruehren?',
+        entryQuestion: 'Wie kann ein dünner Messingdraht polykristallinen Diamant schneiden — ohne ihn zu berühren?',
         takeaway: 'Beim Erodieren tragen Funkenentladungen zwischen Elektrode und Werkstück winzige Materialteilchen ab, ohne dass sich beide berühren. Die Härte des Werkstoffs spielt keine Rolle, er muss aber elektrisch leitfähig sein. Die Pulsenergie W = U · I · t bestimmt Abtrag und Oberfläche: viel Energie zum Schruppen, wenig zum Schlichten.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:DRAHTERODIEREN' },
         sections: [
-          { id: 'OBS:PARADOXON', kind: 'observation', title: 'Das Paradoxon', summary: 'Diamant haerter als jedes Werkzeug — und trotzdem formbar. Das Werkzeug beruehrt das Material nicht.', depthPoints: 4 },
+          { id: 'OBS:PARADOXON', kind: 'observation', title: 'Das Paradoxon', summary: 'Diamant härter als jedes Werkzeug — und trotzdem formbar. Das Werkzeug berührt das Material nicht.', depthPoints: 4 },
           { id: 'EXP:FUNKE', kind: 'experiment', title: 'Experiment: Funkenentladung', summary: 'U/I/t_on Slider → Pulsenergie W, Krater-Canvas mit Plasma, Schrupp/Schlicht-Vergleichsbalken.', interactive: true, depthPoints: 6 },
-          { id: 'QUIZ:EDM-1', kind: 'quiz', title: 'Quiz Grundprinzip', summary: 'Womit Abtrag, was bestimmt Ra, welche Materialeigenschaft noetig.', depthPoints: 13 }
+          { id: 'QUIZ:EDM-1', kind: 'quiz', title: 'Quiz Grundprinzip', summary: 'Womit Abtrag, was bestimmt Ra, welche Materialeigenschaft nötig.', depthPoints: 13 }
         ]
       },
       {
@@ -522,10 +522,10 @@ export const learningPaths: LearningPath[] = [
         takeaway: 'Ein dünner, ständig nachlaufender Draht schneidet berührungslos Konturen durch gehärteten Stahl, mit etwa ±0,001 mm Genauigkeit. Weil der Draht das Werkstück ganz durchläuft, sind nur durchgehende Schnitte möglich, Sacklöcher dagegen nicht.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:BOHR-SENK' },
         sections: [
-          { id: 'OBS:BANDSAEGE', kind: 'observation', title: 'Prinzip Drahterodieren', summary: 'Wie eine Bandsaege — aber beruehrungslos, mikrometergenau, durch gehaerteten Stahl.', depthPoints: 3 },
+          { id: 'OBS:BANDSAEGE', kind: 'observation', title: 'Prinzip Drahterodieren', summary: 'Wie eine Bandsäge — aber berührungslos, mikrometergenau, durch gehärteten Stahl.', depthPoints: 3 },
           { id: 'EXP:DRAHT', kind: 'experiment', title: 'Experiment: Draht-Schnitt-Simulator', summary: 'Kontur (Quadrat/Zahnform/Freiform), Drahtdurchmesser, Konuswinkel, Fortschritt — Draufsicht + Querschnitt live.', interactive: true, depthPoints: 6 },
           { id: 'BRANCH:WIRE-DETAIL', kind: 'branch', title: 'Seitenast: Toleranzen und Anwendungen', summary: '+/-0,001 mm Toleranz, Drahtmaterialien, Uhrenindustrie, Turbinenschaufeln.', optional: true, depthPoints: 7 },
-          { id: 'QUIZ:EDM-2', kind: 'quiz', title: 'Quiz Drahterodieren', summary: 'Warum kein Sackloch, was ermoeglicht Konusschnitt, warum duenne Stege moeglich.', depthPoints: 15 }
+          { id: 'QUIZ:EDM-2', kind: 'quiz', title: 'Quiz Drahterodieren', summary: 'Warum kein Sackloch, was ermöglicht Konusschnitt, warum dünne Stege möglich.', depthPoints: 15 }
         ]
       },
       {
@@ -534,9 +534,9 @@ export const learningPaths: LearningPath[] = [
         entryQuestion: 'Wie bohrt man ein Loch das 1000x tiefer als breit ist?',
         takeaway: 'Bohr- und Senkerodieren formen Löcher und Hohlräume mit einer Elektrode, auch bei extremen Verhältnissen von Tiefe zu Durchmesser, etwa 3 mm tief bei 0,003 mm Durchmesser. Elektrodenmaterial und Dielektrikum (Öl oder Wasser) beeinflussen Abtrag und Verschleiß.',
         sections: [
-          { id: 'OBS:WELTREKORD', kind: 'observation', title: 'Weltrekord Aspektverhaeltnis', summary: 'Durchmesser 0,003 mm, Tiefe 3 mm — 20x duenner als ein Menschenhaar, 3 mm tief.', depthPoints: 4 },
-          { id: 'EXP:ASPEKT', kind: 'experiment', title: 'Experiment: Aspektverhaeltnis', summary: 'Durchmesser- und Tiefe-Slider → Verfahrensempfehlung (konv./Tiefbohren/Bohrerodieren/Weltrekord), Querschnitt-Canvas.', interactive: true, depthPoints: 5 },
-          { id: 'BRANCH:SINK-DETAIL', kind: 'branch', title: 'Seitenast: Elektroden und Dielektrikum', summary: 'Kupfer vs. Graphit, Oel vs. Wasser, Elektrodenverschleiss Schrupp/Schlicht.', optional: true, depthPoints: 7 },
+          { id: 'OBS:WELTREKORD', kind: 'observation', title: 'Weltrekord Aspektverhältnis', summary: 'Durchmesser 0,003 mm, Tiefe 3 mm — 20x dünner als ein Menschenhaar, 3 mm tief.', depthPoints: 4 },
+          { id: 'EXP:ASPEKT', kind: 'experiment', title: 'Experiment: Aspektverhältnis', summary: 'Durchmesser- und Tiefe-Slider → Verfahrensempfehlung (konv./Tiefbohren/Bohrerodieren/Weltrekord), Querschnitt-Canvas.', interactive: true, depthPoints: 5 },
+          { id: 'BRANCH:SINK-DETAIL', kind: 'branch', title: 'Seitenast: Elektroden und Dielektrikum', summary: 'Kupfer vs. Graphit, Öl vs. Wasser, Elektrodenverschleiß Schrupp/Schlicht.', optional: true, depthPoints: 7 },
           { id: 'QUIZ:EDM-3', kind: 'quiz', title: 'Quiz Bohr- und Senkerodieren', summary: 'Warum Dielektrikum durch Elektrode, Hauptvorteil Senkerodieren, Schrupp/Schlicht-Elektroden.', depthPoints: 18 }
         ]
       }
@@ -544,8 +544,8 @@ export const learningPaths: LearningPath[] = [
   },
   {
     id: 'PATH:SSF:MAT-LGS-0001',
-    title: 'Wie loest man zwei Bedingungen gleichzeitig',
-    subtitle: 'Lineare Gleichungssysteme — grafisch als Schnittpunkt, systematisch mit Gauss-Elimination.',
+    title: 'Wie löst man zwei Bedingungen gleichzeitig',
+    subtitle: 'Lineare Gleichungssysteme — grafisch als Schnittpunkt, systematisch mit Gauß-Elimination.',
     status: 'prototype',
     sourceModuleId: 'SSF-MAT-1105',
     kxfModuleId: 'LRN:SSF:MAT-1105',
@@ -553,31 +553,31 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['Prerequisite links','Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
-      ssf: ['Grafischer LGS-Solver: 6 Koeffizienten-Slider, zwei Geraden live, Schnittpunkt animiert','Gauss-Elimination: 4-Schritt-Walkthrough mit Zeilenoperationen','Seitenast Cramer-Regel fuer 2x2']
+      ssf: ['Grafischer LGS-Solver: 6 Koeffizienten-Slider, zwei Geraden live, Schnittpunkt animiert','Gauß-Elimination: 4-Schritt-Walkthrough mit Zeilenoperationen','Seitenast Cramer-Regel für 2x2']
     },
     unlocks: ['MATH:LGS','ANALYSIS:MATRIX'],
     units: [
       {
         id: 'UNIT:LGS-GRAFISCH',
         title: 'Grafisch & geometrisch',
-        entryQuestion: 'Zwei Rohre fuellen ein Becken — wie lange braucht jedes allein?',
+        entryQuestion: 'Zwei Rohre füllen ein Becken — wie lange braucht jedes allein?',
         takeaway: 'Zwei Bedingungen brauchen zwei Gleichungen. Grafisch sind es zwei Geraden: Schneiden sie sich, gibt es genau eine Lösung, sind sie parallel keine, sind sie identisch unendlich viele. Die Determinante zeigt, welcher Fall vorliegt.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:GAUSS' },
         sections: [
           { id: 'OBS:ROHRE', kind: 'observation', title: 'Beobachtung: Rohrproblem', summary: 'Eine Unbekannte reicht nicht — zwei Bedingungen brauchen zwei Gleichungen.', depthPoints: 3 },
-          { id: 'EXP:LGS-GRAFISCH', kind: 'experiment', title: 'Experiment: Zwei Geraden', summary: '6 Slider fuer a1,b1,c1,a2,b2,c2 — Schnittpunkt live, Status eindeutig/parallel/identisch, Determinante.', interactive: true, depthPoints: 5 },
-          { id: 'QUIZ:LGS-1', kind: 'quiz', title: 'Quiz: Grafische Loesung', summary: 'Geometrische Bedeutung, Determinante, konkretes 2x2 LGS.', depthPoints: 12 }
+          { id: 'EXP:LGS-GRAFISCH', kind: 'experiment', title: 'Experiment: Zwei Geraden', summary: '6 Slider für a1,b1,c1,a2,b2,c2 — Schnittpunkt live, Status eindeutig/parallel/identisch, Determinante.', interactive: true, depthPoints: 5 },
+          { id: 'QUIZ:LGS-1', kind: 'quiz', title: 'Quiz: Grafische Lösung', summary: 'Geometrische Bedeutung, Determinante, konkretes 2x2 LGS.', depthPoints: 12 }
         ]
       },
       {
         id: 'UNIT:GAUSS',
-        title: 'Gauss-Elimination',
-        entryQuestion: 'Wie loest man drei Gleichungen mit drei Unbekannten — ohne zu raten?',
+        title: 'Gauß-Elimination',
+        entryQuestion: 'Wie löst man drei Gleichungen mit drei Unbekannten — ohne zu raten?',
         takeaway: 'Das Gauß-Verfahren bringt ein Gleichungssystem durch Zeilenumformungen auf Stufenform, aus der man von unten nach oben die Unbekannten bestimmt (Rückwärtseinsetzen). Es funktioniert für beliebig viele Gleichungen, die Cramersche Regel ist nur für kleine Systeme bequem.',
         sections: [
-          { id: 'EXP:GAUSS', kind: 'experiment', title: 'Experiment: Gauss-Elimination animiert', summary: '4-Schritt-Walkthrough: Ausgangsmatrix → Pivot Sp.1 → Pivot Sp.2 → Rueckwaertseinsetzen.', interactive: true, depthPoints: 6 },
-          { id: 'BRANCH:CRAMER', kind: 'branch', title: 'Seitenast: Cramer-Regel', summary: 'x = det(Ax)/det(A), y = det(Ay)/det(A) — elegant fuer 2x2.', optional: true, depthPoints: 7 },
-          { id: 'QUIZ:LGS-2', kind: 'quiz', title: 'Quiz: Gauss', summary: 'Ziel der Gauss-Elimination, erlaubte Operationen, unendlich viele Loesungen.', depthPoints: 15 }
+          { id: 'EXP:GAUSS', kind: 'experiment', title: 'Experiment: Gauß-Elimination animiert', summary: '4-Schritt-Walkthrough: Ausgangsmatrix → Pivot Sp.1 → Pivot Sp.2 → Rückwärtseinsetzen.', interactive: true, depthPoints: 6 },
+          { id: 'BRANCH:CRAMER', kind: 'branch', title: 'Seitenast: Cramer-Regel', summary: 'x = det(Ax)/det(A), y = det(Ay)/det(A) — elegant für 2x2.', optional: true, depthPoints: 7 },
+          { id: 'QUIZ:LGS-2', kind: 'quiz', title: 'Quiz: Gauß', summary: 'Ziel der Gauß-Elimination, erlaubte Operationen, unendlich viele Lösungen.', depthPoints: 15 }
         ]
       }
     ]
@@ -585,7 +585,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:ENG-DMS-0001',
     title: 'Warum kann Stahl brechen',
-    subtitle: 'Von der Waermedehnung zum Dehnungsmessstreifen: Spannung, Dehnung und wie ein DMS aus Widerstandsaenderung Kraft sichtbar macht.',
+    subtitle: 'Von der Wärmedehnung zum Dehnungsmessstreifen: Spannung, Dehnung und wie ein DMS aus Widerstandsänderung Kraft sichtbar macht.',
     status: 'prototype',
     sourceModuleId: 'SSF-ENG-1102',
     kxfModuleId: 'LRN:SSF:ENG-1102',
@@ -595,23 +595,23 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Kapitel 1-8 mit Takeaways',
-        'Experimente: Thermische Dehnung, Hookesches Gesetz, Querkontraktions-Visualisierung, DMS-Bruecke live, Rosetten-Rechner'
+        'Experimente: Thermische Dehnung, Hookesches Gesetz, Querkontraktions-Visualisierung, DMS-Brücke live, Rosetten-Rechner'
       ]
     },
     unlocks: ['SENSOR:STRAIN', 'SENSOR:STRESS', 'CIRCUIT:WHEATSTONE'],
     units: [
       {
         id: 'UNIT:DMS-WAERME',
-        title: 'Warum werden Materialien laenger?',
-        entryQuestion: 'Warum legt man zwischen Schienen-Segmenten Luecken — und warum nur im Sommer?',
-        takeaway: 'Jedes Material dehnt sich bei Waerme aus — der Ausdehnungskoeffizient sagt wie stark. Stahl waechst pro Grad und Meter um 12 Mikrometer.',
+        title: 'Warum werden Materialien länger?',
+        entryQuestion: 'Warum legt man zwischen Schienen-Segmenten Lücken — und warum nur im Sommer?',
+        takeaway: 'Jedes Material dehnt sich bei Wärme aus — der Ausdehnungskoeffizient sagt wie stark. Stahl wächst pro Grad und Meter um 12 Mikrometer.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:DMS-SPANNUNG' },
         sections: [
           {
             id: 'OBS:SCHIENEN',
             kind: 'observation',
-            title: 'Beobachtung: Schienenstoesse im Sommer',
-            summary: 'Eisenbahnschienen haben Dehnungsfugen. Im Sommer schrumpfen sie fast auf null — im Winter klaffen sie offen. Dasselbe Metall, andere Temperatur, andere Laenge. Warum?',
+            title: 'Beobachtung: Schienenstöße im Sommer',
+            summary: 'Eisenbahnschienen haben Dehnungsfugen. Im Sommer schrumpfen sie fast auf null — im Winter klaffen sie offen. Dasselbe Metall, andere Temperatur, andere Länge. Warum?',
             depthPoints: 4
           },
           {
@@ -635,14 +635,14 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:DMS-SPANNUNG',
         title: 'Was ist Spannung?',
         entryQuestion: 'Wenn zwei Kräfte an einem Stab ziehen — was passiert im Inneren des Materials?',
-        takeaway: 'Spannung ist Kraft pro Fläche — nicht die Kraft selbst. Derselbe Zug auf einen dünnen Draht reisst ihn, auf einen dicken kaum spürbar.',
+        takeaway: 'Spannung ist Kraft pro Fläche — nicht die Kraft selbst. Derselbe Zug auf einen dünnen Draht reißt ihn, auf einen dicken kaum spürbar.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:DMS-DEHNUNG' },
         sections: [
           {
             id: 'OBS:ZUG-DRUCK',
             kind: 'observation',
             title: 'Beobachtung: Zugversuch',
-            summary: 'Ein dünner Draht und ein dicker Stab aus demselben Material. Gleiche Kraft — der Draht reisst, der Stab nicht. Der Unterschied liegt nicht in der Kraft, sondern in der Fläche.',
+            summary: 'Ein dünner Draht und ein dicker Stab aus demselben Material. Gleiche Kraft — der Draht reißt, der Stab nicht. Der Unterschied liegt nicht in der Kraft, sondern in der Fläche.',
             depthPoints: 4
           },
           {
@@ -666,7 +666,7 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:DMS-DEHNUNG',
         title: 'Was ist Dehnung?',
         entryQuestion: 'Wenn ein Stab unter Spannung steht — wie sehr verändert er seine Länge?',
-        takeaway: 'Dehnung ist dimensionslos — ein Verhältnis. epsilon = 0,001 bedeutet: ein Meter wird um einen Millimeter länger. Kleine Zahlen, grosse Konsequenzen.',
+        takeaway: 'Dehnung ist dimensionslos — ein Verhältnis. epsilon = 0,001 bedeutet: ein Meter wird um einen Millimeter länger. Kleine Zahlen, große Konsequenzen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:DMS-QUERKONTRAKTION' },
         sections: [
           {
@@ -704,7 +704,7 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:QUERKONTRAKTION',
             kind: 'experiment',
             title: 'Experiment: Querkontraktion und Poisson-Zahl',
-            summary: 'Laengsdehnung-Slider — Querdehnung epsilon_q = -nu * epsilon_l live. Visualisierung: Stabquerschnitt verändert sich. Material-Vergleich mit nu-Werten.',
+            summary: 'Längsdehnung-Slider — Querdehnung epsilon_q = -nu * epsilon_l live. Visualisierung: Stabquerschnitt verändert sich. Material-Vergleich mit nu-Werten.',
             interactive: true,
             depthPoints: 6
           },
@@ -712,7 +712,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DMS-4',
             kind: 'quiz',
             title: 'Quiz: Querkontraktion',
-            summary: 'Was ist nu, warum negatives Vorzeichen, Kork nu ~ 0 warum ideal fuer Flaschenverschluss.',
+            summary: 'Was ist nu, warum negatives Vorzeichen, Kork nu ~ 0 warum ideal für Flaschenverschluss.',
             depthPoints: 12
           }
         ]
@@ -743,7 +743,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DMS-5',
             kind: 'quiz',
             title: 'Quiz: DMS-Prinzip',
-            summary: 'Was ist der k-Faktor, warum Delta-R/R so klein, was heisst Gauge Factor.',
+            summary: 'Was ist der k-Faktor, warum Delta-R/R so klein, was heißt Gauge Factor.',
             depthPoints: 12
           }
         ]
@@ -759,7 +759,7 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:BRUECKE',
             kind: 'experiment',
             title: 'Experiment: Wheatstone-Brücke live',
-            summary: 'Viertel-, Halb- und Vollbruecke waehlbar. Dehnung-Slider — Brueckenspannung Uab live. Temperaturkompensation sichtbar: Viertelbruecke driftet, Halbbruecke stabil.',
+            summary: 'Viertel-, Halb- und Vollbrücke wählbar. Dehnung-Slider — Brückenspannung Uab live. Temperaturkompensation sichtbar: Viertelbrücke driftet, Halbbrücke stabil.',
             interactive: true,
             depthPoints: 8
           },
@@ -767,7 +767,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DMS-6',
             kind: 'quiz',
             title: 'Quiz: Wheatstone-Brücke',
-            summary: 'Warum Bruecke statt direkter Messung, Viertel- vs. Halbbruecke, Temperaturkompensation.',
+            summary: 'Warum Brücke statt direkter Messung, Viertel- vs. Halbbrücke, Temperaturkompensation.',
             depthPoints: 15
           }
         ]
@@ -799,7 +799,7 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:DMS-AUSWERTUNG',
         title: 'Vom Messwert zur Spannung',
-        entryQuestion: 'Du hast eine Brückenspannung von 1,2 mV — wie gross ist die mechanische Spannung im Bauteil?',
+        entryQuestion: 'Du hast eine Brückenspannung von 1,2 mV — wie groß ist die mechanische Spannung im Bauteil?',
         takeaway: 'Der Weg von Uab zu sigma ist eine Kette: Spannung → Dehnung (k-Faktor) → Spannung (E-Modul). Jeder Schritt hat eine Fehlerquelle — deshalb braucht es Kalibrierung.',
         sections: [
           {
@@ -814,7 +814,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DMS-8',
             kind: 'quiz',
             title: 'Quiz: Messkette',
-            summary: 'Vollstaendige Berechnung sigma aus Uab, warum Kalibrierung, typische Fehlerquellen.',
+            summary: 'Vollständige Berechnung sigma aus Uab, warum Kalibrierung, typische Fehlerquellen.',
             depthPoints: 18
           }
         ]
@@ -827,8 +827,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:CHE-REINIGUNG-TENSIDE-0001',
-    title: 'Warum loest Spuelmittel Fett — aber Wasser allein nicht',
-    subtitle: 'Tenside, Mizellen und die Grenze zwischen Wasser und Oel — warum ein Molekuel mit zwei Seiten alles veraendert.',
+    title: 'Warum löst Spülmittel Fett — aber Wasser allein nicht',
+    subtitle: 'Tenside, Mizellen und die Grenze zwischen Wasser und Öl — warum ein Molekül mit zwei Seiten alles verändert.',
     status: 'prototype',
     sourceModuleId: 'SSF-CHE-2001',
     kxfModuleId: 'LRN:SSF:CHE-3001',
@@ -837,9 +837,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Molekuel-Visualisierung: hydrophiler Kopf / hydrophober Schwanz animiert',
+        'Molekül-Visualisierung: hydrophiler Kopf / hydrophober Schwanz animiert',
         'Mizellen-Slider: Konzentration → Mizellen-Bildung live',
-        'Grenzflaechenspannung: Wasser mit/ohne Tensid — Tropfenform Canvas'
+        'Grenzflächenspannung: Wasser mit/ohne Tensid — Tropfenform Canvas'
       ]
     },
     unlocks: ['CHEM:SURFACTANT', 'CHEM:MICELLE', 'SENSE:POLARITY'],
@@ -855,37 +855,37 @@ export const learningPaths: LearningPath[] = [
             id: 'OBS:FETT-WASSER',
             kind: 'observation',
             title: 'Beobachtung: Wasser auf fettigem Teller',
-            summary: 'Du spuelst einen fettigen Teller unter fliessendem Wasser — das Wasser laeuft ab, das Fett bleibt. Wasser und Fett wollen einfach nicht zusammen. Warum verweigern sie die Zusammenarbeit?',
+            summary: 'Du spülst einen fettigen Teller unter fließendem Wasser — das Wasser läuft ab, das Fett bleibt. Wasser und Fett wollen einfach nicht zusammen. Warum verweigern sie die Zusammenarbeit?',
             depthPoints: 4,
           },
           {
             id: 'EXP:POLARITAET',
             kind: 'experiment',
             title: 'Experiment: Polar und unpolar',
-            summary: 'Zwei Molekuel-Typen: polar (Wasser, dreht sich im Feld) und unpolar (Oel, gleichgueltig). Slider zeigt wie sich gleiche Ladungen abstossen und ungleiche anziehen — Grundlage der Nicht-Mischbarkeit.',
+            summary: 'Zwei Molekül-Typen: polar (Wasser, dreht sich im Feld) und unpolar (Öl, gleichgültig). Slider zeigt wie sich gleiche Ladungen abstossen und ungleiche anziehen — Grundlage der Nicht-Mischbarkeit.',
             interactive: true,
             depthPoints: 6,
           },
           {
             id: 'QUIZ:TENSIDE-1',
             kind: 'quiz',
-            title: 'Quiz: Polaritaet',
-            summary: 'Warum mischen sich Wasser und Oel nicht, was bedeutet polar, welche Alltagsstoffe sind unpolar.',
+            title: 'Quiz: Polarität',
+            summary: 'Warum mischen sich Wasser und Öl nicht, was bedeutet polar, welche Alltagsstoffe sind unpolar.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:TENSIDE-LOESUNG',
-        title: 'Die Tensid-Loesung',
-        entryQuestion: 'Wie schafft ein einziges Molekuel es, Wasser und Fett zu verbinden?',
-        takeaway: 'Ein Tensid-Molekuel hat zwei Enden: einen wasserliebendem Kopf und einen fettliebenden Schwanz. Es stellt sich zwischen beide — und macht die Verbindung moeglich.',
+        title: 'Die Tensid-Lösung',
+        entryQuestion: 'Wie schafft ein einziges Molekül es, Wasser und Fett zu verbinden?',
+        takeaway: 'Ein Tensid-Molekül hat zwei Enden: einen wasserliebendem Kopf und einen fettliebenden Schwanz. Es stellt sich zwischen beide — und macht die Verbindung möglich.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:TENSIDE-MIZELLE' },
         sections: [
           {
             id: 'EXP:TENSID-MOLEKUEL',
             kind: 'experiment',
-            title: 'Experiment: Das Tensid-Molekuel',
+            title: 'Experiment: Das Tensid-Molekül',
             summary: 'Animiertes Tensid: hydrophiler Kopf dreht sich zum Wasser, hydrophober Schwanz zum Fett. Slider: Konzentration — ab kritischer Mizellenkonzentration bilden sich Mizellen automatisch.',
             interactive: true,
             depthPoints: 7,
@@ -903,13 +903,13 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:TENSIDE-MIZELLE',
         title: 'Die Mizelle',
         entryQuestion: 'Wie wird Fett vom Teller ins Wasser transportiert — ohne dass beide sich wirklich mischen?',
-        takeaway: 'Tenside umhuellen Fetttroepfchen zu Mizellen: Fett innen, Wasserkoepfe aussen. So kann Fett im Wasser schwimmen — und wird weggespuelt.',
+        takeaway: 'Tenside umhüllen Fetttröpfchen zu Mizellen: Fett innen, Wasserköpfe außen. So kann Fett im Wasser schwimmen — und wird weggespült.',
         sections: [
           {
             id: 'EXP:MIZELLE',
             kind: 'experiment',
             title: 'Experiment: Mizellen-Bildung',
-            summary: 'Canvas: Fetttroepfchen wird von Tensid-Molekuelen umgeben. Slider: wie viele Tenside braucht man fuer eine stabile Mizelle? Groesse der Mizelle variiert mit Fettmenge.',
+            summary: 'Canvas: Fetttröpfchen wird von Tensid-Molekülen umgeben. Slider: wie viele Tenside braucht man für eine stabile Mizelle? Größe der Mizelle variiert mit Fettmenge.',
             interactive: true,
             depthPoints: 7,
           },
@@ -917,7 +917,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:TENSIDE-3',
             kind: 'quiz',
             title: 'Quiz: Mizellen',
-            summary: 'Aufbau einer Mizelle, warum Fett jetzt wassermischbar, warum mehr Spuelmittel nicht immer besser.',
+            summary: 'Aufbau einer Mizelle, warum Fett jetzt wassermischbar, warum mehr Spülmittel nicht immer besser.',
             depthPoints: 15,
           },
         ],
@@ -930,7 +930,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-REINIGUNG-OBERFLAECHEN-0001',
     title: 'Warum funktioniert derselbe Schwamm auf Glas anders als auf Stein',
-    subtitle: 'Haerte, Poroesitaet und Oberflaechenstruktur: warum jedes Material anders auf Reinigung reagiert.',
+    subtitle: 'Härte, Porosität und Oberflächenstruktur: warum jedes Material anders auf Reinigung reagiert.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-2001',
     kxfModuleId: 'LRN:SSF:PHY-3001',
@@ -939,8 +939,8 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Mohs-Haerte Vergleich: interaktive Skala mit Alltagsmaterialien',
-        'Mikro-Oberflaechenstruktur: Glas vs. Naturstein vs. Fliese unter Lupe animiert',
+        'Mohs-Härte Vergleich: interaktive Skala mit Alltagsmaterialien',
+        'Mikro-Oberflächenstruktur: Glas vs. Naturstein vs. Fliese unter Lupe animiert',
         'Kratzer-Simulator: welches Werkzeug schadet welchem Material'
       ]
     },
@@ -948,9 +948,9 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:OBERFLAECHE-HAERTE',
-        title: 'Haerte und Kratzer',
-        entryQuestion: 'Warum hinterlaesst ein Stahlschwamm auf Edelstahl Kratzer — aber auf Beton nicht?',
-        takeaway: 'Haerteres Material kratzt weicheres. Die Mohs-Skala ordnet Materialien nach Haerte — wer oben steht, kratzt alle darunter.',
+        title: 'Härte und Kratzer',
+        entryQuestion: 'Warum hinterlässt ein Stahlschwamm auf Edelstahl Kratzer — aber auf Beton nicht?',
+        takeaway: 'Härteres Material kratzt weicheres. Die Mohs-Skala ordnet Materialien nach Härte — wer oben steht, kratzt alle darunter.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:OBERFLAECHE-POREN' },
         sections: [
           {
@@ -963,15 +963,15 @@ export const learningPaths: LearningPath[] = [
           {
             id: 'EXP:MOHS',
             kind: 'experiment',
-            title: 'Experiment: Mohs-Haerte-Skala',
-            summary: 'Interaktive Skala 1-10: Fingernagel (2.5), Muenze (3.5), Glas (5.5), Stahl (6.5), Quarz (7), Korund (9), Diamant (10). Zwei Materialien waehlen — wer kratzt wen? Ergebnis live.',
+            title: 'Experiment: Mohs-Härte-Skala',
+            summary: 'Interaktive Skala 1-10: Fingernagel (2.5), Münze (3.5), Glas (5.5), Stahl (6.5), Quarz (7), Korund (9), Diamant (10). Zwei Materialien wählen — wer kratzt wen? Ergebnis live.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:OBERFLAECHE-1',
             kind: 'quiz',
-            title: 'Quiz: Haerte und Mohs-Skala',
+            title: 'Quiz: Härte und Mohs-Skala',
             summary: 'Mohs-Prinzip, welches Material kratzt welches, warum Diamant alles kratzt.',
             depthPoints: 12,
           },
@@ -979,9 +979,9 @@ export const learningPaths: LearningPath[] = [
       },
       {
         id: 'UNIT:OBERFLAECHE-POREN',
-        title: 'Poroesitaet und Schmutz',
+        title: 'Porosität und Schmutz',
         entryQuestion: 'Warum ist Naturstein nach dem Putzen oft dunkler als vorher?',
-        takeaway: 'Poroese Materialien wie Marmor oder Sandstein saugen Reinigungsmittel und Wasser auf — Schmutz wandert tiefer statt weggespuelt zu werden. Versiegeln hilft mehr als schrubben.',
+        takeaway: 'Poröse Materialien wie Marmor oder Sandstein saugen Reinigungsmittel und Wasser auf — Schmutz wandert tiefer statt weggespült zu werden. Versiegeln hilft mehr als schrubben.',
         sections: [
           {
             id: 'OBS:STEIN-DUNKEL',
@@ -993,16 +993,16 @@ export const learningPaths: LearningPath[] = [
           {
             id: 'EXP:POROESITAET',
             kind: 'experiment',
-            title: 'Experiment: Poroesitaet unter der Lupe',
-            summary: 'Querschnitt-Canvas: Glas (glatt, kaum Poren), Fliese (glasiert, dicht), Marmor (mittel), Sandstein (sehr poroes). Fluessigkeits-Slider zeigt wie tief Wasser eindringt je nach Material.',
+            title: 'Experiment: Porosität unter der Lupe',
+            summary: 'Querschnitt-Canvas: Glas (glatt, kaum Poren), Fliese (glasiert, dicht), Marmor (mittel), Sandstein (sehr porös). Flüssigkeits-Slider zeigt wie tief Wasser eindringt je nach Material.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:OBERFLAECHE-2',
             kind: 'quiz',
-            title: 'Quiz: Poroesitaet',
-            summary: 'Warum Stein dunkler wird, was Impraegnierung bewirkt, welche Materialien empfindlich auf saure Reiniger reagieren.',
+            title: 'Quiz: Porosität',
+            summary: 'Warum Stein dunkler wird, was Imprägnierung bewirkt, welche Materialien empfindlich auf saure Reiniger reagieren.',
             depthPoints: 15,
           },
         ],
@@ -1012,8 +1012,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:CHE-REINIGUNG-FENSTER-0001',
-    title: 'Warum hinterlaesst Fensterputzen Streifen — und wie vermeidet man sie',
-    subtitle: 'Oberflaechenspannung, Verdunstung und warum der perfekte Wischer-Winkel existiert.',
+    title: 'Warum hinterlässt Fensterputzen Streifen — und wie vermeidet man sie',
+    subtitle: 'Oberflächenspannung, Verdunstung und warum der perfekte Wischer-Winkel existiert.',
     status: 'prototype',
     sourceModuleId: 'SSF-CHE-2004',
     kxfModuleId: 'LRN:SSF:CHE-2004',
@@ -1023,8 +1023,8 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Verdunstungs-Slider: Temperatur und Luftfeuchtigkeit → Streifenbildung live',
-        'Oberflaechenspannungs-Canvas: Tropfen auf Glas, Kontaktwinkel',
-        'Wischer-Winkel-Simulator: optimaler Winkel fuer streifenfreies Ergebnis'
+        'Oberflächenspannungs-Canvas: Tropfen auf Glas, Kontaktwinkel',
+        'Wischer-Winkel-Simulator: optimaler Winkel für streifenfreies Ergebnis'
       ]
     },
     unlocks: ['TOOL:STREAK-FREE', 'PHY:SURFACE-TENSION'],
@@ -1032,22 +1032,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:FENSTER-STREIFEN',
         title: 'Warum Streifen entstehen',
-        entryQuestion: 'Warum hinterlaesst Zeitungspapier weniger Streifen als ein Tuch — obwohl Papier rauer ist?',
-        takeaway: 'Streifen entstehen wenn Wasser zu schnell verdunstet und geloeste Stoffe zurueckbleiben. Zeitungspapier nimmt Fluessigkeit schneller auf — die Oberflaechespannung bricht zusammen bevor Streifen entstehen koennen.',
+        entryQuestion: 'Warum hinterlässt Zeitungspapier weniger Streifen als ein Tuch — obwohl Papier rauer ist?',
+        takeaway: 'Streifen entstehen wenn Wasser zu schnell verdunstet und gelöste Stoffe zurückbleiben. Zeitungspapier nimmt Flüssigkeit schneller auf — die Oberflächenspannung bricht zusammen bevor Streifen entstehen können.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:FENSTER-LOESUNG' },
         sections: [
           {
             id: 'OBS:FENSTER-ZEITUNG',
             kind: 'observation',
             title: 'Beobachtung: Der Zeitung-Trick',
-            summary: 'Grosseltern putzten Fenster mit feuchter Zeitung — und sie waren streifenfrei. Modernes Mikrofasertuch, teurer Glasreiniger — und trotzdem Streifen. Irgendwas stimmt hier nicht.',
+            summary: 'Großeltern putzten Fenster mit feuchter Zeitung — und sie waren streifenfrei. Modernes Mikrofasertuch, teurer Glasreiniger — und trotzdem Streifen. Irgendwas stimmt hier nicht.',
             depthPoints: 4,
           },
           {
             id: 'EXP:VERDUNSTUNG',
             kind: 'experiment',
-            title: 'Experiment: Verdunstung und Rueckstaende',
-            summary: 'Canvas: Wasserfilm auf Glas. Temperatur-Slider und Luftfeuchtigkeits-Slider — je heisser und trockener, desto schneller verdunstet Wasser und hinterlaesst Minerale als weissen Schleier.',
+            title: 'Experiment: Verdunstung und Rückstände',
+            summary: 'Canvas: Wasserfilm auf Glas. Temperatur-Slider und Luftfeuchtigkeits-Slider — je heißer und trockener, desto schneller verdunstet Wasser und hinterlässt Minerale als weißen Schleier.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1055,7 +1055,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:FENSTER-1',
             kind: 'quiz',
             title: 'Quiz: Streifenbildung',
-            summary: 'Warum entstehen Streifen, was loest sich im Wasser, warum ist weniger Reinigungsmittel oft besser.',
+            summary: 'Warum entstehen Streifen, was löst sich im Wasser, warum ist weniger Reinigungsmittel oft besser.',
             depthPoints: 12,
           },
         ],
@@ -1063,14 +1063,14 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:FENSTER-LOESUNG',
         title: 'Die Technik des streifenfreien Putzen',
-        entryQuestion: 'Warum putzen Profis Fenster bei bewoelktem Himmel — niemals in der Sonne?',
-        takeaway: 'Direkte Sonne erwaermt das Glas und beschleunigt Verdunstung — Streifen entstehen bevor man fertig ist. Bewoelkt, kuehler Schatten: Wasser verdunstet langsam genug zum gleichmaessigen Abziehen.',
+        entryQuestion: 'Warum putzen Profis Fenster bei bewölktem Himmel — niemals in der Sonne?',
+        takeaway: 'Direkte Sonne erwärmt das Glas und beschleunigt Verdunstung — Streifen entstehen bevor man fertig ist. Bewölkt, kühler Schatten: Wasser verdunstet langsam genug zum gleichmäßigen Abziehen.',
         sections: [
           {
             id: 'EXP:WISCHER-TECHNIK',
             kind: 'experiment',
             title: 'Experiment: Wischer-Winkel und Geschwindigkeit',
-            summary: 'Wischer-Simulator: Winkel 30-90 Grad, Geschwindigkeit Slider. Optimaler Bereich markiert. Zu steil: Wasser schiesst seitlich. Zu flach: Streifen bleiben. Canvas zeigt Wasserfilm-Verteilung.',
+            summary: 'Wischer-Simulator: Winkel 30-90 Grad, Geschwindigkeit Slider. Optimaler Bereich markiert. Zu steil: Wasser schießt seitlich. Zu flach: Streifen bleiben. Canvas zeigt Wasserfilm-Verteilung.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1089,7 +1089,7 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-REINIGUNG-FLIESEN-HOLZ-0001',
-    title: 'Warum vertraegt Holz kein stehendes Wasser — aber Fliesen schon',
+    title: 'Warum verträgt Holz kein stehendes Wasser — aber Fliesen schon',
     subtitle: 'Zellulose, Quellung und warum das Material entscheidet welches Reinigungsmittel sicher ist.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-2002',
@@ -1099,9 +1099,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Quellungs-Animation: Holzfaser nimmt Wasser auf, dehnt sich, reisst',
+        'Quellungs-Animation: Holzfaser nimmt Wasser auf, dehnt sich, reißt',
         'Material-Vergleich: Wasser-Aufnahme Holz vs. Fliese vs. Vinyl vs. Laminat',
-        'Reinigungsmittel-Kompatibilitaets-Matrix interaktiv'
+        'Reinigungsmittel-Kompatibilitäts-Matrix interaktiv'
       ]
     },
     unlocks: ['MAT:WOOD-CARE', 'MAT:TILE-CARE', 'TOOL:FLOOR-CLEANING'],
@@ -1109,8 +1109,8 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:HOLZ-WASSER',
         title: 'Holz und Wasser',
-        entryQuestion: 'Warum quillt Holzparkett auf wenn Wasser steht — aber ein nasses Tuch schnell drueberwischen kein Problem ist?',
-        takeaway: 'Holz ist eine lebende Zellstruktur aus Zellulose — sie nimmt Wasser auf und gibt es ab. Kurz feucht: kein Problem. Stehend nass: die Fasern quellen, verformen sich, reissen.',
+        entryQuestion: 'Warum quillt Holzparkett auf wenn Wasser steht — aber ein nasses Tuch schnell drüberwischen kein Problem ist?',
+        takeaway: 'Holz ist eine lebende Zellstruktur aus Zellulose — sie nimmt Wasser auf und gibt es ab. Kurz feucht: kein Problem. Stehend nass: die Fasern quellen, verformen sich, reißen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MATERIAL-VERGLEICH' },
         sections: [
           {
@@ -1141,13 +1141,13 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:MATERIAL-VERGLEICH',
         title: 'Jedes Material braucht seine Pflege',
         entryQuestion: 'Warum darf man Marmor nicht mit Essigwasser wischen — obwohl das bei Fliesen funktioniert?',
-        takeaway: 'Marmor ist Calciumcarbonat — Saeure loest ihn auf. Keramikfliesen sind glasiert und saeureresistent. Gleiches Werkzeug, verschiedene Materialien: voellig verschiedene Reaktion.',
+        takeaway: 'Marmor ist Calciumcarbonat — Säure löst ihn auf. Keramikfliesen sind glasiert und säureresistent. Gleiches Werkzeug, verschiedene Materialien: völlig verschiedene Reaktion.',
         sections: [
           {
             id: 'EXP:MATERIAL-MATRIX',
             kind: 'experiment',
-            title: 'Experiment: Reinigungsmittel-Kompatibilitaet',
-            summary: 'Interaktive Matrix: Material (Holz, Marmor, Keramik, Vinyl, Laminat) x Reinigungsmittel (Essig, Chlor, pH-neutral, Seife). Ampel-System: gruen/gelb/rot. Klick zeigt Erklaerung.',
+            title: 'Experiment: Reinigungsmittel-Kompatibilität',
+            summary: 'Interaktive Matrix: Material (Holz, Marmor, Keramik, Vinyl, Laminat) x Reinigungsmittel (Essig, Chlor, pH-neutral, Seife). Ampel-System: grün/gelb/rot. Klick zeigt Erklärung.',
             interactive: true,
             depthPoints: 8,
           },
@@ -1155,7 +1155,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:MATERIAL-2',
             kind: 'quiz',
             title: 'Quiz: Material und Reinigung',
-            summary: 'Warum Essig Marmor schadet, was glasierte Fliesen schuetzt, warum Laminat wie Holz behandelt wird.',
+            summary: 'Warum Essig Marmor schadet, was glasierte Fliesen schützt, warum Laminat wie Holz behandelt wird.',
             depthPoints: 15,
           },
         ],
@@ -1165,8 +1165,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:CHE-REINIGUNG-EMULSION-0001',
-    title: 'Warum trennt sich Salatdressing — und wie haelt Mayonnaise zusammen',
-    subtitle: 'Emulsionen, Emulgatoren und warum Eigelb das Geheimnis der Kuechenchemie ist.',
+    title: 'Warum trennt sich Salatdressing — und wie hält Mayonnaise zusammen',
+    subtitle: 'Emulsionen, Emulgatoren und warum Eigelb das Geheimnis der Küchenchemie ist.',
     status: 'prototype',
     sourceModuleId: 'SSF-CHE-2006',
     kxfModuleId: 'LRN:SSF:CHE-2006',
@@ -1175,32 +1175,32 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Emulsions-Canvas: Oel-Tropfen in Wasser, ohne/mit Emulgator animiert',
-        'Lecithin-Molekuel: wie Tensid aber fuer Oel-in-Wasser-Systeme',
-        'Mayonnaise-Simulator: Eigelb-Menge vs. Stabilitaet'
+        'Emulsions-Canvas: Öl-Tropfen in Wasser, ohne/mit Emulgator animiert',
+        'Lecithin-Molekül: wie Tensid aber für Öl-in-Wasser-Systeme',
+        'Mayonnaise-Simulator: Eigelb-Menge vs. Stabilität'
       ]
     },
     unlocks: ['CHEM:EMULSION', 'CHEM:LECITHIN', 'TOOL:KITCHEN-CHEMISTRY'],
     units: [
       {
         id: 'UNIT:EMULSION-TRENNUNG',
-        title: 'Warum sich Oel und Wasser trennen',
-        entryQuestion: 'Warum muss man Salatdressing vor jedem Gebrauch schuetteln — und warum trennt es sich trotzdem wieder?',
-        takeaway: 'Oel und Wasser trennen sich weil das System so weniger Energie hat — Grenzflaeche minimiert sich. Schuetteln erzeugt kuenstlich viele kleine Tropfen, aber ohne Emulgator kehrt das System zurueck.',
+        title: 'Warum sich Öl und Wasser trennen',
+        entryQuestion: 'Warum muss man Salatdressing vor jedem Gebrauch schütteln — und warum trennt es sich trotzdem wieder?',
+        takeaway: 'Öl und Wasser trennen sich weil das System so weniger Energie hat — Grenzfläche minimiert sich. Schütteln erzeugt künstlich viele kleine Tropfen, aber ohne Emulgator kehrt das System zurück.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:EMULSION-STABIL' },
         sections: [
           {
             id: 'OBS:DRESSING-TRENNUNG',
             kind: 'observation',
             title: 'Beobachtung: Das Dressing trennt sich',
-            summary: 'Essig und Oel im Glaeser — schuetteln, kurz vermischt, dann wieder getrennt. Unten Essig, oben Oel. Immer. Warum kehren sie immer zurueck?',
+            summary: 'Essig und Öl im Gläser — schütteln, kurz vermischt, dann wieder getrennt. Unten Essig, oben Öl. Immer. Warum kehren sie immer zurück?',
             depthPoints: 4,
           },
           {
             id: 'EXP:OEL-WASSER',
             kind: 'experiment',
-            title: 'Experiment: Oel-Wasser-Grenzflaeche',
-            summary: 'Canvas: Oel-Tropfen in Wasser. Energie-Balken zeigt: grosse Tropfen = weniger Grenzflaeche = weniger Energie = stabiler. Schuetteln-Button: viele kleine Tropfen entstehen, aber Energie ist hoeher — nicht stabil.',
+            title: 'Experiment: Öl-Wasser-Grenzfläche',
+            summary: 'Canvas: Öl-Tropfen in Wasser. Energie-Balken zeigt: große Tropfen = weniger Grenzfläche = weniger Energie = stabiler. Schütteln-Button: viele kleine Tropfen entstehen, aber Energie ist höher — nicht stabil.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1208,7 +1208,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:EMULSION-1',
             kind: 'quiz',
             title: 'Quiz: Emulsionen',
-            summary: 'Warum trennt sich Oel und Wasser, was ist eine Emulsion, warum schuetteln nur temporaer hilft.',
+            summary: 'Warum trennt sich Öl und Wasser, was ist eine Emulsion, warum schütteln nur temporär hilft.',
             depthPoints: 12,
           },
         ],
@@ -1216,21 +1216,21 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:EMULSION-STABIL',
         title: 'Das Geheimnis der Mayonnaise',
-        entryQuestion: 'Warum bleibt Mayonnaise wochenlang stabil — obwohl sie fast nur aus Oel und Wasser besteht?',
-        takeaway: 'Lecithin im Eigelb ist ein Emulgator: ein Molekuel mit wasserliebender und oelliebender Seite — wie Tenside beim Spuelen. Es stabilisiert jeden Oel-Tropfen dauerhaft.',
+        entryQuestion: 'Warum bleibt Mayonnaise wochenlang stabil — obwohl sie fast nur aus Öl und Wasser besteht?',
+        takeaway: 'Lecithin im Eigelb ist ein Emulgator: ein Molekül mit wasserliebender und ölliebender Seite — wie Tenside beim Spülen. Es stabilisiert jeden Öl-Tropfen dauerhaft.',
         sections: [
           {
             id: 'OBS:MAYO-STABIL',
             kind: 'observation',
             title: 'Beobachtung: Mayonnaise fault nicht aus',
-            summary: 'Mayonnaise ist fast zu 80% Oel — und trotzdem cremig, stabil, monatelang haltbar. Salatdressing trennt sich nach Sekunden. Der Unterschied: ein Eigelb.',
+            summary: 'Mayonnaise ist fast zu 80% Öl — und trotzdem cremig, stabil, monatelang haltbar. Salatdressing trennt sich nach Sekunden. Der Unterschied: ein Eigelb.',
             depthPoints: 4,
           },
           {
             id: 'EXP:LECITHIN',
             kind: 'experiment',
             title: 'Experiment: Lecithin als Emulgator',
-            summary: 'Lecithin-Molekuel animiert: Phosphat-Kopf (wasserliebend) und Fettsaeure-Schwanz (oelliebend). Slider: Lecithin-Konzentration → Tropfen-Stabilisierung live. Ab kritischer Konzentration: stabile Emulsion.',
+            summary: 'Lecithin-Molekül animiert: Phosphat-Kopf (wasserliebend) und Fettsäure-Schwanz (ölliebend). Slider: Lecithin-Konzentration → Tropfen-Stabilisierung live. Ab kritischer Konzentration: stabile Emulsion.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1238,7 +1238,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:EMULSION-2',
             kind: 'quiz',
             title: 'Quiz: Emulgatoren',
-            summary: 'Was ist Lecithin, warum stabilisiert es Emulsionen, was haben Mayonnaise und Spuelmittel gemeinsam.',
+            summary: 'Was ist Lecithin, warum stabilisiert es Emulsionen, was haben Mayonnaise und Spülmittel gemeinsam.',
             depthPoints: 15,
           },
         ],
@@ -1249,7 +1249,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:CHE-REINIGUNG-OSMOSE-0001',
     title: 'Warum wird Gurke in Salzlake weich — und Kartoffel in Salzwasser hart',
-    subtitle: 'Osmose, Zellturgor und warum Wasser immer in Richtung der hoeheren Konzentration wandert.',
+    subtitle: 'Osmose, Zellturgor und warum Wasser immer in Richtung der höheren Konzentration wandert.',
     status: 'prototype',
     sourceModuleId: 'SSF-CHE-2007',
     kxfModuleId: 'LRN:SSF:CHE-2007',
@@ -1258,8 +1258,8 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Osmose-Animation: Wassermolekuele wandern durch semipermeable Membran',
-        'Konzentrations-Slider: Salz innen vs. aussen → Wasserfluss-Richtung',
+        'Osmose-Animation: Wassermoleküle wandern durch semipermeable Membran',
+        'Konzentrations-Slider: Salz innen vs. außen → Wasserfluss-Richtung',
         'Zell-Turgor-Visualisierung: prall vs. welk vs. plasmolyse'
       ]
     },
@@ -1269,21 +1269,21 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:OSMOSE-PRINZIP',
         title: 'Wasser wandert bergauf',
         entryQuestion: 'Warum zieht eine trockene Rosine in Wasser wieder auf — obwohl niemand Wasser hineingepresst hat?',
-        takeaway: 'Wasser wandert von niedrigerer zu hoeherer Konzentration geloester Stoffe — durch die Zellmembran hindurch. Das ist Osmose: kein Druck, nur Konzentrationsgefaelle.',
+        takeaway: 'Wasser wandert von niedrigerer zu höherer Konzentration gelöster Stoffe — durch die Zellmembran hindurch. Das ist Osmose: kein Druck, nur Konzentrationsgefälle.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:OSMOSE-KUECHE' },
         sections: [
           {
             id: 'OBS:ROSINE',
             kind: 'observation',
             title: 'Beobachtung: Die quellende Rosine',
-            summary: 'Rosine in Wasser legen — nach Stunden ist sie prall und gross. Wasser ist in sie hineingegangen. Aber die Rosine war nicht offen. Wie kommt das Wasser durch die Haut?',
+            summary: 'Rosine in Wasser legen — nach Stunden ist sie prall und groß. Wasser ist in sie hineingegangen. Aber die Rosine war nicht offen. Wie kommt das Wasser durch die Haut?',
             depthPoints: 4,
           },
           {
             id: 'EXP:OSMOSE',
             kind: 'experiment',
             title: 'Experiment: Osmose durch die Membran',
-            summary: 'Canvas: semipermeable Membran, links Salzwasser (hoch konzentriert), rechts reines Wasser. Wassermolekuele wandern von rechts nach links — Pfeile zeigen Nettofluss. Konzentrationsslider: Gleichgewicht einstellen.',
+            summary: 'Canvas: semipermeable Membran, links Salzwasser (hoch konzentriert), rechts reines Wasser. Wassermoleküle wandern von rechts nach links — Pfeile zeigen Nettofluss. Konzentrationsslider: Gleichgewicht einstellen.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1298,23 +1298,23 @@ export const learningPaths: LearningPath[] = [
       },
       {
         id: 'UNIT:OSMOSE-KUECHE',
-        title: 'Osmose in der Kueche',
-        entryQuestion: 'Warum macht man Gurkensalat mit Salz — und warum wird die Gurke dann waeSSrig?',
-        takeaway: 'Salz aussen, Wasser innen: Osmose zieht Wasser aus der Gurkenzelle. Die Gurke wird weich und gibt Fluessigkeit ab. Derselbe Effekt macht eingelegte Gemuese haltbar — Bakterien verlieren ihr Zellwasser.',
+        title: 'Osmose in der Küche',
+        entryQuestion: 'Warum macht man Gurkensalat mit Salz — und warum wird die Gurke dann wässrig?',
+        takeaway: 'Salz außen, Wasser innen: Osmose zieht Wasser aus der Gurkenzelle. Die Gurke wird weich und gibt Flüssigkeit ab. Derselbe Effekt macht eingelegte Gemüse haltbar — Bakterien verlieren ihr Zellwasser.',
         sections: [
           {
             id: 'EXP:ZELLTURGOR',
             kind: 'experiment',
             title: 'Experiment: Zellturgor',
-            summary: 'Pflanzenzelle Canvas: Vakuole gefuellt mit Zellsaft. Aussen-Salzkonzentration Slider. Hoch: Wasser stroemt raus, Zelle schrumpft (Plasmolyse). Niedrig: Wasser stroemt rein, Zelle prall (Turgor). Gurken-Analogie.',
+            summary: 'Pflanzenzelle Canvas: Vakuole gefüllt mit Zellsaft. Aussen-Salzkonzentration Slider. Hoch: Wasser strömt raus, Zelle schrumpft (Plasmolyse). Niedrig: Wasser strömt rein, Zelle prall (Turgor). Gurken-Analogie.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:OSMOSE-2',
             kind: 'quiz',
-            title: 'Quiz: Osmose in der Kueche',
-            summary: 'Warum Gurkensalat waessrig wird, wie Einlegen Gemuese haltbar macht, warum zu viel Salz Gemuese zerstoert.',
+            title: 'Quiz: Osmose in der Küche',
+            summary: 'Warum Gurkensalat wässrig wird, wie Einlegen Gemüse haltbar macht, warum zu viel Salz Gemüse zerstört.',
             depthPoints: 15,
           },
         ],
@@ -1325,7 +1325,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-REINIGUNG-SIEDEPUNKT-0001',
     title: 'Warum kocht Wasser in den Bergen bei weniger als 100 Grad',
-    subtitle: 'Luftdruck, Siedepunkt und warum Hochgebirgskochen laenger dauert — obwohl das Wasser heisser klingt.',
+    subtitle: 'Luftdruck, Siedepunkt und warum Hochgebirgskochen länger dauert — obwohl das Wasser heißer klingt.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-2003',
     kxfModuleId: 'LRN:SSF:PHY-3003',
@@ -1334,7 +1334,7 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Hoehen-Siedepunkt-Slider: Hoehe → Luftdruck → Siedetemperatur live',
+        'Höhen-Siedepunkt-Slider: Höhe → Luftdruck → Siedetemperatur live',
         'Phasendiagramm Wasser: Druck-Temperatur-Canvas mit Siedekurve',
         'Kochzeit-Rechner: Nudeln in den Alpen vs. Meeresspiegel'
       ]
@@ -1345,21 +1345,21 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:SIEDEPUNKT-DRUCK',
         title: 'Druck und Siedepunkt',
         entryQuestion: 'Warum sprudelt Wasser im Gebirge bei 90 Grad — obwohl es zu Hause erst bei 100 Grad kocht?',
-        takeaway: 'Wasser siedet wenn sein Dampfdruck den Umgebungsdruck uebersteigt. Weniger Luftdruck im Gebirge = niedrigere Temperatur noetig. Kochen bei 90 Grad, aber langsamer garen.',
+        takeaway: 'Wasser siedet wenn sein Dampfdruck den Umgebungsdruck übersteigt. Weniger Luftdruck im Gebirge = niedrigere Temperatur nötig. Kochen bei 90 Grad, aber langsamer garen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:SIEDEPUNKT-KUECHE' },
         sections: [
           {
             id: 'OBS:BERG-KOCHEN',
             kind: 'observation',
             title: 'Beobachtung: Nudeln im Hochgebirge',
-            summary: 'Berghuette auf 2500 m — Wasser kocht schnell, aber die Nudeln sind nach normaler Zeit noch hart. Das Wasser hat gekocht, also muss es heiss genug gewesen sein. War es das?',
+            summary: 'Berghütte auf 2500 m — Wasser kocht schnell, aber die Nudeln sind nach normaler Zeit noch hart. Das Wasser hat gekocht, also muss es heiß genug gewesen sein. War es das?',
             depthPoints: 4,
           },
           {
             id: 'EXP:SIEDEPUNKT',
             kind: 'experiment',
-            title: 'Experiment: Hoehe und Siedetemperatur',
-            summary: 'Hoehen-Slider 0-8848 m (Meeresspiegel bis Everest): Luftdruck faellt, Siedetemperatur faellt. Live: Hamburg 100 Grad, Zugspitze 95 Grad, Everest 70 Grad. Canvas zeigt Luftdruckbalken.',
+            title: 'Experiment: Höhe und Siedetemperatur',
+            summary: 'Höhen-Slider 0-8848 m (Meeresspiegel bis Everest): Luftdruck fällt, Siedetemperatur fällt. Live: Hamburg 100 Grad, Zugspitze 95 Grad, Everest 70 Grad. Canvas zeigt Luftdruckbalken.',
             interactive: true,
             depthPoints: 7,
           },
@@ -1367,7 +1367,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:SIEDEPUNKT-1',
             kind: 'quiz',
             title: 'Quiz: Siedepunkt',
-            summary: 'Warum kocht Wasser im Gebirge kuelter, was ist Dampfdruck, warum Schnellkochtopf das Gegenteil bewirkt.',
+            summary: 'Warum kocht Wasser im Gebirge kühler, was ist Dampfdruck, warum Schnellkochtopf das Gegenteil bewirkt.',
             depthPoints: 12,
           },
         ],
@@ -1375,8 +1375,8 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:SIEDEPUNKT-KUECHE',
         title: 'Kochen unter Druck',
-        entryQuestion: 'Warum gart ein Schnellkochtopf Lebensmittel doppelt so schnell — obwohl er nicht heisser klingt?',
-        takeaway: 'Schnellkochtopf erhoeht den Druck — Siedepunkt steigt auf 120 Grad. Hoeherer Druck = hoehere Gartemperatur = schnellere chemische Reaktionen. Das Gegenteil des Gebirgs-Problems.',
+        entryQuestion: 'Warum gart ein Schnellkochtopf Lebensmittel doppelt so schnell — obwohl er nicht heißer klingt?',
+        takeaway: 'Schnellkochtopf erhöht den Druck — Siedepunkt steigt auf 120 Grad. Höherer Druck = höhere Gartemperatur = schnellere chemische Reaktionen. Das Gegenteil des Gebirgs-Problems.',
         sections: [
           {
             id: 'EXP:SCHNELLKOCHTOPF',
@@ -1390,7 +1390,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:SIEDEPUNKT-2',
             kind: 'quiz',
             title: 'Quiz: Druck und Kochen',
-            summary: 'Schnellkochtopf-Prinzip, warum Dampf heisser als 100 Grad sein kann, Vakuum-Destillation als Extremfall.',
+            summary: 'Schnellkochtopf-Prinzip, warum Dampf heißer als 100 Grad sein kann, Vakuum-Destillation als Extremfall.',
             depthPoints: 15,
           },
         ],
@@ -1400,8 +1400,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-REINIGUNG-WAERME-0001',
-    title: 'Warum kuehlst Kaffee in einer breiten Tasse schneller ab als in einer schmalen',
-    subtitle: 'Waermeabgabe, Oberflaeche und warum Form Physik ist — nicht nur Aesthetik.',
+    title: 'Warum kühlst Kaffee in einer breiten Tasse schneller ab als in einer schmalen',
+    subtitle: 'Wärmeabgabe, Oberfläche und warum Form Physik ist — nicht nur Ästhetik.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-2004',
     kxfModuleId: 'LRN:SSF:PHY-3004',
@@ -1410,63 +1410,63 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Tassen-Form-Slider: Durchmesser vs. Hoehe → Oberflaeche → Abkuehlrate live',
+        'Tassen-Form-Slider: Durchmesser vs. Höhe → Oberfläche → Abkühlrate live',
         'Newton-Kurve: Temperaturverlauf verschiedener Tassenformen animiert',
-        'Waermetransfer-Visualisierung: Strahlung / Konvektion / Leitung anteile'
+        'Wärmetransfer-Visualisierung: Strahlung / Konvektion / Leitung anteile'
       ]
     },
     unlocks: ['PHY:HEAT-TRANSFER', 'PHY:SURFACE-AREA', 'TOOL:THERMAL-DESIGN'],
     units: [
       {
         id: 'UNIT:WAERME-OBERFLAECHE',
-        title: 'Oberflaeche und Abkuehlung',
-        entryQuestion: 'Warum kuehlst Suppe auf einem flachen Teller schneller ab als in einer tiefen Schuessel?',
-        takeaway: 'Waerme wird ueber die Oberflaeche abgegeben. Groessere Oberflaeche = mehr Kontakt mit kuehler Luft = schnellere Abkuehlung. Flacher Teller: mehr Oberflaeche pro Volumen.',
+        title: 'Oberfläche und Abkühlung',
+        entryQuestion: 'Warum kühlst Suppe auf einem flachen Teller schneller ab als in einer tiefen Schüssel?',
+        takeaway: 'Wärme wird über die Oberfläche abgegeben. Größere Oberfläche = mehr Kontakt mit kühler Luft = schnellere Abkühlung. Flacher Teller: mehr Oberfläche pro Volumen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:WAERME-TRANSPORT' },
         sections: [
           {
             id: 'OBS:TELLER-SCHUESSEL',
             kind: 'observation',
-            title: 'Beobachtung: Suppe auf Teller vs. Schuessel',
-            summary: 'Dieselbe Suppe, gleiches Volumen: flacher Teller kuehlst in 5 Minuten auf Trinktemperatur, tiefe Schuessel braucht 12 Minuten. Der Unterschied ist nur die Form.',
+            title: 'Beobachtung: Suppe auf Teller vs. Schüssel',
+            summary: 'Dieselbe Suppe, gleiches Volumen: flacher Teller kühlst in 5 Minuten auf Trinktemperatur, tiefe Schüssel braucht 12 Minuten. Der Unterschied ist nur die Form.',
             depthPoints: 4,
           },
           {
             id: 'EXP:OBERFLAECHE-VOLUMEN',
             kind: 'experiment',
-            title: 'Experiment: Oberflaeche-zu-Volumen-Verhaeltnis',
-            summary: 'Tassen-Konfigurator: Durchmesser und Hoehe Slider. Canvas zeigt Tasse mit Oberflaeche-Markierung. Abkuehlrate-Balken passt sich an. Gleiche Fuellmenge, verschiedene Formen: Ergebnis live.',
+            title: 'Experiment: Oberfläche-zu-Volumen-Verhältnis',
+            summary: 'Tassen-Konfigurator: Durchmesser und Höhe Slider. Canvas zeigt Tasse mit Oberfläche-Markierung. Abkühlrate-Balken passt sich an. Gleiche Füllmenge, verschiedene Formen: Ergebnis live.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:WAERME-1',
             kind: 'quiz',
-            title: 'Quiz: Waermeabgabe',
-            summary: 'Warum Form die Abkuehlung beeinflusst, Oberflaeche-Volumen-Verhaeltnis berechnen, warum Thermo-Becher doppelwandig ist.',
+            title: 'Quiz: Wärmeabgabe',
+            summary: 'Warum Form die Abkühlung beeinflusst, Oberfläche-Volumen-Verhältnis berechnen, warum Thermo-Becher doppelwandig ist.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:WAERME-TRANSPORT',
-        title: 'Wie Waerme entkommt',
-        entryQuestion: 'Warum haelt ein Porzellan-Becher Kaffee laenger warm als ein Metall-Becher?',
-        takeaway: 'Drei Wege der Waermeabgabe: Strahlung, Konvektion, Leitung. Metall leitet gut (Leitung an Haende, schnell kalt). Porzellan isoliert (schlechter Leiter). Doppelwand-Vakuum blockiert alle drei.',
+        title: 'Wie Wärme entkommt',
+        entryQuestion: 'Warum hält ein Porzellan-Becher Kaffee länger warm als ein Metall-Becher?',
+        takeaway: 'Drei Wege der Wärmeabgabe: Strahlung, Konvektion, Leitung. Metall leitet gut (Leitung an Hände, schnell kalt). Porzellan isoliert (schlechter Leiter). Doppelwand-Vakuum blockiert alle drei.',
         sections: [
           {
             id: 'EXP:WAERMETRANSPORT',
             kind: 'experiment',
-            title: 'Experiment: Drei Waermetransportwege',
-            summary: 'Canvas: Kaffeetasse mit drei animierten Transportwegen. Strahlung (rote Pfeile nach aussen), Konvektion (Luftstroemung um Tasse), Leitung (Waerme durch Tassenwand in Hand). Material-Slider: Metall, Porzellan, Glas, Vakuum — Anteile aendern sich.',
+            title: 'Experiment: Drei Wärmetransportwege',
+            summary: 'Canvas: Kaffeetasse mit drei animierten Transportwegen. Strahlung (rote Pfeile nach außen), Konvektion (Luftströmung um Tasse), Leitung (Wärme durch Tassenwand in Hand). Material-Slider: Metall, Porzellan, Glas, Vakuum — Anteile ändern sich.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:WAERME-2',
             kind: 'quiz',
-            title: 'Quiz: Waermetransport',
-            summary: 'Drei Transportwege benennen, warum Vakuum alle blockiert, warum Umruehren schneller kuehlt.',
+            title: 'Quiz: Wärmetransport',
+            summary: 'Drei Transportwege benennen, warum Vakuum alle blockiert, warum Umrühren schneller kühlt.',
             depthPoints: 15,
           },
         ],
@@ -1480,7 +1480,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-MOLEKUEL-0001',
     title: 'Warum ist Wasser eigentlich so seltsam',
-    subtitle: 'Das Dipol-Molekuel, Wasserstoffbruecken und warum Wasser fast alle anderen Fluessigkeiten in seinen Eigenschaften uebertrifft.',
+    subtitle: 'Das Dipol-Molekül, Wasserstoffbrücken und warum Wasser fast alle anderen Flüssigkeiten in seinen Eigenschaften übertrifft.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3001',
     kxfModuleId: 'LRN:SSF:PHY-3001',
@@ -1489,8 +1489,8 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Wasser-Molekuel 3D: Bindungswinkel 104.5 Grad, Dipol-Pfeile animiert',
-        'Wasserstoffbruecken: Netzwerk-Animation, Anzahl-Slider',
+        'Wasser-Molekül 3D: Bindungswinkel 104.5 Grad, Dipol-Pfeile animiert',
+        'Wasserstoffbrücken: Netzwerk-Animation, Anzahl-Slider',
         'Vergleich: Wasser vs. H2S vs. CH4 — Siedepunkt-Anomalie'
       ]
     },
@@ -1498,30 +1498,30 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:WASSER-DIPOL',
-        title: 'Das schiefe Molekuel',
-        entryQuestion: 'Warum hat Wasser einen so viel hoeheren Siedepunkt als andere kleine Molekuele — obwohl es so leicht ist?',
-        takeaway: 'Das Wasser-Molekuel ist schief — der Bindungswinkel betraegt 104,5 Grad. Dadurch ist es ein Dipol: eine Seite negativ, eine positiv. Diese Asymmetrie macht Wasser zu etwas Besonderem.',
+        title: 'Das schiefe Molekül',
+        entryQuestion: 'Warum hat Wasser einen so viel höheren Siedepunkt als andere kleine Moleküle — obwohl es so leicht ist?',
+        takeaway: 'Das Wasser-Molekül ist schief — der Bindungswinkel beträgt 104,5 Grad. Dadurch ist es ein Dipol: eine Seite negativ, eine positiv. Diese Asymmetrie macht Wasser zu etwas Besonderem.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:WASSER-HBRUECKEN' },
         sections: [
           {
             id: 'OBS:WASSER-ANOMALIE',
             kind: 'observation',
             title: 'Beobachtung: Wasser tut was es nicht sollte',
-            summary: 'Methan (CH4) siedet bei -161 Grad, Schwefelwasserstoff (H2S) bei -60 Grad. Nach diesem Muster muesste Wasser bei etwa -80 Grad sieden. Stattdessen: +100 Grad. Wasser bricht alle Regeln. Warum?',
+            summary: 'Methan (CH4) siedet bei -161 Grad, Schwefelwasserstoff (H2S) bei -60 Grad. Nach diesem Muster müsste Wasser bei etwa -80 Grad sieden. Stattdessen: +100 Grad. Wasser bricht alle Regeln. Warum?',
             depthPoints: 4,
           },
           {
             id: 'EXP:WASSER-MOLEKUEL',
             kind: 'experiment',
-            title: 'Experiment: Das Wasser-Molekuel',
-            summary: 'Molekuel-Canvas: H2O mit Bindungswinkel-Slider (90-120 Grad). Bei 104.5 Grad: maximales Dipolmoment sichtbar. Vergleich mit linearem CO2 (kein Dipol) und gewinkeltem H2O (Dipol). Ladungsverteilung als Farbgradient.',
+            title: 'Experiment: Das Wasser-Molekül',
+            summary: 'Molekül-Canvas: H2O mit Bindungswinkel-Slider (90-120 Grad). Bei 104.5 Grad: maximales Dipolmoment sichtbar. Vergleich mit linearem CO2 (kein Dipol) und gewinkeltem H2O (Dipol). Ladungsverteilung als Farbgradient.',
             interactive: true,
             depthPoints: 7,
           },
           {
             id: 'QUIZ:WASSER-MOL-1',
             kind: 'quiz',
-            title: 'Quiz: Dipolmolekuel',
+            title: 'Quiz: Dipolmolekül',
             summary: 'Warum ist Wasser ein Dipol, was bedeutet Bindungswinkel, warum siedet Wasser so hoch.',
             depthPoints: 12,
           },
@@ -1529,23 +1529,23 @@ export const learningPaths: LearningPath[] = [
       },
       {
         id: 'UNIT:WASSER-HBRUECKEN',
-        title: 'Das Netzwerk der Wasserstoffbruecken',
-        entryQuestion: 'Warum ist fluessiges Wasser so schwer zu verdampfen — obwohl jedes einzelne Molekuel so leicht ist?',
-        takeaway: 'Jedes Wassermolekuel bildet im Schnitt 3,4 Wasserstoffbruecken zu seinen Nachbarn. Diese Bruecken sind schwach genug um zu brechen — aber stark genug um Wasser fluessig zu halten bis 100 Grad.',
+        title: 'Das Netzwerk der Wasserstoffbrücken',
+        entryQuestion: 'Warum ist flüssiges Wasser so schwer zu verdampfen — obwohl jedes einzelne Molekül so leicht ist?',
+        takeaway: 'Jedes Wassermolekül bildet im Schnitt 3,4 Wasserstoffbrücken zu seinen Nachbarn. Diese Brücken sind schwach genug um zu brechen — aber stark genug um Wasser flüssig zu halten bis 100 Grad.',
         sections: [
           {
             id: 'EXP:HBRUECKEN',
             kind: 'experiment',
-            title: 'Experiment: Wasserstoffbruecken-Netzwerk',
-            summary: 'Canvas: 20 Wasser-Molekuele als Netzwerk. Temperatur-Slider: bei niedrig — dichtes Netzwerk, viele Bruecken (blau). Bei hoch — Bruecken brechen, Molekuele entweichen (rot). Energie-Balken zeigt wie viel Energie zum Brechen noetig ist.',
+            title: 'Experiment: Wasserstoffbrücken-Netzwerk',
+            summary: 'Canvas: 20 Wasser-Moleküle als Netzwerk. Temperatur-Slider: bei niedrig — dichtes Netzwerk, viele Brücken (blau). Bei hoch — Brücken brechen, Moleküle entweichen (rot). Energie-Balken zeigt wie viel Energie zum Brechen nötig ist.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:WASSER-MOL-2',
             kind: 'quiz',
-            title: 'Quiz: Wasserstoffbruecken',
-            summary: 'Was ist eine Wasserstoffbruecke, warum braucht Verdampfen so viel Energie, Vergleich mit anderen Molekuelen.',
+            title: 'Quiz: Wasserstoffbrücken',
+            summary: 'Was ist eine Wasserstoffbrücke, warum braucht Verdampfen so viel Energie, Vergleich mit anderen Molekülen.',
             depthPoints: 15,
           },
         ],
@@ -1556,7 +1556,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-AGGREGAT-0001',
     title: 'Warum hat Wasser genau drei Formen — und wie wechselt es zwischen ihnen',
-    subtitle: 'Schmelzen, Sieden, Sublimieren: Phasenuebergaenge, latente Waerme und das Phasendiagramm des Wassers.',
+    subtitle: 'Schmelzen, Sieden, Sublimieren: Phasenübergänge, latente Wärme und das Phasendiagramm des Wassers.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3002',
     kxfModuleId: 'LRN:SSF:PHY-3002',
@@ -1566,39 +1566,39 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Phasendiagramm Wasser: Druck-Temperatur-Canvas, Phasengrenzen live',
-        'Erwaermungskurve: Temperatur vs. Zeit mit Plateaus bei 0 und 100 Grad',
-        'Latente-Waerme-Visualisierung: Energie geht rein aber Temperatur steigt nicht'
+        'Erwärmungskurve: Temperatur vs. Zeit mit Plateaus bei 0 und 100 Grad',
+        'Latente-Wärme-Visualisierung: Energie geht rein aber Temperatur steigt nicht'
       ]
     },
     unlocks: ['PHY:PHASE-DIAGRAM', 'PHY:LATENT-HEAT', 'PHY:TRIPLE-POINT'],
     units: [
       {
         id: 'UNIT:AGGREGAT-KURVE',
-        title: 'Die merkwuerdige Erwaermungskurve',
-        entryQuestion: 'Warum steigt die Temperatur von Eiswasser nicht sofort wenn man es erwaermt — obwohl Energie hineinfliesst?',
-        takeaway: 'Beim Schmelzen und Sieden wird Energie nicht zur Temperaturerhohung genutzt — sie bricht Bindungen. Diese latente Waerme ist unsichtbar aber real: Eis bei 0 Grad braucht 334 J/g nur zum Schmelzen.',
+        title: 'Die merkwürdige Erwärmungskurve',
+        entryQuestion: 'Warum steigt die Temperatur von Eiswasser nicht sofort wenn man es erwärmt — obwohl Energie hineinfließt?',
+        takeaway: 'Beim Schmelzen und Sieden wird Energie nicht zur Temperaturerhohung genutzt — sie bricht Bindungen. Diese latente Wärme ist unsichtbar aber real: Eis bei 0 Grad braucht 334 J/g nur zum Schmelzen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:AGGREGAT-PHASEN' },
         sections: [
           {
             id: 'OBS:EISWASSER-PLATEAU',
             kind: 'observation',
             title: 'Beobachtung: Das Eiswasser-Experiment',
-            summary: 'Eis in einem Topf erwaermen. Thermometer eingetaucht — die Temperatur steigt kaum, obwohl der Herd laeuft. Erst wenn alles Eis geschmolzen ist, geht es weiter. Energie fliesst rein — aber die Temperatur bewegt sich nicht. Wo geht die Energie hin?',
+            summary: 'Eis in einem Topf erwärmen. Thermometer eingetaucht — die Temperatur steigt kaum, obwohl der Herd läuft. Erst wenn alles Eis geschmolzen ist, geht es weiter. Energie fließt rein — aber die Temperatur bewegt sich nicht. Wo geht die Energie hin?',
             depthPoints: 4,
           },
           {
             id: 'EXP:ERWAERMUNGSKURVE',
             kind: 'experiment',
-            title: 'Experiment: Erwaermungskurve mit Plateaus',
-            summary: 'Zeit-Slider von 0-20 Minuten: Temperaturkurve zeichnet sich live. Zwei Plateaus sichtbar: bei 0 Grad (Schmelzen) und 100 Grad (Sieden). Energie-Balken laeuft durch — Temperatur-Balken stoppt. Latente Waerme als Zahl sichtbar.',
+            title: 'Experiment: Erwärmungskurve mit Plateaus',
+            summary: 'Zeit-Slider von 0-20 Minuten: Temperaturkurve zeichnet sich live. Zwei Plateaus sichtbar: bei 0 Grad (Schmelzen) und 100 Grad (Sieden). Energie-Balken läuft durch — Temperatur-Balken stoppt. Latente Wärme als Zahl sichtbar.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:AGGREGAT-1',
             kind: 'quiz',
-            title: 'Quiz: Latente Waerme',
-            summary: 'Was ist latente Waerme, warum Plateau bei 0 Grad, wieviel Energie braucht 1 kg Eis zum Schmelzen.',
+            title: 'Quiz: Latente Wärme',
+            summary: 'Was ist latente Wärme, warum Plateau bei 0 Grad, wieviel Energie braucht 1 kg Eis zum Schmelzen.',
             depthPoints: 12,
           },
         ],
@@ -1606,22 +1606,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:AGGREGAT-PHASEN',
         title: 'Das Phasendiagramm',
-        entryQuestion: 'Kann Eis direkt zu Dampf werden — ohne fluessig zu werden?',
-        takeaway: 'Ja — Sublimation. Bei niedrigem Druck (wie im Gefrierschrank oder auf dem Everest) kann Wasser direkt von fest zu gasfoermig wechseln. Das Phasendiagramm zeigt welcher Zustand bei welchem Druck und welcher Temperatur stabil ist.',
+        entryQuestion: 'Kann Eis direkt zu Dampf werden — ohne flüssig zu werden?',
+        takeaway: 'Ja — Sublimation. Bei niedrigem Druck (wie im Gefrierschrank oder auf dem Everest) kann Wasser direkt von fest zu gasförmig wechseln. Das Phasendiagramm zeigt welcher Zustand bei welchem Druck und welcher Temperatur stabil ist.',
         sections: [
           {
             id: 'EXP:PHASENDIAGRAMM',
             kind: 'experiment',
             title: 'Experiment: Phasendiagramm Wasser',
-            summary: 'Druck-Temperatur-Canvas: drei Phasenbereiche (Eis, Wasser, Dampf) farbig. Slider fuer Druck (0.001-200 bar) und Temperatur (-50 bis 200 Grad). Punkt bewegt sich durch Diagramm — aktueller Aggregatzustand live. Tripelpunkt und kritischer Punkt markiert.',
+            summary: 'Druck-Temperatur-Canvas: drei Phasenbereiche (Eis, Wasser, Dampf) farbig. Slider für Druck (0.001-200 bar) und Temperatur (-50 bis 200 Grad). Punkt bewegt sich durch Diagramm — aktueller Aggregatzustand live. Tripelpunkt und kritischer Punkt markiert.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:AGGREGAT-2',
             kind: 'quiz',
-            title: 'Quiz: Phasenuebergaenge',
-            summary: 'Was ist Sublimation, Tripelpunkt erklaeren, warum Gefrierschrank-Eis sublimiert.',
+            title: 'Quiz: Phasenübergänge',
+            summary: 'Was ist Sublimation, Tripelpunkt erklären, warum Gefrierschrank-Eis sublimiert.',
             depthPoints: 15,
           },
         ],
@@ -1632,7 +1632,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-ANOMALIE-0001',
     title: 'Warum platzen Wasserleitungen im Winter von innen',
-    subtitle: 'Die Dichteanomalie des Wassers: warum Eis auf Wasser schwimmt — und was das fuer das Leben auf der Erde bedeutet.',
+    subtitle: 'Die Dichteanomalie des Wassers: warum Eis auf Wasser schwimmt — und was das für das Leben auf der Erde bedeutet.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3003',
     kxfModuleId: 'LRN:SSF:PHY-3003',
@@ -1642,7 +1642,7 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Dichte-Temperatur-Kurve: Maximum bei 4 Grad sichtbar, interaktiver Punkt',
-        'Eis-Kristallstruktur: hexagonales Gitter vs. fluessiges Wasser animiert',
+        'Eis-Kristallstruktur: hexagonales Gitter vs. flüssiges Wasser animiert',
         'Rohr-Spreng-Simulation: Volumenausdehnung beim Gefrieren live'
       ]
     },
@@ -1652,14 +1652,14 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:ANOMALIE-DICHTE',
         title: 'Das Maximum bei 4 Grad',
         entryQuestion: 'Warum sinkt ein Stein im Wasser — aber Eis schwimmt oben?',
-        takeaway: 'Wasser ist bei 4 Grad am dichtesten — nicht bei 0 Grad. Eis hat eine offene Kristallstruktur und ist leichter als fluessiges Wasser. Deshalb schwimmt es. Das rettet das Leben in Seen im Winter.',
+        takeaway: 'Wasser ist bei 4 Grad am dichtesten — nicht bei 0 Grad. Eis hat eine offene Kristallstruktur und ist leichter als flüssiges Wasser. Deshalb schwimmt es. Das rettet das Leben in Seen im Winter.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:ANOMALIE-ROHR' },
         sections: [
           {
             id: 'OBS:EIS-SCHWIMMT',
             kind: 'observation',
-            title: 'Beobachtung: Eiswuerfel im Glas',
-            summary: 'Eiswuerfel ins Wasser — sie schwimmen. Steine sinken. Fast alles sinkt wenn es fest wird. Wasser macht das Gegenteil: Eis ist leichter als fluessiges Wasser. Das ist physikalisch aussergewoehnlich.',
+            title: 'Beobachtung: Eiswürfel im Glas',
+            summary: 'Eiswürfel ins Wasser — sie schwimmen. Steine sinken. Fast alles sinkt wenn es fest wird. Wasser macht das Gegenteil: Eis ist leichter als flüssiges Wasser. Das ist physikalisch außergewöhnlich.',
             depthPoints: 4,
           },
           {
@@ -1682,21 +1682,21 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:ANOMALIE-ROHR',
         title: 'Warum platzen Rohre',
-        entryQuestion: 'Wasser dehnt sich beim Gefrieren um 9% aus — was bedeutet das fuer ein geschlossenes Rohr?',
-        takeaway: 'Wasser dehnt sich beim Gefrieren aus. In einem geschlossenen Rohr entsteht Druck von bis zu 2500 bar — genug um Stahl zu sprengen. Praeventiv: Rohre entleeren oder isolieren.',
+        entryQuestion: 'Wasser dehnt sich beim Gefrieren um 9% aus — was bedeutet das für ein geschlossenes Rohr?',
+        takeaway: 'Wasser dehnt sich beim Gefrieren aus. In einem geschlossenen Rohr entsteht Druck von bis zu 2500 bar — genug um Stahl zu sprengen. Präventiv: Rohre entleeren oder isolieren.',
         sections: [
           {
             id: 'OBS:ROHR-WINTER',
             kind: 'observation',
             title: 'Beobachtung: Geborstene Wasserleitung',
-            summary: 'Nach einem Kälteeinbruch: Wasserleitung geplatzt, obwohl das Rohr aus solidem Kupfer war. Nicht der Frost hat das Rohr zerstoert — sondern das Wasser darin beim Gefrieren.',
+            summary: 'Nach einem Kälteeinbruch: Wasserleitung geplatzt, obwohl das Rohr aus solidem Kupfer war. Nicht der Frost hat das Rohr zerstört — sondern das Wasser darin beim Gefrieren.',
             depthPoints: 4,
           },
           {
             id: 'EXP:ROHR-SPRENGUNG',
             kind: 'experiment',
             title: 'Experiment: Volumenausdehnung und Druck',
-            summary: 'Rohr-Querschnitt Canvas. Temperatur-Slider: 10 bis -10 Grad. Wasser-Volumen waechst beim Uebergang 0 Grad um 9%. Druck-Anzeige steigt: bei geschlossenem Rohr bis 2500 bar. Rohr-Material-Slider: Kupfer bricht fruehzeitig, Stahl spaeter, Kunststoff gibt nach.',
+            summary: 'Rohr-Querschnitt Canvas. Temperatur-Slider: 10 bis -10 Grad. Wasser-Volumen wächst beim Übergang 0 Grad um 9%. Druck-Anzeige steigt: bei geschlossenem Rohr bis 2500 bar. Rohr-Material-Slider: Kupfer bricht frühzeitig, Stahl später, Kunststoff gibt nach.',
             interactive: true,
             depthPoints: 8,
           },
@@ -1714,8 +1714,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-WASSER-OBERFLAECHE-0001',
-    title: 'Warum kann eine Bueroklamme auf Wasser schwimmen',
-    subtitle: 'Oberflaechenspannung, Kohaesion und Kapillarkraft — warum Wasser an sich selbst klebt.',
+    title: 'Warum kann eine Büroklamme auf Wasser schwimmen',
+    subtitle: 'Oberflächenspannung, Kohäsion und Kapillarkraft — warum Wasser an sich selbst klebt.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3004',
     kxfModuleId: 'LRN:SSF:PHY-3004',
@@ -1724,9 +1724,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Oberflaechenspannungs-Canvas: Molekuelkraefte an Oberflaeche vs. Inneres',
-        'Kontaktwinkel-Simulator: Wasser auf verschiedenen Oberflaechen (hydrophil/hydrophob)',
-        'Kapillar-Experiment: Roehren-Durchmesser-Slider — Steighoehe live'
+        'Oberflächenspannungs-Canvas: Molekülkräfte an Oberfläche vs. Inneres',
+        'Kontaktwinkel-Simulator: Wasser auf verschiedenen Oberflächen (hydrophil/hydrophob)',
+        'Kapillar-Experiment: Röhren-Durchmesser-Slider — Steighöhe live'
       ]
     },
     unlocks: ['PHY:SURFACE-TENSION', 'PHY:CAPILLARY-ACTION', 'PHY:CONTACT-ANGLE'],
@@ -1735,44 +1735,44 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:OBERF-SPANNUNG',
         title: 'Die Haut des Wassers',
         entryQuestion: 'Warum kann eine Stecknadelspitze auf Wasser schwimmen — obwohl Stahl viel dichter ist?',
-        takeaway: 'Wassermolekuele an der Oberflaeche haben keine Nachbarn nach oben — sie werden staerker nach unten und zur Seite gezogen. Das erzeugt eine Spannung in der Oberflaeche: eine Art elastische Haut.',
+        takeaway: 'Wassermoleküle an der Oberfläche haben keine Nachbarn nach oben — sie werden stärker nach unten und zur Seite gezogen. Das erzeugt eine Spannung in der Oberfläche: eine Art elastische Haut.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:OBERF-KAPILLAR' },
         sections: [
           {
             id: 'OBS:BUEROKLAMME',
             kind: 'observation',
-            title: 'Beobachtung: Bueroklamme auf Wasser',
-            summary: 'Vorsichtig eine Bueroklamme auf Wasser legen — sie schwimmt. Nicht weil sie leicht ist (Stahl ist 8x dichter als Wasser), sondern weil die Wasseroberflaeche sie traegt wie eine Haut. Wasserlaeufer-Insekten nutzen dasselbe Prinzip.',
+            title: 'Beobachtung: Büroklammer auf Wasser',
+            summary: 'Vorsichtig eine Büroklamme auf Wasser legen — sie schwimmt. Nicht weil sie leicht ist (Stahl ist 8x dichter als Wasser), sondern weil die Wasseroberfläche sie trägt wie eine Haut. Wasserläufer-Insekten nutzen dasselbe Prinzip.',
             depthPoints: 4,
           },
           {
             id: 'EXP:OBERFLSPANNUNG',
             kind: 'experiment',
-            title: 'Experiment: Oberflaechenspannung',
-            summary: 'Canvas: Querschnitt durch Wasseroberflaeche. Innere Molekuele: Kraefte von allen Seiten (ausgeglichen). Oberflaechen-Molekuele: Kraefte nur nach unten und zur Seite. Temperatur-Slider: je waermer, desto schwaecher die Spannung. Tensid-Slider: Spuelimittel zerstoert die Spannung sofort.',
+            title: 'Experiment: Oberflächenspannung',
+            summary: 'Canvas: Querschnitt durch Wasseroberfläche. Innere Moleküle: Kräfte von allen Seiten (ausgeglichen). Oberflächen-Moleküle: Kräfte nur nach unten und zur Seite. Temperatur-Slider: je wärmer, desto schwächer die Spannung. Tensid-Slider: Spülmittel zerstört die Spannung sofort.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:OBERF-1',
             kind: 'quiz',
-            title: 'Quiz: Oberflaechenspannung',
-            summary: 'Warum haben Oberflaechen-Molekuele mehr Energie, warum zerstoert Spuelmittel die Spannung, warum Insekten auf Wasser laufen koennen.',
+            title: 'Quiz: Oberflächenspannung',
+            summary: 'Warum haben Oberflächen-Moleküle mehr Energie, warum zerstört Spülmittel die Spannung, warum Insekten auf Wasser laufen können.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:OBERF-KAPILLAR',
-        title: 'Wasser steigt aufwaerts',
-        entryQuestion: 'Wie kommt Wasser vom Boden bis in die Blaetter eines 30 Meter hohen Baumes?',
-        takeaway: 'Kapillarkraft: Wasser klebt an engen Roehren und zieht sich selbst nach oben. Je enger die Roehre, desto hoeher steigt es. Baeume nutzen Millionen haarfeiner Roehren — das Holz ist ihr Transportsystem.',
+        title: 'Wasser steigt aufwärts',
+        entryQuestion: 'Wie kommt Wasser vom Boden bis in die Blätter eines 30 Meter hohen Baumes?',
+        takeaway: 'Kapillarkraft: Wasser klebt an engen Röhren und zieht sich selbst nach oben. Je enger die Röhre, desto höher steigt es. Bäume nutzen Millionen haarfeiner Röhren — das Holz ist ihr Transportsystem.',
         sections: [
           {
             id: 'EXP:KAPILLAR',
             kind: 'experiment',
             title: 'Experiment: Kapillarsteigung',
-            summary: 'Mehrere Glasroehren verschiedener Durchmesser (0.1 bis 5 mm) im Wasserbehaelter. Hoehe des Wasseranstiegs live: h = 2γcosθ / (ρgr). Durchmesser-Slider: enger = hoeher. Fluessigkeits-Slider: Quecksilber sinkt (hydrophob), Wasser steigt (hydrophil).',
+            summary: 'Mehrere Glasröhren verschiedener Durchmesser (0.1 bis 5 mm) im Wasserbehälter. Höhe des Wasseranstiegs live: h = 2γcosθ / (ρgr). Durchmesser-Slider: enger = höher. Flüssigkeits-Slider: Quecksilber sinkt (hydrophob), Wasser steigt (hydrophil).',
             interactive: true,
             depthPoints: 8,
           },
@@ -1780,7 +1780,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:OBERF-2',
             kind: 'quiz',
             title: 'Quiz: Kapillarkraft',
-            summary: 'Warum steigt Wasser in engen Roehren, warum sinkt Quecksilber statt zu steigen, wie hoch kann Kapillarsteigung gehen.',
+            summary: 'Warum steigt Wasser in engen Röhren, warum sinkt Quecksilber statt zu steigen, wie hoch kann Kapillarsteigung gehen.',
             depthPoints: 15,
           },
         ],
@@ -1790,7 +1790,7 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-WASSER-DAMPF-0001',
-    title: 'Warum trocknet Waesche auch im Winter draussen',
+    title: 'Warum trocknet Wäsche auch im Winter draußen',
     subtitle: 'Verdunstung, Sublimation, Dampfdruck und relative Luftfeuchtigkeit — Wasser wechselt den Aggregatzustand auch ohne zu kochen.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3005',
@@ -1800,9 +1800,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Dampfdruck-Kurve: Temperatur-Slider → Saettigungsdampfdruck live',
+        'Dampfdruck-Kurve: Temperatur-Slider → Sättigungsdampfdruck live',
         'Relative-Feuchte-Canvas: Taupunkt, wann kondensiert Wasser an Scheibe',
-        'Verdunstungs-Simulator: Wind, Temperatur, Feuchte → Trockenzeit Waesche'
+        'Verdunstungs-Simulator: Wind, Temperatur, Feuchte → Trockenzeit Wäsche'
       ]
     },
     unlocks: ['PHY:VAPOR-PRESSURE', 'PHY:DEW-POINT', 'PHY:SUBLIMATION'],
@@ -1810,22 +1810,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:DAMPF-VERDUNSTUNG',
         title: 'Wasser verdampft ohne zu kochen',
-        entryQuestion: 'Warum wird eine Pfuetze trocken — obwohl es nie 100 Grad warm wird?',
-        takeaway: 'Nicht alle Wassermolekuele brauchen dieselbe Energie. Einige an der Oberflaeche haben genug kinetische Energie um zu entweichen — auch bei 20 Grad. Das ist Verdunstung: keine Temperaturgrenze, nur Wahrscheinlichkeit.',
+        entryQuestion: 'Warum wird eine Pfütze trocken — obwohl es nie 100 Grad warm wird?',
+        takeaway: 'Nicht alle Wassermoleküle brauchen dieselbe Energie. Einige an der Oberfläche haben genug kinetische Energie um zu entweichen — auch bei 20 Grad. Das ist Verdunstung: keine Temperaturgrenze, nur Wahrscheinlichkeit.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:DAMPF-FEUCHTE' },
         sections: [
           {
             id: 'OBS:PFUETZE',
             kind: 'observation',
-            title: 'Beobachtung: Die verschwindende Pfuetze',
-            summary: 'Nach dem Regen: Pfuetze auf dem Asphalt. Keine Sonne, 15 Grad, leichter Wind. Nach zwei Stunden: weg. Das Wasser ist nicht weggeflossen — es ist in die Luft gegangen. Bei 15 Grad. Ohne zu kochen.',
+            title: 'Beobachtung: Die verschwindende Pfütze',
+            summary: 'Nach dem Regen: Pfütze auf dem Asphalt. Keine Sonne, 15 Grad, leichter Wind. Nach zwei Stunden: weg. Das Wasser ist nicht weggeflossen — es ist in die Luft gegangen. Bei 15 Grad. Ohne zu kochen.',
             depthPoints: 4,
           },
           {
             id: 'EXP:VERDUNSTUNG-RATE',
             kind: 'experiment',
             title: 'Experiment: Was beeinflusst die Verdunstung?',
-            summary: 'Drei Slider: Temperatur (0-40 Grad), Wind (0-10 m/s), relative Feuchte (0-100%). Verdunstungsrate-Balken passt sich an. Extremfall: 40 Grad, Wind 10 m/s, Feuchte 0% — maximale Verdunstung. Waesche-Trockenzeit-Anzeige.',
+            summary: 'Drei Slider: Temperatur (0-40 Grad), Wind (0-10 m/s), relative Feuchte (0-100%). Verdunstungsrate-Balken passt sich an. Extremfall: 40 Grad, Wind 10 m/s, Feuchte 0% — maximale Verdunstung. Wäsche-Trockenzeit-Anzeige.',
             interactive: true,
             depthPoints: 8,
           },
@@ -1833,7 +1833,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DAMPF-1',
             kind: 'quiz',
             title: 'Quiz: Verdunstung',
-            summary: 'Warum verdunstet Wasser unter 100 Grad, was beschleunigt Verdunstung, warum trocknet Waesche im Wind schneller.',
+            summary: 'Warum verdunstet Wasser unter 100 Grad, was beschleunigt Verdunstung, warum trocknet Wäsche im Wind schneller.',
             depthPoints: 12,
           },
         ],
@@ -1841,8 +1841,8 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:DAMPF-FEUCHTE',
         title: 'Beschlagene Scheiben und Taupunkt',
-        entryQuestion: 'Warum beschlaegt die Fensterscheibe im Winter innen — und nicht aussen?',
-        takeaway: 'Luft kann nur eine begrenzte Menge Wasserdampf halten — abhaengig von der Temperatur. Kuehlt die warme Innenluft an der kalten Scheibe ab, unterschreitet sie den Taupunkt: Wasser kondensiert. Innen, weil die Scheibe innen kalt ist.',
+        entryQuestion: 'Warum beschlägt die Fensterscheibe im Winter innen — und nicht außen?',
+        takeaway: 'Luft kann nur eine begrenzte Menge Wasserdampf halten — abhängig von der Temperatur. Kühlt die warme Innenluft an der kalten Scheibe ab, unterschreitet sie den Taupunkt: Wasser kondensiert. Innen, weil die Scheibe innen kalt ist.',
         sections: [
           {
             id: 'EXP:TAUPUNKT',
@@ -1856,7 +1856,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:DAMPF-2',
             kind: 'quiz',
             title: 'Quiz: Luftfeuchtigkeit und Taupunkt',
-            summary: 'Was ist relativer Feuchte, Taupunkt berechnen, warum Lueften im Winter gegen Schimmel hilft.',
+            summary: 'Was ist relativer Feuchte, Taupunkt berechnen, warum Lüften im Winter gegen Schimmel hilft.',
             depthPoints: 15,
           },
         ],
@@ -1866,8 +1866,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:CHE-WASSER-LOESUNG-0001',
-    title: 'Warum loest Wasser fast alles — aber nicht Oel',
-    subtitle: 'Hydratation, Ionen-Gitter und das Prinzip Gleiches loest Gleiches — warum der Dipol entscheidet was sich loest.',
+    title: 'Warum löst Wasser fast alles — aber nicht Öl',
+    subtitle: 'Hydratation, Ionen-Gitter und das Prinzip Gleiches löst Gleiches — warum der Dipol entscheidet was sich löst.',
     status: 'prototype',
     sourceModuleId: 'SSF-CHE-3001',
     kxfModuleId: 'LRN:SSF:CHE-3001',
@@ -1876,9 +1876,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Salz-Loesungs-Animation: Na+ und Cl- werden von Wassermolekuelen umhueltt',
-        'Loeslichkeits-Slider: Temperatur vs. Loeslichkeit verschiedener Stoffe',
-        'Polar/Unpolar-Sortierer: welcher Stoff loest sich in Wasser, welcher in Oel'
+        'Salz-Lösungs-Animation: Na+ und Cl- werden von Wassermolekülen umhüllt',
+        'Löslichkeits-Slider: Temperatur vs. Löslichkeit verschiedener Stoffe',
+        'Polar/Unpolar-Sortierer: welcher Stoff löst sich in Wasser, welcher in Öl'
       ]
     },
     unlocks: ['CHEM:HYDRATION', 'CHEM:ION-DISSOLUTION', 'CHEM:SOLUBILITY'],
@@ -1887,52 +1887,52 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:LOESUNG-SALZ',
         title: 'Wie Salz verschwindet',
         entryQuestion: 'Warum verschwindet Kochsalz im Wasser — obwohl es ein fester Kristall war?',
-        takeaway: 'Wasser-Molekuele sind Dipole — sie umgeben Natrium- und Chlorid-Ionen und reissen sie aus dem Kristallgitter. Das Salz loest sich nicht auf — es wird Molekuel fuer Molekuel vom Wasser umhueltt und in Loesung getragen.',
+        takeaway: 'Wasser-Moleküle sind Dipole — sie umgeben Natrium- und Chlorid-Ionen und reißen sie aus dem Kristallgitter. Das Salz löst sich nicht auf — es wird Molekül für Molekül vom Wasser umhüllt und in Lösung getragen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:LOESUNG-POLAR' },
         sections: [
           {
             id: 'OBS:SALZ-WASSER',
             kind: 'observation',
             title: 'Beobachtung: Salz im Wasser',
-            summary: 'Ein Loeffel Salz ins Wasser — Umruehren, das Salz verschwindet. Das Wasser sieht genauso aus wie vorher. Wo ist das Salz hin? Es ist noch da — aber unsichtbar verteilt.',
+            summary: 'Ein Löffel Salz ins Wasser — Umrühren, das Salz verschwindet. Das Wasser sieht genauso aus wie vorher. Wo ist das Salz hin? Es ist noch da — aber unsichtbar verteilt.',
             depthPoints: 4,
           },
           {
             id: 'EXP:HYDRATATION',
             kind: 'experiment',
             title: 'Experiment: Hydratation von Ionen',
-            summary: 'NaCl-Kristallgitter Canvas. Wasser-Slider: Molekuele naehern sich. Na+ wird von negativ-Ende der Wassermolekuele umgeben (Animation), Cl- vom positiv-Ende. Kristall loest sich auf. Hydratationsenergie vs. Gitterenergie als Balken.',
+            summary: 'NaCl-Kristallgitter Canvas. Wasser-Slider: Moleküle nähern sich. Na+ wird von negativ-Ende der Wassermoleküle umgeben (Animation), Cl- vom positiv-Ende. Kristall löst sich auf. Hydratationsenergie vs. Gitterenergie als Balken.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:LOESUNG-1',
             kind: 'quiz',
-            title: 'Quiz: Loesungsvorgang',
-            summary: 'Was ist Hydratation, warum loest Wasser Salz aber nicht Zucker als Ion, Saetigungsgrenze erklaeren.',
+            title: 'Quiz: Lösungsvorgang',
+            summary: 'Was ist Hydratation, warum löst Wasser Salz aber nicht Zucker als Ion, Sättigungsgrenze erklären.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:LOESUNG-POLAR',
-        title: 'Gleiches loest Gleiches',
-        entryQuestion: 'Warum loest Benzin Fett — aber Wasser nicht?',
-        takeaway: 'Polare Loesungsmittel (Wasser) loesen polare und ionische Stoffe. Unpolare Loesungsmittel (Benzin, Oel) loesen unpolare Stoffe. Das Prinzip heisst Similia similibus solvuntur — Gleiches loest Gleiches.',
+        title: 'Gleiches löst Gleiches',
+        entryQuestion: 'Warum löst Benzin Fett — aber Wasser nicht?',
+        takeaway: 'Polare Lösungsmittel (Wasser) lösen polare und ionische Stoffe. Unpolare Lösungsmittel (Benzin, Öl) lösen unpolare Stoffe. Das Prinzip heißt Similia similibus solvuntur — Gleiches löst Gleiches.',
         sections: [
           {
             id: 'EXP:POLAR-SORTIERER',
             kind: 'experiment',
-            title: 'Experiment: Was loest sich wo?',
-            summary: 'Zwei Behaelter: Wasser und Oel. Stoffe per Klick zuordnen: Salz (Wasser), Zucker (Wasser), Fett (Oel), Farbe (je nach Typ), Alkohol (beides). Richtig: gruene Animation. Falsch: Stoff bleibt an Oberflaeche. Molekuel-Struktur als Hinweis.',
+            title: 'Experiment: Was löst sich wo?',
+            summary: 'Zwei Behälter: Wasser und Öl. Stoffe per Klick zuordnen: Salz (Wasser), Zucker (Wasser), Fett (Öl), Farbe (je nach Typ), Alkohol (beides). Richtig: grüne Animation. Falsch: Stoff bleibt an Oberfläche. Molekül-Struktur als Hinweis.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:LOESUNG-2',
             kind: 'quiz',
-            title: 'Quiz: Loeslichkeit',
-            summary: 'Similia similibus, warum Alkohol in beidem loeslich, praktische Anwendung beim Entfernen von Flecken.',
+            title: 'Quiz: Löslichkeit',
+            summary: 'Similia similibus, warum Alkohol in beidem löslich, praktische Anwendung beim Entfernen von Flecken.',
             depthPoints: 15,
           },
         ],
@@ -1942,8 +1942,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-WASSER-WAERME-0001',
-    title: 'Warum braucht Wasser so lange zum Kochen — aber kuehlt so langsam ab',
-    subtitle: 'Spezifische Waermekapazitaet, Wasser als Waermespeicher und warum das Klima ohne Ozeane unmoeglich waere.',
+    title: 'Warum braucht Wasser so lange zum Kochen — aber kühlt so langsam ab',
+    subtitle: 'Spezifische Wärmekapazität, Wasser als Wärmespeicher und warum das Klima ohne Ozeane unmöglich wäre.',
     status: 'prototype',
     sourceModuleId: 'SSF-PHY-3006',
     kxfModuleId: 'LRN:SSF:PHY-3006',
@@ -1952,9 +1952,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Waermekapazitaets-Vergleich: Wasser vs. Eisen vs. Luft vs. Sand — Slider',
+        'Wärmekapazitäts-Vergleich: Wasser vs. Eisen vs. Luft vs. Sand — Slider',
         'Kochzeit-Rechner: Masse, Anfangstemperatur, Herdleistung → Zeit live',
-        'Klimaeffekt-Visualisierung: Kuestenklima vs. Kontinentalklima'
+        'Klimaeffekt-Visualisierung: Küstenklima vs. Kontinentalklima'
       ]
     },
     unlocks: ['PHY:HEAT-CAPACITY', 'PHY:THERMAL-MASS', 'ENV:OCEAN-CLIMATE'],
@@ -1962,45 +1962,45 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:WAERME-KAPAZITAET',
         title: 'Warum Wasser so viel Energie speichert',
-        entryQuestion: 'Warum wird Sand am Strand so viel heisser als das Meer daneben — obwohl beide dieselbe Sonne abbekommen?',
-        takeaway: 'Wasser hat eine aussergewoehnlich hohe spezifische Waermekapazitaet: 4186 J/(kg·K) — 5x mehr als Sand, 10x mehr als Eisen. Es braucht viel Energie um sich zu erwaermen — und gibt sie genauso langsam wieder ab.',
+        entryQuestion: 'Warum wird Sand am Strand so viel heißer als das Meer daneben — obwohl beide dieselbe Sonne abbekommen?',
+        takeaway: 'Wasser hat eine außergewöhnlich hohe spezifische Wärmekapazität: 4186 J/(kg·K) — 5x mehr als Sand, 10x mehr als Eisen. Es braucht viel Energie um sich zu erwärmen — und gibt sie genauso langsam wieder ab.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:WAERME-KUECHE' },
         sections: [
           {
             id: 'OBS:SAND-MEER',
             kind: 'observation',
             title: 'Beobachtung: Sand und Meer',
-            summary: 'Mittags am Strand: der Sand brennt unter den Fuessen — das Wasser ist angenehm kuehl. Abends: der Sand ist kalt — das Wasser noch warm. Gleiche Sonne, gleiches Material? Nein.',
+            summary: 'Mittags am Strand: der Sand brennt unter den Füßen — das Wasser ist angenehm kühl. Abends: der Sand ist kalt — das Wasser noch warm. Gleiche Sonne, gleiches Material? Nein.',
             depthPoints: 4,
           },
           {
             id: 'EXP:WAERMEKAPAZITAET',
             kind: 'experiment',
-            title: 'Experiment: Waermekapazitaet im Vergleich',
-            summary: 'Vier Behaelter: Wasser, Sand, Eisen, Luft. Gleiche Energie-Zufuhr-Slider. Temperatur-Anzeige: Wasser steigt am langsamsten. Formel: Q = m·c·DeltaT. Material-Slider: c-Wert live. Kochzeit-Rechner fuer 1 Liter Wasser.',
+            title: 'Experiment: Wärmekapazität im Vergleich',
+            summary: 'Vier Behälter: Wasser, Sand, Eisen, Luft. Gleiche Energie-Zufuhr-Slider. Temperatur-Anzeige: Wasser steigt am langsamsten. Formel: Q = m·c·DeltaT. Material-Slider: c-Wert live. Kochzeit-Rechner für 1 Liter Wasser.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:WAERME-1',
             kind: 'quiz',
-            title: 'Quiz: Waermekapazitaet',
-            summary: 'Was ist spezifische Waermekapazitaet, Berechnung Q=mcT, warum braucht 1L Wasser ca. 7 Minuten zum Kochen.',
+            title: 'Quiz: Wärmekapazität',
+            summary: 'Was ist spezifische Wärmekapazität, Berechnung Q=mcT, warum braucht 1L Wasser ca. 7 Minuten zum Kochen.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:WAERME-KUECHE',
-        title: 'Wasser in der Kueche und im Klima',
-        entryQuestion: 'Warum sind Kuestenstaedte im Sommer kuehl und im Winter mild — verglichen mit Staedten im Landesinneren?',
-        takeaway: 'Ozeane sind gigantische Waermespeicher. Sie nehmen im Sommer Waerme auf und geben sie im Winter ab — das glaettet das Klima. Ohne die hohe Waermekapazitaet des Wassers waere das Klima auf der Erde viel extremer.',
+        title: 'Wasser in der Küche und im Klima',
+        entryQuestion: 'Warum sind Küstenstädte im Sommer kühl und im Winter mild — verglichen mit Städten im Landesinneren?',
+        takeaway: 'Ozeane sind gigantische Wärmespeicher. Sie nehmen im Sommer Wärme auf und geben sie im Winter ab — das glättet das Klima. Ohne die hohe Wärmekapazität des Wassers wäre das Klima auf der Erde viel extremer.',
         sections: [
           {
             id: 'EXP:KLIMA-EFFEKT',
             kind: 'experiment',
-            title: 'Experiment: Kuesten- vs. Kontinentalklima',
-            summary: 'Jahresverlauf-Canvas: zwei Kurven — Kuestenstadt und Binnenstadt. Ozean-Abstand-Slider: je weiter vom Meer, desto extremere Temperaturschwankungen. Wasser-Anteil-Slider: mehr Wasser = glaettere Kurve. Reale Beispiele: Hamburg vs. Moskau.',
+            title: 'Experiment: Küsten- vs. Kontinentalklima',
+            summary: 'Jahresverlauf-Canvas: zwei Kurven — Küstenstadt und Binnenstadt. Ozean-Abstand-Slider: je weiter vom Meer, desto extremere Temperaturschwankungen. Wasser-Anteil-Slider: mehr Wasser = glättere Kurve. Reale Beispiele: Hamburg vs. Moskau.',
             interactive: true,
             depthPoints: 8,
           },
@@ -2008,7 +2008,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:WAERME-2',
             kind: 'quiz',
             title: 'Quiz: Wasser als Klimaregler',
-            summary: 'Warum Kuestenstaedte mildes Klima, Berechnung Waermemenge fuer Ozean, warum Wasser ideal als Kuehlmittel.',
+            summary: 'Warum Küstenstädte mildes Klima, Berechnung Wärmemenge für Ozean, warum Wasser ideal als Kühlmittel.',
             depthPoints: 15,
           },
         ],
@@ -3537,7 +3537,7 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['Prerequisite links', 'Unlock mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Molekuel-Baukasten: C, H, O zu Monosaccharid zusammensetzen',
+        'Molekül-Baukasten: C, H, O zu Monosaccharid zusammensetzen',
         'Zucker-Vergleich: Glucose vs. Ribose vs. Erythrulose — Strukturen live',
         'DNA-Baustein-Animation: Ribose als Rückgrat der RNA'
       ]
@@ -4289,7 +4289,7 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:ECO-KREDIT-0001',
-    title: 'Was ist ein Kredit — und warum gibt jemand heute etwas das erst spaeter zurueckkommt',
+    title: 'Was ist ein Kredit — und warum gibt jemand heute etwas das erst später zurückkommt',
     subtitle: 'Kreditgeber, Kreditnehmer, Laufzeit und Tilgung: wie geliehenes Geld funktioniert und was es wirklich kostet.',
     status: 'prototype',
     sourceModuleId: 'ECO-L0-000001',
@@ -4301,7 +4301,7 @@ export const learningPaths: LearningPath[] = [
       ssf: [
         'Kredit-Simulator: Betrag, Laufzeit, Zinssatz → Monatsrate und Gesamtkosten live',
         'Tilgungsplan-Visualisierung: wie viel geht jeden Monat an Zinsen vs. Tilgung',
-        'Vergleich: Kreditbetrag vs. tatsaechliche Rueckzahlung'
+        'Vergleich: Kreditbetrag vs. tatsächliche Rückzahlung'
       ]
     },
     unlocks: ['ECO:CREDIT-BASICS', 'ECO:LOAN-MECHANICS', 'NOXIA:BANK-CREDIT-TAB'],
@@ -4309,8 +4309,8 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KREDIT-WAS',
         title: 'Was ist ein Kredit?',
-        entryQuestion: 'Warum gibt jemand heute Geld her — obwohl er es erst spaeter zurueckbekommt?',
-        takeaway: 'Ein Kredit ist eine Kapitalueberlassung auf Zeit: der Kreditgeber verzichtet voruebergehend auf sein Geld und bekommt es spaeter mit Zinsen zurueck. Der Kreditnehmer kann heute mehr ausgeben als er hat — zahlt dafuer aber mehr zurueck als er bekommen hat.',
+        entryQuestion: 'Warum gibt jemand heute Geld her — obwohl er es erst später zurückbekommt?',
+        takeaway: 'Ein Kredit ist eine Kapitalüberlassung auf Zeit: der Kreditgeber verzichtet vorübergehend auf sein Geld und bekommt es später mit Zinsen zurück. Der Kreditnehmer kann heute mehr ausgeben als er hat — zahlt dafür aber mehr zurück als er bekommen hat.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:KREDIT-KOSTEN' },
         sections: [
           {
@@ -4324,7 +4324,7 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:GAUSS',
             kind: 'experiment',
             title: 'Experiment: Kredit-Grundstruktur',
-            summary: 'Drei Schieberegler: Kreditbetrag (100-10.000 EUR), Laufzeit (1-60 Monate), Zinssatz (0-15%). Ausgabe: Monatsrate, Gesamtrueckzahlung, Zinsanteil in Euro und Prozent. Balken zeigt Verhraeltnis Tilgung zu Zinsen.',
+            summary: 'Drei Schieberegler: Kreditbetrag (100-10.000 EUR), Laufzeit (1-60 Monate), Zinssatz (0-15%). Ausgabe: Monatsrate, Gesamtrückzahlung, Zinsanteil in Euro und Prozent. Balken zeigt Verhältnis Tilgung zu Zinsen.',
             interactive: true,
             depthPoints: 7,
           },
@@ -4332,7 +4332,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:KREDIT-1',
             kind: 'quiz',
             title: 'Quiz: Kreditgrundlagen',
-            summary: 'Was ist der Unterschied Kredit vs. Geschenk vs. Einkommen, wer ist Kreditgeber und wer Kreditnehmer, warum zahlt man mehr zurueck als man bekommen hat.',
+            summary: 'Was ist der Unterschied Kredit vs. Geschenk vs. Einkommen, wer ist Kreditgeber und wer Kreditnehmer, warum zahlt man mehr zurück als man bekommen hat.',
             depthPoints: 12,
           },
         ],
@@ -4340,14 +4340,14 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KREDIT-KOSTEN',
         title: 'Was ein Kredit wirklich kostet',
-        entryQuestion: 'Warum zahlt man am Ende mehr zurueck als man geliehen hat — und wie viel mehr?',
-        takeaway: 'Die Differenz zwischen Rueckzahlung und Kreditbetrag sind die Zinskosten. Je laenger die Laufzeit und je hoeher der Zinssatz, desto teurer wird der Kredit. Ein langer Kredit mit niedrigem Zinssatz kann teurer sein als ein kurzer mit hohem.',
+        entryQuestion: 'Warum zahlt man am Ende mehr zurück als man geliehen hat — und wie viel mehr?',
+        takeaway: 'Die Differenz zwischen Rückzahlung und Kreditbetrag sind die Zinskosten. Je länger die Laufzeit und je höher der Zinssatz, desto teurer wird der Kredit. Ein langer Kredit mit niedrigem Zinssatz kann teurer sein als ein kurzer mit hohem.',
         sections: [
           {
             id: 'EXP:ARBEITSPUNKT',
             kind: 'experiment',
             title: 'Experiment: Tilgungsplan visualisiert',
-            summary: 'Monat-fuer-Monat-Balken: roter Anteil = Zinsen, gruener Anteil = Tilgung. Am Anfang: viel Zinsen, wenig Tilgung. Am Ende umgekehrt. Laufzeit-Slider zeigt wie sich das Verhaeltnis verschiebt. Gesamtkosten-Vergleich fuer verschiedene Szenarien.',
+            summary: 'Monat-für-Monat-Balken: roter Anteil = Zinsen, grüner Anteil = Tilgung. Am Anfang: viel Zinsen, wenig Tilgung. Am Ende umgekehrt. Laufzeit-Slider zeigt wie sich das Verhältnis verschiebt. Gesamtkosten-Vergleich für verschiedene Szenarien.',
             interactive: true,
             depthPoints: 8,
           },
@@ -4355,7 +4355,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:KREDIT-2',
             kind: 'quiz',
             title: 'Quiz: Kreditkosten',
-            summary: 'Gesamtkosten berechnen, warum laengere Laufzeit mehr Zinsen bedeutet, Unterschied Sollzins vs. Effektivzins.',
+            summary: 'Gesamtkosten berechnen, warum längere Laufzeit mehr Zinsen bedeutet, Unterschied Sollzins vs. Effektivzins.',
             depthPoints: 15,
           },
         ],
@@ -4365,8 +4365,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:ECO-ZINS-0001',
-    title: 'Warum waechst ein Betrag schneller wenn auch die Zinsen verzinst werden',
-    subtitle: 'Einfacher Zins und Zinseszins: lineares versus exponentielles Wachstum — und warum der Unterschied bei langen Zeitraeumen dramatisch wird.',
+    title: 'Warum wächst ein Betrag schneller wenn auch die Zinsen verzinst werden',
+    subtitle: 'Einfacher Zins und Zinseszins: lineares versus exponentielles Wachstum — und warum der Unterschied bei langen Zeiträumen dramatisch wird.',
     status: 'prototype',
     sourceModuleId: 'ECO-L0-000002',
     kxfModuleId: 'LRN:SSF:ECO-L0-000002',
@@ -4377,7 +4377,7 @@ export const learningPaths: LearningPath[] = [
       ssf: [
         'Zinseszins-Simulator: Startkapital, Zinssatz, Jahre → Endkapital live',
         'Vergleichsgraph: linear (einfacher Zins) vs. exponentiell (Zinseszins)',
-        'Verdopplungszeit: Faustregel Regel-70 interaktiv erklaert'
+        'Verdopplungszeit: Faustregel Regel-70 interaktiv erklärt'
       ]
     },
     unlocks: ['ECO:COMPOUND-INTEREST', 'MATH:EXPONENTIAL-GROWTH', 'NOXIA:INVESTMENT-MECHANICS'],
@@ -4393,7 +4393,7 @@ export const learningPaths: LearningPath[] = [
             id: 'OBS:SPARBUCH-ALT',
             kind: 'observation',
             title: 'Beobachtung: Das alte Sparbuch',
-            summary: 'Grossmutter hat 1000 Euro auf ein Sparbuch gelegt, 3% Zinsen pro Jahr, Zinsen werden ausgezahlt. Nach 20 Jahren: 1600 Euro. Klingt gut. Aber war es gut? Das haengt davon ab was mit den ausgezahlten Zinsen passiert ist.',
+            summary: 'Großmutter hat 1000 Euro auf ein Sparbuch gelegt, 3% Zinsen pro Jahr, Zinsen werden ausgezahlt. Nach 20 Jahren: 1600 Euro. Klingt gut. Aber war es gut? Das hängt davon ab was mit den ausgezahlten Zinsen passiert ist.',
             depthPoints: 4,
           },
           {
@@ -4415,9 +4415,9 @@ export const learningPaths: LearningPath[] = [
       },
       {
         id: 'UNIT:ZINS-ESZINS',
-        title: 'Zinseszins — der Unterschied der alles veraendert',
+        title: 'Zinseszins — der Unterschied der alles verändert',
         entryQuestion: 'Was passiert wenn die Zinsen nicht ausgezahlt werden — sondern selbst wieder verzinst werden?',
-        takeaway: 'Zinseszins: die Zinsen werden dem Kapital hinzugefuegt und selbst verzinst. Das Wachstum ist exponentiell — am Anfang kaum sichtbar, spaeter dramatisch. Nach 30 Jahren bei 7% Zins: 1000 Euro werden zu 7612 Euro statt 3100 Euro.',
+        takeaway: 'Zinseszins: die Zinsen werden dem Kapital hinzugefügt und selbst verzinst. Das Wachstum ist exponentiell — am Anfang kaum sichtbar, später dramatisch. Nach 30 Jahren bei 7% Zins: 1000 Euro werden zu 7612 Euro statt 3100 Euro.',
         sections: [
           {
             id: 'OBS:EINSTEIN-ZITAT',
@@ -4631,8 +4631,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:ECO-KREDIT-NOXIA-0001',
-    title: 'Was ist ein Kredit — und warum gibt jemand heute etwas das erst spaeter zurueckkommt',
-    subtitle: 'Zins als Preis fuer Zeit: Kreditsumme, Laufzeit und Rueckzahlung — und wann ein Kredit in NOXIA wirklich lohnt.',
+    title: 'Was ist ein Kredit — und warum gibt jemand heute etwas das erst später zurückkommt',
+    subtitle: 'Zins als Preis für Zeit: Kreditsumme, Laufzeit und Rückzahlung — und wann ein Kredit in NOXIA wirklich lohnt.',
     status: 'prototype',
     sourceModuleId: 'ECO-L0-000001',
     kxfModuleId: 'LRN:SSF:ECO-L0-000001',
@@ -4641,9 +4641,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['ECO-L0-000001 canonical', 'Prerequisite mapping'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Kredit-Rechner: Kreditsumme x Zinssatz x Laufzeit = Gesamtrueckzahlung live',
+        'Kredit-Rechner: Kreditsumme x Zinssatz x Laufzeit = Gesamtrückzahlung live',
         'NOXIA-ROI-Check: Mine 1500 Cr Kredit, +200 Cr/Tick, 75 Cr Zinsen/Tick = 125 Cr Gewinn',
-        'Tilgungsplan: Zinsen- vs. Tilgungsanteil Monat fuer Monat',
+        'Tilgungsplan: Zinsen- vs. Tilgungsanteil Monat für Monat',
       ]
     },
     unlocks: ['ECO:CREDIT-BASICS', 'UNL:NOX:bank-credit', 'NOXIA:BANK-CREDIT-TAB'],
@@ -4651,22 +4651,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KREDIT-GRUNDPRINZIP',
         title: 'Das Grundprinzip des Kredits',
-        entryQuestion: 'Warum gibt jemand heute Geld her — obwohl er es erst spaeter zurueckbekommt?',
-        takeaway: 'Ein Kredit ist ein zeitlicher Tausch: Glaeubigers Verzicht auf heutigen Konsum wird durch Zinsen entschaedigt. Der Schuldner kann heute mehr ausgeben als er hat — zahlt aber mehr zurueck als er bekam. Der Zins ist der Preis fuer diesen Zeitvorteil.',
+        entryQuestion: 'Warum gibt jemand heute Geld her — obwohl er es erst später zurückbekommt?',
+        takeaway: 'Ein Kredit ist ein zeitlicher Tausch: Gläubigers Verzicht auf heutigen Konsum wird durch Zinsen entschädigt. Der Schuldner kann heute mehr ausgeben als er hat — zahlt aber mehr zurück als er bekam. Der Zins ist der Preis für diesen Zeitvorteil.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:KREDIT-NOXIA' },
         sections: [
           {
             id: 'OBS:KREDIT-FAHRRAD',
             kind: 'observation',
             title: 'Das Fahrrad auf Pump',
-            summary: 'Ein Freund kauft ein 800-Euro-Fahrrad mit 200 Euro Erspartem. Er zahlt 50 Euro pro Monat — 18 Monate lang. Gesamtzahlung: 900 Euro. Er hat 100 Euro mehr bezahlt als das Fahrrad kostet. Diese 100 Euro sind die Zinskosten — der Preis dafuer dass er heute fahren kann.',
+            summary: 'Ein Freund kauft ein 800-Euro-Fahrrad mit 200 Euro Erspartem. Er zahlt 50 Euro pro Monat — 18 Monate lang. Gesamtzahlung: 900 Euro. Er hat 100 Euro mehr bezahlt als das Fahrrad kostet. Diese 100 Euro sind die Zinskosten — der Preis dafür dass er heute fahren kann.',
             depthPoints: 4,
           },
           {
             id: 'EXP:GAUSS',
             kind: 'experiment',
             title: 'Experiment: Kredit-Rechner',
-            summary: 'Drei Schieberegler: Kreditsumme (100-10.000), Zinssatz (1-20%), Laufzeit (1-60 Monate). Ausgabe: Monatsrate, Gesamtrueckzahlung, Zinskosten in Euro und Prozent. Tilgungsplan-Balken: rot=Zinsen, gruen=Tilgung. Bei kurzer Laufzeit: viel Tilgung, wenig Zinsen.',
+            summary: 'Drei Schieberegler: Kreditsumme (100-10.000), Zinssatz (1-20%), Laufzeit (1-60 Monate). Ausgabe: Monatsrate, Gesamtrückzahlung, Zinskosten in Euro und Prozent. Tilgungsplan-Balken: rot=Zinsen, grün=Tilgung. Bei kurzer Laufzeit: viel Tilgung, wenig Zinsen.',
             interactive: true,
             depthPoints: 8,
           },
@@ -4690,13 +4690,13 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:KREDIT-NOXIA',
         title: 'Wann lohnt ein Kredit in NOXIA?',
-        entryQuestion: 'Du kannst eine Mine fuer 1.500 Credits kaufen — hast aber nur 200. Lohnt der Kredit?',
-        takeaway: 'Kredit lohnt wenn: Gewinn aus Investition > Zinszahlung pro Zeiteinheit. Mine: +200 Cr/Tick Einnahmen, Kreditkosten 75 Cr/Tick, Gewinn 125 Cr/Tick. ROI positiv — Kredit lohnt. Aber: Bei zu hoher Verschuldung steigt Tilgungslast ueberproportional. Immer ROI vs. Zinslast rechnen.',
+        entryQuestion: 'Du kannst eine Mine für 1.500 Credits kaufen — hast aber nur 200. Lohnt der Kredit?',
+        takeaway: 'Kredit lohnt wenn: Gewinn aus Investition > Zinszahlung pro Zeiteinheit. Mine: +200 Cr/Tick Einnahmen, Kreditkosten 75 Cr/Tick, Gewinn 125 Cr/Tick. ROI positiv — Kredit lohnt. Aber: Bei zu hoher Verschuldung steigt Tilgungslast überproportional. Immer ROI vs. Zinslast rechnen.',
         sections: [
           {
             id: 'EXP:ARBEITSPUNKT',
             kind: 'experiment',
-            title: 'Experiment: ROI-Rechner fuer NOXIA',
+            title: 'Experiment: ROI-Rechner für NOXIA',
             summary: 'Investitions-Rechner: Baukosten (Kredit), Ertrag pro Tick, Zinssatz, Laufzeit. Ausgabe: Break-Even-Tick, Gesamtgewinn, Empfehlung (lohnt/lohnt nicht). Beispiel voreingestellt: Mine 1500 Cr, 5%/Tick, +200 Cr/Tick = Break-Even Tick 10.',
             interactive: true,
             depthPoints: 9,
@@ -4715,7 +4715,7 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:ECO-ZINSESZINS-NOXIA-0001',
-    title: 'Warum waechst ein Schuldenberg schneller als man denkt',
+    title: 'Warum wächst ein Schuldenberg schneller als man denkt',
     subtitle: 'Zinseszins: Wie 10% Zinsen nach 2 Ticks nicht 1.200 sondern 1.210 Credits ergibt — und warum das im Spiel entscheidend ist.',
     status: 'prototype',
     sourceModuleId: 'ECO-L0-000002',
@@ -4734,7 +4734,7 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:ZINSESZINS-EFFEKT',
-        title: 'Der Unterschied der alles aendert',
+        title: 'Der Unterschied der alles ändert',
         entryQuestion: 'Du schuldest 1.000 Credits bei 10% Zinsen pro Tick. Nach 2 Ticks — 1.200 oder 1.210?',
         takeaway: 'Zinseszins: Im zweiten Tick werden nicht 1.000, sondern 1.100 Cr verzinst (weil Tick 1 schon 100 Cr Zinsen addiert hat). Ergebnis: 1.100 x 1.10 = 1.210 Cr. Die 10 Cr Differenz klingt klein — aber bei 5 Ticks: 1.610 statt 1.500. Bei 10 Ticks: 2.594 statt 2.000. Exponentiales Wachstum ist nicht intuitiv.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:ZINSESZINS-REGEL70' },
@@ -4742,7 +4742,7 @@ export const learningPaths: LearningPath[] = [
           {
             id: 'OBS:ZINSESZINS-UEBERRASCHUNG',
             kind: 'observation',
-            title: 'Die ueberraschende Rechnung',
+            title: 'Die überraschende Rechnung',
             summary: '1.000 Credits, 10% Zinsen, 2 Ticks. Intuitiv: 1.000 + 100 + 100 = 1.200 Cr. Aber falsch — im zweiten Tick werden die Zinsen des ersten Ticks mitverzinst: 1.100 x 1.10 = 1.210 Cr. Diese 10 Cr Differenz ist der Zinseszins. Klingt wenig — ist aber der Unterschied zwischen linearem und exponentiellem Wachstum.',
             depthPoints: 4,
           },
@@ -4767,13 +4767,13 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:ZINSESZINS-REGEL70',
         title: 'Die Regel-70 — Verdopplungszeit im Kopf',
         entryQuestion: 'Wie lange dauert es bis eine Schuld sich verdoppelt — und wie rechnet man das schnell?',
-        takeaway: 'Verdopplungszeit (Ticks) ≈ 70 / Zinssatz (%). Bei 10% Zinsen: 70/10 = 7 Ticks. Bei 5%: 14 Ticks. Diese Faustregel gilt fuer Zinseszins und ist ueberraschend genau (exakte Formel: ln(2)/ln(1+r)). In NOXIA: Zinssatz vor Kreditaufnahme pruefen — bei 14%/Tick verdoppelt sich die Schuld in 5 Ticks.',
+        takeaway: 'Verdopplungszeit (Ticks) ≈ 70 / Zinssatz (%). Bei 10% Zinsen: 70/10 = 7 Ticks. Bei 5%: 14 Ticks. Diese Faustregel gilt für Zinseszins und ist überraschend genau (exakte Formel: ln(2)/ln(1+r)). In NOXIA: Zinssatz vor Kreditaufnahme prüfen — bei 14%/Tick verdoppelt sich die Schuld in 5 Ticks.',
         sections: [
           {
             id: 'EXP:REIHE',
             kind: 'experiment',
             title: 'Experiment: Verdopplungszeit',
-            summary: 'Zinssatz-Slider. Anzeige: Verdopplungszeit nach Regel-70 und exakter Formel ln(2)/ln(1+r). Vergleich bei verschiedenen Saetzen: 5%=14 Ticks, 10%=7 Ticks, 20%=3.8 Ticks. NOXIA-Warnung: ab 15% Zinsen verdoppelt sich Schuld in weniger als 5 Ticks — Insolvenzrisiko hoch.',
+            summary: 'Zinssatz-Slider. Anzeige: Verdopplungszeit nach Regel-70 und exakter Formel ln(2)/ln(1+r). Vergleich bei verschiedenen Sätzen: 5%=14 Ticks, 10%=7 Ticks, 20%=3.8 Ticks. NOXIA-Warnung: ab 15% Zinsen verdoppelt sich Schuld in weniger als 5 Ticks — Insolvenzrisiko hoch.',
             interactive: true,
             depthPoints: 9,
           },
@@ -4781,7 +4781,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:ZINS-2',
             kind: 'quiz',
             title: 'Quiz: Verdopplungszeit',
-            summary: 'Bei 7% Zinsen/Tick: Wann verdoppelt sich die Schuld ungefaehr? A) Nach 3 Ticks  B) Nach 7 Ticks  C) Nach 10 Ticks  D) Nach 14 Ticks — Richtig: C) Nach 10 Ticks (70/7 = 10).',
+            summary: 'Bei 7% Zinsen/Tick: Wann verdoppelt sich die Schuld ungefähr? A) Nach 3 Ticks  B) Nach 7 Ticks  C) Nach 10 Ticks  D) Nach 14 Ticks — Richtig: C) Nach 10 Ticks (70/7 = 10).',
             depthPoints: 15,
           },
         ],
@@ -4843,14 +4843,14 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:WASSER-MOLEKUEL',
             kind: 'experiment',
             title: 'Experiment: Dipol-Simulator',
-            summary: 'Vier Modi: Wippe (Elektronegativitaet), Dipol (Ladungsverteilung), Dichte-Anomalie, H-Bruecken-Netzwerk. Reale Werte: Dipolmoment 1.85 Debye, Winkel 104.5 Grad, VSEPR-Erklaerung.',
+            summary: 'Vier Modi: Wippe (Elektronegativität), Dipol (Ladungsverteilung), Dichte-Anomalie, H-Brücken-Netzwerk. Reale Werte: Dipolmoment 1.85 Debye, Winkel 104.5 Grad, VSEPR-Erklärung.',
             interactive: true,
             depthPoints: 10,
           },
           {
             id: 'QUIZ:WASSER-DIPOL-1',            kind: 'quiz',
             title: 'Quiz: Verstanden?',
-            summary: 'Quiz: Warum kocht Wasser bei 100°C statt -80°C? Was waere wenn Wasser kein Dipol waere?',
+            summary: 'Quiz: Warum kocht Wasser bei 100°C statt -80°C? Was wäre wenn Wasser kein Dipol wäre?',
             depthPoints: 12,
           }],
       },
@@ -4890,7 +4890,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-PHASEN-0001',
     title: 'Warum hat Wasser genau drei Formen — und was passiert auf dem Mars',
-    subtitle: 'Phasendiagramm: Wie Druck und Temperatur bestimmen ob Wasser fest, fluessig oder gasfoermig ist – und warum es auf dem Mars kaum fluessiges Wasser gibt.',
+    subtitle: 'Phasendiagramm: Wie Druck und Temperatur bestimmen ob Wasser fest, flüssig oder gasförmig ist – und warum es auf dem Mars kaum flüssiges Wasser gibt.',
     status: 'prototype',
     sourceModuleId: 'PHY-L1-000004',
     kxfModuleId: 'LRN:SSF:PHY-L1-000004',
@@ -4900,7 +4900,7 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Phasendiagramm-Canvas: Druck/Temperatur-Achsen, drei Phasen, Tripelpunkt, kritischer Punkt',
-        'Mars-Marker: 6 mbar Atmosphaerendruck, unter Tripelpunkt → Sublimation',
+        'Mars-Marker: 6 mbar Atmosphärendruck, unter Tripelpunkt → Sublimation',
         'Interaktiver Cursor: Punkt im Diagramm verschieben, Phase live angezeigt',
       ]
     },
@@ -4908,16 +4908,16 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:PHASEN-GRUNDLAGEN',
-        title: 'Die drei Aggregatzustaende und ihre Grenzen',
-        entryQuestion: 'Warum schmilzt Eis bei genau 0°C — und aendert sich das unter hoeherem Druck?',
-        takeaway: 'Die Phasengrenzen von Wasser haengen von Druck UND Temperatur ab. Unter erhoehtem Druck schmilzt Eis bei niedrigerer Temperatur (negative Steigung der Fest/Fluessig-Grenze — Besonderheit von Wasser!). Der Tripelpunkt bei 0.006 bar / 0.01°C ist der einzige Punkt wo alle drei Phasen gleichzeitig stabil sind.',
+        title: 'Die drei Aggregatzustände und ihre Grenzen',
+        entryQuestion: 'Warum schmilzt Eis bei genau 0°C — und ändert sich das unter höherem Druck?',
+        takeaway: 'Die Phasengrenzen von Wasser hängen von Druck UND Temperatur ab. Unter erhöhtem Druck schmilzt Eis bei niedrigerer Temperatur (negative Steigung der Fest/Flüssig-Grenze — Besonderheit von Wasser!). Der Tripelpunkt bei 0.006 bar / 0.01°C ist der einzige Punkt wo alle drei Phasen gleichzeitig stabil sind.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:PHASEN-MARS' },
         sections: [
           {
             id: 'OBS:PHASEN-KOCHEN-BERG',
             kind: 'observation',
-            title: 'Warum kocht Wasser im Gebirge fruehher?',
-            summary: 'Auf dem Everest (8849m, Luftdruck ~310 mbar) kocht Wasser bereits bei 69°C statt 100°C. Auf der Internationalen Raumstation (Fast-Vakuum) wuerde Wasser bei Zimmertemperatur sofort sieden. Druck beeinflusst den Siedepunkt direkt — Phasenuebergaenge sind keine festen Temperaturen sondern Kurven.',
+            title: 'Warum kocht Wasser im Gebirge früher?',
+            summary: 'Auf dem Everest (8849m, Luftdruck ~310 mbar) kocht Wasser bereits bei 69°C statt 100°C. Auf der Internationalen Raumstation (Fast-Vakuum) würde Wasser bei Zimmertemperatur sofort sieden. Druck beeinflusst den Siedepunkt direkt — Phasenübergänge sind keine festen Temperaturen sondern Kurven.',
             depthPoints: 4,
           },
           {
@@ -4932,16 +4932,16 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:PHASEN-1',
             kind: 'quiz',
             title: 'Quiz: Phasendiagramm',
-            summary: 'Warum verdampft Wasser auf dem Mars direkt vom Eis ohne fluessig zu werden? A) Weil der Mars zu kalt ist  B) Weil der Atmosphaerendruck unter dem Tripelpunkt liegt  C) Weil Marswasser anders ist  D) Weil es kein Wasser gibt — Richtig: B (0.006 bar Tripelpunkt, Mars ~0.006 bar).',
+            summary: 'Warum verdampft Wasser auf dem Mars direkt vom Eis ohne flüssig zu werden? A) Weil der Mars zu kalt ist  B) Weil der Atmosphärendruck unter dem Tripelpunkt liegt  C) Weil Marswasser anders ist  D) Weil es kein Wasser gibt — Richtig: B (0.006 bar Tripelpunkt, Mars ~0.006 bar).',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:PHASEN-MARS',
-        title: 'Warum es auf dem Mars kaum fluessiges Wasser gibt',
-        entryQuestion: 'Der Mars hat Eis an den Polen — warum schmilzt es nicht einfach wenn es waermer wird?',
-        takeaway: 'Der Atmosphaerendruck auf dem Mars betraegt im Mittel 6.36 mbar, je nach Jahreszeit 4 bis 9 mbar – fast genau der Tripelpunkt des Wassers (6.11 mbar). Erwaermt sich Marseis, sublimiert es meist direkt zu Wasserdampf. Fluessiges Wasser ist nur in einem schmalen Fenster moeglich und dort nicht stabil: Es verdunstet oder gefriert schnell. In tiefen Becken wie Hellas ist der Druck hoeher und das Fenster etwas breiter.',
+        title: 'Warum es auf dem Mars kaum flüssiges Wasser gibt',
+        entryQuestion: 'Der Mars hat Eis an den Polen — warum schmilzt es nicht einfach wenn es wärmer wird?',
+        takeaway: 'Der Atmosphärendruck auf dem Mars beträgt im Mittel 6.36 mbar, je nach Jahreszeit 4 bis 9 mbar – fast genau der Tripelpunkt des Wassers (6.11 mbar). Erwärmt sich Marseis, sublimiert es meist direkt zu Wasserdampf. Flüssiges Wasser ist nur in einem schmalen Fenster möglich und dort nicht stabil: Es verdunstet oder gefriert schnell. In tiefen Becken wie Hellas ist der Druck höher und das Fenster etwas breiter.',
         sections: [
           {
             id: 'OBS:MARS-EIS',
@@ -4954,15 +4954,15 @@ export const learningPaths: LearningPath[] = [
             id: 'EXP:DRUCK-BLASEN',
             kind: 'experiment',
             title: 'Experiment: Mars vs. Erde im Phasendiagramm',
-            summary: 'Phasendiagramm mit zwei Markern: Erde (1 bar, 20°C — fluessig) und Mars (0.006 bar, 0°C — Grenzpunkt). Erwaermungs-Animation: Erde-Marker wandert rechts (fluessig bleibend), Mars-Marker wandert rechts und springt direkt von fest zu gasfoermig (Sublimation). Titan-Marker als Bonus: -180°C, 1.5 bar — fluessiges Methan statt Wasser.',
+            summary: 'Phasendiagramm mit zwei Markern: Erde (1 bar, 20°C — flüssig) und Mars (0.006 bar, 0°C — Grenzpunkt). Erwärmungs-Animation: Erde-Marker wandert rechts (flüssig bleibend), Mars-Marker wandert rechts und springt direkt von fest zu gasförmig (Sublimation). Titan-Marker als Bonus: -180°C, 1.5 bar — flüssiges Methan statt Wasser.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:PHASEN-2',
             kind: 'quiz',
-            title: 'Quiz: Mars und Phasenuebergaenge',
-            summary: 'Welcher Druck ist der Tripelpunkt des Wassers? A) 1 bar  B) 0.006 bar  C) 0.1 bar  D) 10 bar — Richtig: B) 0.006 bar (6.11 mbar). Darunter: kein fluessiges Wasser moeglich. Der Mars liegt im Mittel mit 6.36 mbar nur knapp darueber.',
+            title: 'Quiz: Mars und Phasenübergänge',
+            summary: 'Welcher Druck ist der Tripelpunkt des Wassers? A) 1 bar  B) 0.006 bar  C) 0.1 bar  D) 10 bar — Richtig: B) 0.006 bar (6.11 mbar). Darunter: kein flüssiges Wasser möglich. Der Mars liegt im Mittel mit 6.36 mbar nur knapp darüber.',
             depthPoints: 15,
           },
         ],
@@ -4973,7 +4973,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-EIS-0001',
     title: 'Warum platzen Wasserleitungen im Winter von innen',
-    subtitle: 'Dichteanomalie des Wassers: Warum Eis leichter ist als fluessiges Wasser — und was das fuer Leben auf der Erde bedeutet.',
+    subtitle: 'Dichteanomalie des Wassers: Warum Eis leichter ist als flüssiges Wasser — und was das für Leben auf der Erde bedeutet.',
     status: 'prototype',
     sourceModuleId: 'PHY-L1-000005',
     kxfModuleId: 'LRN:SSF:PHY-L1-000005',
@@ -4983,7 +4983,7 @@ export const learningPaths: LearningPath[] = [
       kueperCom: [], overtimeArchive: [],
       ssf: [
         'Dichte-Temperatur-Kurve: Maximum bei 4°C sichtbar (999.97 kg/m³)',
-        'Kristallgitter-Animation: Hexagonales Eis vs. fluessiges Wasser, Volumenvergleich',
+        'Kristallgitter-Animation: Hexagonales Eis vs. flüssiges Wasser, Volumenvergleich',
         'Leitungsrohr-Simulation: Wasser gefriert, Volumen +9%, Rohr platzt',
       ]
     },
@@ -4991,23 +4991,23 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:EIS-DICHTE',
-        title: 'Die Anomalie die Leben ermoeglicht',
+        title: 'Die Anomalie die Leben ermöglicht',
         entryQuestion: 'Fast alle Stoffe werden beim Erstarren dichter — Wasser wird leichter. Warum?',
-        takeaway: 'Beim Gefrieren ordnen sich Wassermolekuele in ein hexagonales Kristallgitter — die Wasserstoffbruecken zwingen sie auf einen festen Abstand. Dieses Gitter hat groessere Abstaende zwischen den Molekuelen als fluessiges Wasser: Dichte Eis = 917 kg/m³, Wasser bei 0°C = 999.8 kg/m³. Eis ist 8.3% weniger dicht — deshalb schwimmt es.',
+        takeaway: 'Beim Gefrieren ordnen sich Wassermoleküle in ein hexagonales Kristallgitter — die Wasserstoffbrücken zwingen sie auf einen festen Abstand. Dieses Gitter hat größere Abstände zwischen den Molekülen als flüssiges Wasser: Dichte Eis = 917 kg/m³, Wasser bei 0°C = 999.8 kg/m³. Eis ist 8.3% weniger dicht — deshalb schwimmt es.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:EIS-LEBEN' },
         sections: [
           {
             id: 'OBS:EIS-SCHWIMMT',
             kind: 'observation',
             title: 'Eis schwimmt — eine Besonderheit',
-            summary: 'Wirf einen Eiswuerfel ins Glas: er schwimmt. Das klingt selbstverstaendlich, ist aber physikalisch aussergewoehnlich. Kupfer sinkt in geschmolzenem Kupfer. Eisen sinkt in fluessigem Eisen. Nur sehr wenige Stoffe haben diese Anomalie — Wasser ist der wichtigste.',
+            summary: 'Wirf einen Eiswürfel ins Glas: er schwimmt. Das klingt selbstverständlich, ist aber physikalisch außergewöhnlich. Kupfer sinkt in geschmolzenem Kupfer. Eisen sinkt in flüssigem Eisen. Nur sehr wenige Stoffe haben diese Anomalie — Wasser ist der wichtigste.',
             depthPoints: 4,
           },
           {
             id: 'EXP:KAPILLAR',
             kind: 'experiment',
             title: 'Experiment: Dichte-Temperatur-Kurve',
-            summary: 'Dichte-Temperatur-Diagramm von -10°C bis +30°C. Maximum bei 4°C (999.97 kg/m³), dann fallend. Eis bei 0°C: 917 kg/m³. Volumenexpansion beim Gefrieren: +9%. Leitungsrohr-Simulation: Rohr gefuellt mit Wasser, Temperatur sinkt unter 0°C → Eis dehnt sich aus → Rohr platzt bei ca. 25 MPa Druck.',
+            summary: 'Dichte-Temperatur-Diagramm von -10°C bis +30°C. Maximum bei 4°C (999.97 kg/m³), dann fallend. Eis bei 0°C: 917 kg/m³. Volumenexpansion beim Gefrieren: +9%. Leitungsrohr-Simulation: Rohr gefüllt mit Wasser, Temperatur sinkt unter 0°C → Eis dehnt sich aus → Rohr platzt bei ca. 25 MPa Druck.',
             interactive: true,
             depthPoints: 8,
           },
@@ -5015,22 +5015,22 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:EIS-1',
             kind: 'quiz',
             title: 'Quiz: Dichteanomalie',
-            summary: 'Warum schwimmt Eis auf Wasser? A) Weil Eis weiss ist  B) Weil fluessiges Wasser bei 4°C dichter ist als Eis  C) Weil Eis Gas enthaelt  D) Weil Wasser Waerme abgibt — Richtig: B. Wasser max. Dichte 999.97 kg/m³ bei 4°C, Eis nur 917 kg/m³.',
+            summary: 'Warum schwimmt Eis auf Wasser? A) Weil Eis weiß ist  B) Weil flüssiges Wasser bei 4°C dichter ist als Eis  C) Weil Eis Gas enthält  D) Weil Wasser Wärme abgibt — Richtig: B. Wasser max. Dichte 999.97 kg/m³ bei 4°C, Eis nur 917 kg/m³.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:EIS-LEBEN',
-        title: 'Warum diese Anomalie Leben auf der Erde ermoeglicht',
-        entryQuestion: 'Was waere anders wenn Eis schwerer waere als fluessiges Wasser — und was haette das fuer Folgen?',
-        takeaway: 'Wenn Eis sinkend waere: Seen wuerden von unten gefrieren. Das Eis koennte nicht isolieren — der See wuerde komplett durchgefrieren. Fische und Wasserpflanzen haetten keine Chance zu ueberleben. Stattdessen: Eis schwimmt oben, bildet eine Isolierschicht, darunter bleibt fluessiges Wasser bei 4°C. Die Dichteanomalie des Wassers ist eine Voraussetzung fuer Leben wie wir es kennen.',
+        title: 'Warum diese Anomalie Leben auf der Erde ermöglicht',
+        entryQuestion: 'Was wäre anders wenn Eis schwerer wäre als flüssiges Wasser — und was hätte das für Folgen?',
+        takeaway: 'Wenn Eis sinkend wäre: Seen würden von unten gefrieren. Das Eis könnte nicht isolieren — der See würde komplett durchgefrieren. Fische und Wasserpflanzen hätten keine Chance zu überleben. Stattdessen: Eis schwimmt oben, bildet eine Isolierschicht, darunter bleibt flüssiges Wasser bei 4°C. Die Dichteanomalie des Wassers ist eine Voraussetzung für Leben wie wir es kennen.',
         sections: [
           {
             id: 'EXP:ROHR-GEFRIEREN',
             kind: 'experiment',
             title: 'Experiment: See im Winter',
-            summary: 'See-Simulation (10m tief). Aussentemperatur-Slider: -20°C bis +20°C. Animation zeigt Temperaturschichtung im See: oben 0°C (Eis), darunter 4°C (Maximum-Dichte-Schicht). Vergleichssimulation: "Was waere wenn Eis sinkend waere?" — See gefriert von unten, komplett fest nach wenigen Tagen.',
+            summary: 'See-Simulation (10m tief). Aussentemperatur-Slider: -20°C bis +20°C. Animation zeigt Temperaturschichtung im See: oben 0°C (Eis), darunter 4°C (Maximum-Dichte-Schicht). Vergleichssimulation: "Was wäre wenn Eis sinkend wäre?" — See gefriert von unten, komplett fest nach wenigen Tagen.',
             interactive: true,
             depthPoints: 9,
           },
@@ -5048,8 +5048,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-WASSER-OBERFL-0001',
-    title: 'Warum kann eine Bueroclammer auf Wasser schwimmen',
-    subtitle: 'Oberflaechenspannung und Kapillaritaet: Wie Wassermolekuele an der Oberflaeche ein elastisches Netz bilden — und warum Pflanzen Wasser nach oben saugen.',
+    title: 'Warum kann eine Büroklammer auf Wasser schwimmen',
+    subtitle: 'Oberflächenspannung und Kapillarität: Wie Wassermoleküle an der Oberfläche ein elastisches Netz bilden — und warum Pflanzen Wasser nach oben saugen.',
     status: 'prototype',
     sourceModuleId: 'PHY-L1-000006',
     kxfModuleId: 'LRN:SSF:PHY-L1-000006',
@@ -5058,63 +5058,63 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['PHY-L1-000006 canonical'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Oberflaechenspannung-Visualisierung: Molekuele an Grenzflaeche vs. Inneres',
-        'Kapillar-Rechner: Rohrradius → Steigehoehe (h = 2γcosθ/ρgr)',
-        'Wasserlaefer-Animation: Kraft vs. Beine-Flaeche',
+        'Oberflächenspannung-Visualisierung: Moleküle an Grenzfläche vs. Inneres',
+        'Kapillar-Rechner: Rohrradius → Steigehöhe (h = 2γcosθ/ρgr)',
+        'Wasserläufer-Animation: Kraft vs. Beine-Fläche',
       ]
     },
     unlocks: ['PHY:SURFACE-TENSION', 'UNL:NOX:PHY:SURFACE-TENSION', 'PHY:CAPILLARY-ACTION'],
     units: [
       {
         id: 'UNIT:OBERFL-NETZ',
-        title: 'Das elastische Netz an der Wasseroberflaeche',
-        entryQuestion: 'Wie kann eine Bueroclammer aus Stahl auf Wasser schwimmen — wenn Stahl doch viel dichter als Wasser ist?',
-        takeaway: 'Molekuele im Inneren einer Fluessigkeit werden von allen Seiten gleichmaessig angezogen. Molekuele an der Oberflaeche werden nur nach unten und zur Seite gezogen — nicht nach oben. Das erzeugt eine Nettokraft nach innen: die Oberflaechenspannung. Wasser: γ = 72.8 mN/m bei 20°C — einer der hoechsten Werte aller Fluessigkeiten (dank Wasserstoffbruecken).',
+        title: 'Das elastische Netz an der Wasseroberfläche',
+        entryQuestion: 'Wie kann eine Büroklammer aus Stahl auf Wasser schwimmen — wenn Stahl doch viel dichter als Wasser ist?',
+        takeaway: 'Moleküle im Inneren einer Flüssigkeit werden von allen Seiten gleichmäßig angezogen. Moleküle an der Oberfläche werden nur nach unten und zur Seite gezogen — nicht nach oben. Das erzeugt eine Nettokraft nach innen: die Oberflächenspannung. Wasser: γ = 72.8 mN/m bei 20°C — einer der höchsten Werte aller Flüssigkeiten (dank Wasserstoffbrücken).',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:KAPILLAR' },
         sections: [
           {
             id: 'OBS:WASSERLAEFER',
             kind: 'observation',
-            title: 'Der Wasserlaefer und die Bueroclammer',
-            summary: 'Wasserlaeufer laufen auf Wasser — ihre Beine verformen die Oberflaeche wie eine Haut. Eine Bueroclammer flach auf Wasser gelegt schwimmt. Beides funktioniert wegen Oberflaechenspannung. Gibt man einen Tropfen Spuelmittel ins Wasser, sinkt die Bueroclammer sofort — Spuelmittel reduziert die Oberflaechenspannung von 72 auf ~30 mN/m.',
+            title: 'Der Wasserläufer und die Büroklammer',
+            summary: 'Wasserläufer laufen auf Wasser — ihre Beine verformen die Oberfläche wie eine Haut. Eine Büroklammer flach auf Wasser gelegt schwimmt. Beides funktioniert wegen Oberflächenspannung. Gibt man einen Tropfen Spülmittel ins Wasser, sinkt die Büroklammer sofort — Spülmittel reduziert die Oberflächenspannung von 72 auf ~30 mN/m.',
             depthPoints: 4,
           },
           {
             id: 'EXP:OBERFLSPANNUNG',
             kind: 'experiment',
-            title: 'Experiment: Oberflaechenspannung messen',
-            summary: 'Molekuel-Canvas: Inneres (gruen, gleichmaessig angezogen) vs. Oberflaeche (rot, Nettokraft nach unten). Spuelmittel-Slider: Oberflaechenspannung von 72 mN/m auf 25 mN/m reduzieren. Bueroclammer-Simulation: bei γ > 50 mN/m schwimmt sie, darunter sinkt sie. Temperatur-Slider: heisseres Wasser = niedrigere Oberflaechenspannung.',
+            title: 'Experiment: Oberflächenspannung messen',
+            summary: 'Molekül-Canvas: Inneres (grün, gleichmäßig angezogen) vs. Oberfläche (rot, Nettokraft nach unten). Spülmittel-Slider: Oberflächenspannung von 72 mN/m auf 25 mN/m reduzieren. Büroklammer-Simulation: bei γ > 50 mN/m schwimmt sie, darunter sinkt sie. Temperatur-Slider: heißeres Wasser = niedrigere Oberflächenspannung.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:OBERFL-1',
             kind: 'quiz',
-            title: 'Quiz: Oberflaechenspannung',
-            summary: 'Warum steigt Wasser in einem duennen Roehrchen nach oben? A) Wegen Vakuum im Rohr  B) Weil Adhaesion zur Rohrwand staerker ist als Schwerkraft auf die Wassersaeule  C) Wegen Kapillarmagnetismus  D) Wegen Luftdruck — Richtig: B. Adhaesion (Wasser-Glas) > Gewicht der Wassersaeule.',
+            title: 'Quiz: Oberflächenspannung',
+            summary: 'Warum steigt Wasser in einem dünnen Röhrchen nach oben? A) Wegen Vakuum im Rohr  B) Weil Adhäsion zur Rohrwand stärker ist als Schwerkraft auf die Wassersäule  C) Wegen Kapillarmagnetismus  D) Wegen Luftdruck — Richtig: B. Adhäsion (Wasser-Glas) > Gewicht der Wassersäule.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:KAPILLAR',
-        title: 'Kapillaritaet — Wasser klettert aufwaerts',
+        title: 'Kapillarität — Wasser klettert aufwärts',
         entryQuestion: 'Wie schafft eine Eiche es Wasser 30 Meter nach oben zu transportieren — ohne Pumpe?',
-        takeaway: 'Kapillarsteighoehe: h = 2γ·cos(θ) / (ρ·g·r). Fuer Wasser in Glas (θ≈0°, γ=72.8 mN/m): in 0.1mm Rohr steigt Wasser 15 cm, in 0.01mm Rohr 1.5 m. Baeume nutzen Kapillarkraefte in Xylem-Roehren (~0.02mm) kombiniert mit Verdunstungszug (Transpiration) um Wasser bis 100m hochzupumpen.',
+        takeaway: 'Kapillarsteighöhe: h = 2γ·cos(θ) / (ρ·g·r). Für Wasser in Glas (θ≈0°, γ=72.8 mN/m): in 0.1mm Rohr steigt Wasser 15 cm, in 0.01mm Rohr 1.5 m. Bäume nutzen Kapillarkräfte in Xylem-Röhren (~0.02mm) kombiniert mit Verdunstungszug (Transpiration) um Wasser bis 100m hochzupumpen.',
         sections: [
           {
             id: 'EXP:KAPILLAR',
             kind: 'experiment',
-            title: 'Experiment: Kapillarsteigehoehe',
-            summary: 'Kapillarrohr-Slider: Radius 0.001 bis 1 mm. Steigehoehe live nach Formel h = 2γcosθ/ρgr. Bei r=0.1mm: h=15cm. Bei r=0.01mm: h=1.5m. Bei r=0.001mm: h=15m. Baum-Vergleich: Xylem 0.02mm → 7.5m Kapillarsteigehoehe + Transpirationsscheisenkraft bis 100m.',
+            title: 'Experiment: Kapillarsteigehöhe',
+            summary: 'Kapillarrohr-Slider: Radius 0.001 bis 1 mm. Steigehöhe live nach Formel h = 2γcosθ/ρgr. Bei r=0.1mm: h=15cm. Bei r=0.01mm: h=1.5m. Bei r=0.001mm: h=15m. Baum-Vergleich: Xylem 0.02mm → 7.5m Kapillarsteigehöhe + Transpirationsscheisenkraft bis 100m.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:OBERFL-2',
             kind: 'quiz',
-            title: 'Quiz: Kapillaritaet',
-            summary: 'In welchem Rohr steigt Wasser am hoechsten? A) Weites Rohr (5mm)  B) Mittleres Rohr (1mm)  C) Enges Rohr (0.1mm)  D) Sehr enges Rohr (0.01mm) — Richtig: D. h ist proportional zu 1/r — engeres Rohr = groessere Steigehoehe.',
+            title: 'Quiz: Kapillarität',
+            summary: 'In welchem Rohr steigt Wasser am höchsten? A) Weites Rohr (5mm)  B) Mittleres Rohr (1mm)  C) Enges Rohr (0.1mm)  D) Sehr enges Rohr (0.01mm) — Richtig: D. h ist proportional zu 1/r — engeres Rohr = größere Steigehöhe.',
             depthPoints: 15,
           },
         ],
@@ -5124,8 +5124,8 @@ export const learningPaths: LearningPath[] = [
 
   {
     id: 'PATH:SSF:PHY-WASSER-SUBLIM-0001',
-    title: 'Warum trocknet Waesche auch im Winter draussen',
-    subtitle: 'Sublimation und Verdunstung: Wie Wasser als Festkoerper direkt gasfoermig werden kann — und was das auf Titan bedeutet.',
+    title: 'Warum trocknet Wäsche auch im Winter draußen',
+    subtitle: 'Sublimation und Verdunstung: Wie Wasser als Festkörper direkt gasförmig werden kann — und was das auf Titan bedeutet.',
     status: 'prototype',
     sourceModuleId: 'PHY-L1-000007',
     kxfModuleId: 'LRN:SSF:PHY-L1-000007',
@@ -5134,8 +5134,8 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['PHY-L1-000007 canonical'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Dampfdruck-Kurve: Temperatur vs. Dampfdruck fuer Eis und Wasser',
-        'Sublimations-Animation: Eis-Molekuele entkommen direkt in Gasphase',
+        'Dampfdruck-Kurve: Temperatur vs. Dampfdruck für Eis und Wasser',
+        'Sublimations-Animation: Eis-Moleküle entkommen direkt in Gasphase',
         'Titan-Kontext: Methan sublimiert/kondensiert bei -180°C statt Wasser',
       ]
     },
@@ -5144,22 +5144,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:SUBLIM-PRINZIP',
         title: 'Eis trocknet ohne zu schmelzen',
-        entryQuestion: 'Gefrorene Waesche draussen im Winter wird trocken — obwohl Eis nie fluessig wird. Wie geht das?',
-        takeaway: 'Sublimation: Feste Molekuele koennen direkt in die Gasphase uebergehen wenn ihr Dampfdruck den Partialdruck in der Umgebungsluft uebersteigt. Eis bei -10°C hat einen Dampfdruck von 2.6 mbar. Trockene Winterluft hat oft weniger als 2.6 mbar Wasserdampf. Also: Eismolekuele entkommen direkt als Dampf — keine Schmelze noetig.',
+        entryQuestion: 'Gefrorene Wäsche draußen im Winter wird trocken — obwohl Eis nie flüssig wird. Wie geht das?',
+        takeaway: 'Sublimation: Feste Moleküle können direkt in die Gasphase übergehen wenn ihr Dampfdruck den Partialdruck in der Umgebungsluft übersteigt. Eis bei -10°C hat einen Dampfdruck von 2.6 mbar. Trockene Winterluft hat oft weniger als 2.6 mbar Wasserdampf. Also: Eismoleküle entkommen direkt als Dampf — keine Schmelze nötig.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:SUBLIM-TITAN' },
         sections: [
           {
             id: 'OBS:SUBLIM-WAESCHE',
             kind: 'observation',
-            title: 'Gefrorene Waesche wird trocken',
-            summary: 'Haeng im Winter nasse Waesche raus wenn es unter 0°C ist. Sie gefriert. Aber nach ein paar Stunden ist sie trocken — obwohl sie nie aufgetaut ist. Das ist Sublimation: Eis geht direkt in Wasserdampf ueber. Gefriertrocknung von Lebensmitteln nutzt genau dasselbe Prinzip im Vakuum.',
+            title: 'Gefrorene Wäsche wird trocken',
+            summary: 'Häng im Winter nasse Wäsche raus wenn es unter 0°C ist. Sie gefriert. Aber nach ein paar Stunden ist sie trocken — obwohl sie nie aufgetaut ist. Das ist Sublimation: Eis geht direkt in Wasserdampf über. Gefriertrocknung von Lebensmitteln nutzt genau dasselbe Prinzip im Vakuum.',
             depthPoints: 4,
           },
           {
             id: 'EXP:DAMPFDRUCK-TEMP',
             kind: 'experiment',
             title: 'Experiment: Dampfdruck von Eis und Wasser',
-            summary: 'Dampfdruck-Diagramm: -30°C bis +30°C. Eis-Kurve (blau) und Wasser-Kurve (gruen). Luftfeuchtigkeit-Slider: relative Feuchte der Umgebung. Wenn Eisdampfdruck > Umgebungsdampfdruck → Sublimation. Typischer Wintertag: -10°C, 50% Feuchte = 1.3 mbar, Eis-Dampfdruck = 2.6 mbar → Sublimation.',
+            summary: 'Dampfdruck-Diagramm: -30°C bis +30°C. Eis-Kurve (blau) und Wasser-Kurve (grün). Luftfeuchtigkeit-Slider: relative Feuchte der Umgebung. Wenn Eisdampfdruck > Umgebungsdampfdruck → Sublimation. Typischer Wintertag: -10°C, 50% Feuchte = 1.3 mbar, Eis-Dampfdruck = 2.6 mbar → Sublimation.',
             interactive: true,
             depthPoints: 8,
           },
@@ -5167,7 +5167,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:SUBLIM-1',
             kind: 'quiz',
             title: 'Quiz: Sublimation',
-            summary: 'Auf dem Mars verdampft Wassereis ohne fluessig zu werden weil: A) Mars zu kalt  B) Niedriger Luftdruck verhindert fluessige Phase  C) Marswasser anders  D) Kein Wasser auf Mars — Richtig: B. Mars 6 mbar < Tripelpunkt 6.11 mbar.',
+            summary: 'Auf dem Mars verdampft Wassereis ohne flüssig zu werden weil: A) Mars zu kalt  B) Niedriger Luftdruck verhindert flüssige Phase  C) Marswasser anders  D) Kein Wasser auf Mars — Richtig: B. Mars 6 mbar < Tripelpunkt 6.11 mbar.',
             depthPoints: 12,
           },
         ],
@@ -5176,12 +5176,12 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:SUBLIM-TITAN',
         title: 'Sublimation auf Titan — aber mit Methan',
         entryQuestion: 'Auf Titan ist es -180°C. Dort sublimiert und kondensiert Methan statt Wasser — wie funktioniert das?',
-        takeaway: 'Methan (CH4) auf Titan verhaelt sich wie Wasser auf der Erde: es sublimiert aus dem Eis, kondensiert als Regen, bildet Seen. Siedepunkt Methan: -161°C. Auf Titan (-180°C) ist Methan am Boden fluessig, verdampft, steigt auf, kondensiert als Methanregen. Wasser ist auf Titan felsartig gefroren — zu kalt fuer Phasenuebergaenge.',
+        takeaway: 'Methan (CH4) auf Titan verhält sich wie Wasser auf der Erde: es sublimiert aus dem Eis, kondensiert als Regen, bildet Seen. Siedepunkt Methan: -161°C. Auf Titan (-180°C) ist Methan am Boden flüssig, verdampft, steigt auf, kondensiert als Methanregen. Wasser ist auf Titan felsartig gefroren — zu kalt für Phasenübergänge.',
         sections: [
           {
             id: 'EXP:VERDUNSTUNG',
             kind: 'experiment',
-            title: 'Experiment: Wasser vs. Methan Phasenuebergaenge',
+            title: 'Experiment: Wasser vs. Methan Phasenübergänge',
             summary: 'Zwei Systeme nebeneinander: Erde (H2O, 1 bar) und Titan (CH4, 1.5 bar). Temperatur-Slider: Siedepunkte H2O=100°C, CH4=-161°C. Dampfdruck-Kurven beider Substanzen. Titan-Animation: Methan-Seen, Methanregen, Methanwolken — alles wie Wasser auf Erde, nur bei -180°C.',
             interactive: true,
             depthPoints: 9,
@@ -5190,7 +5190,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:SUBLIM-2',
             kind: 'quiz',
             title: 'Quiz: Sublimation und Titan',
-            summary: 'Was sublimiert auf Titan bei -180°C? A) Wasser  B) Methan  C) Stickstoff  D) CO2 — Richtig: B) Methan. Wasser ist bei -180°C fest wie Fels. Methan hat Siedepunkt -161°C und bildet fluessige Seen auf Titan.',
+            summary: 'Was sublimiert auf Titan bei -180°C? A) Wasser  B) Methan  C) Stickstoff  D) CO2 — Richtig: B) Methan. Wasser ist bei -180°C fest wie Fels. Methan hat Siedepunkt -161°C und bildet flüssige Seen auf Titan.',
             depthPoints: 15,
           },
         ],
@@ -5201,7 +5201,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-WAERME-0001',
     title: 'Warum braucht Wasser so lange zum Kochen',
-    subtitle: 'Spezifische Waermekapazitaet und latente Waerme: Warum Wasser so viel Energie speichert — und Ozeane das Klima der Erde regulieren.',
+    subtitle: 'Spezifische Wärmekapazität und latente Wärme: Warum Wasser so viel Energie speichert — und Ozeane das Klima der Erde regulieren.',
     status: 'prototype',
     sourceModuleId: 'PHY-L1-000008',
     kxfModuleId: 'LRN:SSF:PHY-L1-000008',
@@ -5210,9 +5210,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['PHY-L1-000008 canonical'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Erwaermungskurve: 1 kg Wasser von -20 bis +120°C, Plateaus bei 0°C und 100°C sichtbar',
-        'Vergleich Waermekapazitaet: Wasser 4182 J/kgK vs. Eisen 450 J/kgK vs. Luft 1005 J/kgK',
-        'Klimamodell: Ozean als Waermepuffer, Tagestemperaturschwankung Kueste vs. Inland',
+        'Erwärmungskurve: 1 kg Wasser von -20 bis +120°C, Plateaus bei 0°C und 100°C sichtbar',
+        'Vergleich Wärmekapazität: Wasser 4182 J/kgK vs. Eisen 450 J/kgK vs. Luft 1005 J/kgK',
+        'Klimamodell: Ozean als Wärmepuffer, Tagestemperaturschwankung Küste vs. Inland',
       ]
     },
     unlocks: ['PHY:HEAT-CAPACITY', 'UNL:NOX:PHY:HEAT-CAPACITY', 'PHY:LATENT-HEAT', 'ENV:OCEAN-CLIMATE'],
@@ -5220,53 +5220,53 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:WAERME-KAPAZITAET',
         title: 'Wasser als Energiespeicher',
-        entryQuestion: 'Warum dauert es so lange bis ein Topf Wasser kocht — aber eine Eisenpfanne wird sofort heiss?',
-        takeaway: 'Spezifische Waermekapazitaet c gibt an wieviel Energie noetig ist um 1 kg um 1 K zu erwaermen. Wasser: c = 4182 J/(kg·K) — einer der hoechsten Werte aller bekannten Stoffe. Eisen: c = 450 J/(kg·K). Um 1 kg Wasser von 20 auf 100°C zu erwaermen braucht man 335 kJ — fast zehnmal mehr als fuer die gleiche Menge Eisen.',
+        entryQuestion: 'Warum dauert es so lange bis ein Topf Wasser kocht — aber eine Eisenpfanne wird sofort heiß?',
+        takeaway: 'Spezifische Wärmekapazität c gibt an wieviel Energie nötig ist um 1 kg um 1 K zu erwärmen. Wasser: c = 4182 J/(kg·K) — einer der höchsten Werte aller bekannten Stoffe. Eisen: c = 450 J/(kg·K). Um 1 kg Wasser von 20 auf 100°C zu erwärmen braucht man 335 kJ — fast zehnmal mehr als für die gleiche Menge Eisen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:LATENTE-WAERME' },
         sections: [
           {
             id: 'OBS:WAERME-TOPF',
             kind: 'observation',
             title: 'Die Eisenpfanne und der Wasserkocher',
-            summary: 'Eine leere Eisenpfanne auf dem Herd wird in Sekunden kochend heiss. Ein Topf mit 1L Wasser braucht Minuten bis er kocht. Beide bekommen dieselbe Energie vom Herd. Aber Wasser speichert Energie viel effizienter als Eisen. Genau deshalb nutzen Heizkraftwerke Wasser als Waermetraeger.',
+            summary: 'Eine leere Eisenpfanne auf dem Herd wird in Sekunden kochend heiß. Ein Topf mit 1L Wasser braucht Minuten bis er kocht. Beide bekommen dieselbe Energie vom Herd. Aber Wasser speichert Energie viel effizienter als Eisen. Genau deshalb nutzen Heizkraftwerke Wasser als Wärmeträger.',
             depthPoints: 4,
           },
           {
             id: 'EXP:WAERMETRANSPORT',
             kind: 'experiment',
-            title: 'Experiment: Spezifische Waermekapazitaet',
-            summary: 'Materialvergleich: Wasser (4182), Eis (2090), Aluminium (897), Eisen (450), Kupfer (385) J/(kg·K). Heizleistungs-Slider (W). Zeit bis 10°C Erwaermung fuer 1 kg je Material. Formel: Q = m·c·ΔT → t = Q/P. Bei 1000W: Wasser 41.8s/K, Eisen 4.5s/K — Wasser fast 10x traeger.',
+            title: 'Experiment: Spezifische Wärmekapazität',
+            summary: 'Materialvergleich: Wasser (4182), Eis (2090), Aluminium (897), Eisen (450), Kupfer (385) J/(kg·K). Heizleistungs-Slider (W). Zeit bis 10°C Erwärmung für 1 kg je Material. Formel: Q = m·c·ΔT → t = Q/P. Bei 1000W: Wasser 41.8s/K, Eisen 4.5s/K — Wasser fast 10x träger.',
             interactive: true,
             depthPoints: 8,
           },
           {
             id: 'QUIZ:WAERME-1',
             kind: 'quiz',
-            title: 'Quiz: Waermekapazitaet',
-            summary: 'Warum benoetigt Wasser beim Kochen ploetzlich sehr viel Energie ohne waermer zu werden? A) Weil der Topf Energie aufnimmt  B) Weil die Energie fuer den Phasenwechsel verbraucht wird  C) Weil Wasser ineffizient ist  D) Weil der Herd nachlasst — Richtig: B. Latente Verdampfungswaerme: 2260 kJ/kg — riesig.',
+            title: 'Quiz: Wärmekapazität',
+            summary: 'Warum benötigt Wasser beim Kochen plötzlich sehr viel Energie ohne wärmer zu werden? A) Weil der Topf Energie aufnimmt  B) Weil die Energie für den Phasenwechsel verbraucht wird  C) Weil Wasser ineffizient ist  D) Weil der Herd nachlasst — Richtig: B. Latente Verdampfungswärme: 2260 kJ/kg — riesig.',
             depthPoints: 12,
           },
         ],
       },
       {
         id: 'UNIT:LATENTE-WAERME',
-        title: 'Latente Waerme — Energie ohne Temperaturanstieg',
+        title: 'Latente Wärme — Energie ohne Temperaturanstieg',
         entryQuestion: 'Was passiert mit der Energie die man in kochendes Wasser pumpt — wenn die Temperatur nicht mehr steigt?',
-        takeaway: 'Latente Verdampfungswaerme des Wassers: L = 2260 kJ/kg. Das ist die Energie die noetig ist um 1 kg Wasser bei 100°C von fluessig zu gasfoermig umzuwandeln — ohne Temperaturerhoehung. Beim Kondensieren wird dieselbe Energie wieder frei. Das erklaert: Wasserdampf verbruehst effizienter als kochendes Wasser (traegt mehr Energie), und Ozeane regulieren Klimaextrema.',
+        takeaway: 'Latente Verdampfungswärme des Wassers: L = 2260 kJ/kg. Das ist die Energie die nötig ist um 1 kg Wasser bei 100°C von flüssig zu gasförmig umzuwandeln — ohne Temperaturerhöhung. Beim Kondensieren wird dieselbe Energie wieder frei. Das erklärt: Wasserdampf verbrühst effizienter als kochendes Wasser (trägt mehr Energie), und Ozeane regulieren Klimaextrema.',
         sections: [
           {
             id: 'EXP:ABSORPTIONSLINIEN',
             kind: 'experiment',
-            title: 'Experiment: Erwaermungskurve mit Plateaus',
-            summary: 'Erwaermungskurve 1 kg Wasser von -20°C bis +120°C bei konstanter Heizleistung (1000W). Zeitachse zeigt: Schmelze bei 0°C (Plateau, 334 kJ/kg latente Schmelzwaerme), lineare Erwaermung 0-100°C (335 kJ gesamt), Verdampfung bei 100°C (langes Plateau, 2260 kJ/kg). Verhaeltnis: Verdampfen braucht 6.8x mehr Energie als Erwaermen.',
+            title: 'Experiment: Erwärmungskurve mit Plateaus',
+            summary: 'Erwärmungskurve 1 kg Wasser von -20°C bis +120°C bei konstanter Heizleistung (1000W). Zeitachse zeigt: Schmelze bei 0°C (Plateau, 334 kJ/kg latente Schmelzwärme), lineare Erwärmung 0-100°C (335 kJ gesamt), Verdampfung bei 100°C (langes Plateau, 2260 kJ/kg). Verhältnis: Verdampfen braucht 6.8x mehr Energie als Erwärmen.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:WAERME-2',
             kind: 'quiz',
-            title: 'Quiz: Latente Waerme',
-            summary: 'Wieviel Energie braucht man um 1 kg Wasser bei 100°C zu verdampfen? A) 334 kJ  B) 419 kJ  C) 2260 kJ  D) 4182 kJ — Richtig: C) 2260 kJ. Schmelzwaerme (0°C): 334 kJ/kg. Verdampfungswaerme (100°C): 2260 kJ/kg.',
+            title: 'Quiz: Latente Wärme',
+            summary: 'Wieviel Energie braucht man um 1 kg Wasser bei 100°C zu verdampfen? A) 334 kJ  B) 419 kJ  C) 2260 kJ  D) 4182 kJ — Richtig: C) 2260 kJ. Schmelzwärme (0°C): 334 kJ/kg. Verdampfungswärme (100°C): 2260 kJ/kg.',
             depthPoints: 15,
           },
         ],
@@ -5275,7 +5275,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     id: 'PATH:SSF:ENG-COLONY-FOUND-0001',
-    title: 'Wie gruendet man eine Kolonie — und warum scheitern die meisten in den ersten 90 Tagen',
+    title: 'Wie gründet man eine Kolonie — und warum scheitern die meisten in den ersten 90 Tagen',
     subtitle: 'Standortwahl, Lebenserhaltung, Ressourcenplanung: Was eine Siedlung auf dem Mars vom ersten Tag an braucht.',
     status: 'prototype',
     sourceModuleId: 'COLONY-L1-000001',
@@ -5285,9 +5285,9 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['COLONY-L1-000001 canonical'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Standort-Simulator: Ressourcen, Strahlung, Sonnenlicht abwaegen',
+        'Standort-Simulator: Ressourcen, Strahlung, Sonnenlicht abwägen',
         'Lebenserhaltungs-Rechner: O2, H2O, Kalorien, ISRU-Rate',
-        'Was-waere-wenn: kein Wassereis, Recycling unter 90%, Sonnensturm Tag 1',
+        'Was-wäre-wenn: kein Wassereis, Recycling unter 90%, Sonnensturm Tag 1',
       ]
     },
     unlocks: ['UNL:NOX:COLONY:FOUND', 'UNL:NOX:SHIP:PIONEER', 'ENG:COLONY-PLANNING'],
@@ -5295,29 +5295,29 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:COLONY-STANDORT',
         title: 'Den richtigen Ort finden',
-        entryQuestion: 'Warum ueberlebt eine Kolonie auf dem Mars nur wenn sie am richtigen Ort gegruendet wird?',
-        takeaway: 'Drei Faktoren entscheiden: Wasser (Eis im Untergrund), Energie (Sonnenlicht oder Geothermie), Schutz (Lavahoehlen, Kraterwände gegen Strahlung). Der Kompromiss zwischen allen dreien bestimmt den Standort.',
+        entryQuestion: 'Warum überlebt eine Kolonie auf dem Mars nur wenn sie am richtigen Ort gegründet wird?',
+        takeaway: 'Drei Faktoren entscheiden: Wasser (Eis im Untergrund), Energie (Sonnenlicht oder Geothermie), Schutz (Lavahöhlen, Kraterwände gegen Strahlung). Der Kompromiss zwischen allen dreien bestimmt den Standort.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:COLONY-LEBEN' },
         sections: [
           {
             id: 'OBS:COLONY-MARS-KARTE',
             kind: 'observation',
             title: 'Drei Orte, drei Schicksale',
-            summary: 'Nordpol: Wasser vorhanden, aber 6 Monate Dunkelheit. Aequatortiefland: maximale Sonne, aber kein Wassereis, mehr Strahlung. Lavahoehlenteingang Elysium Planitia: natuerlicher Schutz, Wasser in 200m Tiefe, konstantes Licht. Kein perfekter Ort — nur Kompromisse.',
+            summary: 'Nordpol: Wasser vorhanden, aber 6 Monate Dunkelheit. Äquatortiefland: maximale Sonne, aber kein Wassereis, mehr Strahlung. Lavahöhlenteingang Elysium Planitia: natürlicher Schutz, Wasser in 200m Tiefe, konstantes Licht. Kein perfekter Ort — nur Kompromisse.',
             depthPoints: 5,
           },
           {
             id: 'EXP:COLONY-STANDORT',
             kind: 'experiment',
             title: 'Experiment: Standort-Optimierer',
-            summary: 'Drei Schieberegler: Wasservorkommen, Sonnenstunden/Sol, Strahlungsabschirmung. Score: Ueberlebenschance Jahr 1. Reale Kandidaten voreingestellt: Jezero-Krater, Hellas Planitia, Tharsis-Vulkanhang.',
+            summary: 'Drei Schieberegler: Wasservorkommen, Sonnenstunden/Sol, Strahlungsabschirmung. Score: Überlebenschance Jahr 1. Reale Kandidaten voreingestellt: Jezero-Krater, Hellas Planitia, Tharsis-Vulkanhang.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:COLONY-WASWÄREWENN',
             kind: 'quiz',
-            title: 'Quiz: Was waere wenn — Kolonisierung',
+            title: 'Quiz: Was wäre wenn — Kolonisierung',
             summary: 'Wasserrecycling bricht auf 80% ein: Verlust 4L/Person/Tag, Kolonie stirbt in 3 Wochen. Sonnensturm Tag 1: alle in Shelter. Nahrung nur bis Tag 60: 90 kg Trockennahrung/Person mitbringen. Sabatier-Reaktor aus: kein CH4-Treibstoff aus Mars-CO2.',
             depthPoints: 15,
           },
@@ -5327,13 +5327,13 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:COLONY-LEBEN',
         title: 'Die ersten 90 Tage',
         entryQuestion: 'Was braucht eine Kolonie in den ersten 3 Monaten damit niemand stirbt?',
-        takeaway: 'Kritische Phase: O2 (Elektrolyse + 14-Tage-Backup), H2O (Recycling >95%), Energie (Solar + Batterie 3 Naechte), Nahrung (1500 kcal/Tag aus Vorraeten, Hydroponik ab Tag 30). ISRU verkuerzt Abhaengigkeit von Resupply-Missionen dramatisch.',
+        takeaway: 'Kritische Phase: O2 (Elektrolyse + 14-Tage-Backup), H2O (Recycling >95%), Energie (Solar + Batterie 3 Nächte), Nahrung (1500 kcal/Tag aus Vorräten, Hydroponik ab Tag 30). ISRU verkürzt Abhängigkeit von Resupply-Missionen dramatisch.',
         sections: [
           {
             id: 'OBS:COLONY-ISRU',
             kind: 'observation',
             title: 'ISRU: Die Kolonie baut sich selbst',
-            summary: 'ISRU = In-Situ Resource Utilization. Mars-Atmosphaere (95% CO2) + Wasser ergibt via Sabatier-Reaktion Methan (CH4) als Treibstoff. Marsboden ergibt via Schmelze + 3D-Druck Baumaterial. Jedes kg das lokal produziert wird spart rund 10.000 Dollar Transportkosten.',
+            summary: 'ISRU = In-Situ Resource Utilization. Mars-Atmosphäre (95% CO2) + Wasser ergibt via Sabatier-Reaktion Methan (CH4) als Treibstoff. Marsboden ergibt via Schmelze + 3D-Druck Baumaterial. Jedes kg das lokal produziert wird spart rund 10.000 Dollar Transportkosten.',
             depthPoints: 5,
           },
           {
@@ -5351,7 +5351,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:ENG-STATION-FOUND-0001',
     title: 'Wie bleibt eine Raumstation in der Umlaufbahn — und wie dockt man an',
-    subtitle: 'LEO, MEO, GEO: Warum Stationen auf verschiedenen Hoehen existieren, wie Andocken physikalisch funktioniert und warum H2O-Recycling ueberlebensnotwendig ist.',
+    subtitle: 'LEO, MEO, GEO: Warum Stationen auf verschiedenen Höhen existieren, wie Andocken physikalisch funktioniert und warum H2O-Recycling überlebensnotwendig ist.',
     status: 'prototype',
     sourceModuleId: 'STATION-L1-000001',
     kxfModuleId: 'LRN:SSF:STATION-L1-000001',
@@ -5360,10 +5360,10 @@ export const learningPaths: LearningPath[] = [
       knowledgeGraph: ['STATION-L1-000001 canonical'],
       kueperCom: [], overtimeArchive: [],
       ssf: [
-        'Orbit-Hoehen-Vergleich: LEO/MEO/GEO mit Umlaufzeit, Strahlung, Kosten',
+        'Orbit-Höhen-Vergleich: LEO/MEO/GEO mit Umlaufzeit, Strahlung, Kosten',
         'Andock-Simulator: Geschwindigkeit, Winkel, Lateralversatz',
         'Wasserrecycling-Kreislauf: ISS 93% Effizienz, Verlustkaskade',
-        'Energie-Rechner: Solarflaeche vs. Energiebedarf ohne Atmosphaere',
+        'Energie-Rechner: Solarfläche vs. Energiebedarf ohne Atmosphäre',
       ]
     },
     unlocks: ['UNL:NOX:STATION:FOUND', 'UNL:NOX:SHIP:PIONEER', 'UNL:NOX:NAV:ORBITAL', 'ENG:STATION-DESIGN'],
@@ -5371,30 +5371,30 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:STATION-ORBIT',
         title: 'Wo im All — und warum genau dort',
-        entryQuestion: 'Warum kreist die ISS in 400 km Hoehe und nicht in 40 km oder 4000 km?',
-        takeaway: 'LEO (160-2000 km): guenstig, aber Reibungsverlust braucht Reboost. MEO (2000-35786 km): GPS-Satelliten, starke Van-Allen-Strahlung. GEO (35786 km): geostationaer, perfekt fuer Kommunikation, 3-5x teurer. ISS bei 408 km: Kompromiss aus Erreichbarkeit, Strahlung und Wartbarkeit.',
+        entryQuestion: 'Warum kreist die ISS in 400 km Höhe und nicht in 40 km oder 4000 km?',
+        takeaway: 'LEO (160-2000 km): günstig, aber Reibungsverlust braucht Reboost. MEO (2000-35786 km): GPS-Satelliten, starke Van-Allen-Strahlung. GEO (35786 km): geostationär, perfekt für Kommunikation, 3-5x teurer. ISS bei 408 km: Kompromiss aus Erreichbarkeit, Strahlung und Wartbarkeit.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:STATION-ANDOCKEN' },
         sections: [
           {
             id: 'OBS:STATION-ISS-BAHN',
             kind: 'observation',
             title: 'Die ISS als Leuchtstern',
-            summary: 'Die ISS ist mit blossem Auge sichtbar — heller als die meisten Sterne. Von Horizont zu Horizont in 6 Minuten. Bei 408 km: 92 Minuten Umlaufzeit, 16 Sonnenaufgaenge pro Tag. 16x taeglich zwischen -120 Celsius (Schatten) und +120 Celsius (Sonne).',
+            summary: 'Die ISS ist mit blossem Auge sichtbar — heller als die meisten Sterne. Von Horizont zu Horizont in 6 Minuten. Bei 408 km: 92 Minuten Umlaufzeit, 16 Sonnenaufgänge pro Tag. 16x täglich zwischen -120 Celsius (Schatten) und +120 Celsius (Sonne).',
             depthPoints: 5,
           },
           {
             id: 'EXP:STATION-ORBIT',
             kind: 'experiment',
-            title: 'Experiment: Orbit-Hoehen-Vergleich',
-            summary: 'Hoehen-Slider 160 bis 36000 km. Anzeigen: Umlaufzeit (min), Strahlungsintensitaet (mSv/Tag), Startkosten-Index, Kommunikationslatenz (ms). ISS, GPS und GEO-Sat als Marker eingeblendet.',
+            title: 'Experiment: Orbit-Höhen-Vergleich',
+            summary: 'Höhen-Slider 160 bis 36000 km. Anzeigen: Umlaufzeit (min), Strahlungsintensität (mSv/Tag), Startkosten-Index, Kommunikationslatenz (ms). ISS, GPS und GEO-Sat als Marker eingeblendet.',
             interactive: true,
             depthPoints: 9,
           },
           {
             id: 'QUIZ:STATION-ORBITS',
             kind: 'quiz',
-            title: 'Quiz: Orbits und Hoehen',
-            summary: 'Warum kann man von GEO nicht einfach zurueck? Enormes Delta-v noetig. Warum GPS in MEO statt GEO? 4 Satelliten genuegen fuer globale Abdeckung. Was ist exakt Geostationaer? 35786 km, eine Umdrehung pro Erdtag.',
+            title: 'Quiz: Orbits und Höhen',
+            summary: 'Warum kann man von GEO nicht einfach zurück? Enormes Delta-v nötig. Warum GPS in MEO statt GEO? 4 Satelliten genügen für globale Abdeckung. Was ist exakt Geostationär? 35786 km, eine Umdrehung pro Erdtag.',
             depthPoints: 12,
           },
         ],
@@ -5402,21 +5402,21 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:STATION-ANDOCKEN',
         title: 'Andocken — Physik auf 0.05 m/s genau',
-        entryQuestion: 'Warum ist Andocken an eine Raumstation so schwierig — und wie macht man es auf 5 cm/s Annaeherungsgeschwindigkeit?',
-        takeaway: 'Andocken = exakte Bahnmanöver: gleiche Umlaufbahn + minimale Relativgeschwindigkeit + perfekte Ausrichtung. Zu schnell = Kollision. Zu langsam = Abdriften. ISS-Wasserrecycling 93%: ohne das waere die Station in Tagen leer. O2 aus Wasserelektrolyse: effizienter als Tankvorrat.',
+        entryQuestion: 'Warum ist Andocken an eine Raumstation so schwierig — und wie macht man es auf 5 cm/s Annäherungsgeschwindigkeit?',
+        takeaway: 'Andocken = exakte Bahnmanöver: gleiche Umlaufbahn + minimale Relativgeschwindigkeit + perfekte Ausrichtung. Zu schnell = Kollision. Zu langsam = Abdriften. ISS-Wasserrecycling 93%: ohne das wäre die Station in Tagen leer. O2 aus Wasserelektrolyse: effizienter als Tankvorrat.',
         sections: [
           {
             id: 'OBS:STATION-SOJUS',
             kind: 'observation',
             title: 'Sojus: 2 Tage oder 6 Stunden',
-            summary: 'Fruehe Sojus brauchten 2 Tage zur ISS (34 Orbits). Heute: 6 Stunden (4 Orbits). Unterschied: praeziseres Timing beim Start. Startfenster: 45 Sekunden. Danach: 2-Tage-Anflug als Backup.',
+            summary: 'Frühe Sojus brauchten 2 Tage zur ISS (34 Orbits). Heute: 6 Stunden (4 Orbits). Unterschied: präziseres Timing beim Start. Startfenster: 45 Sekunden. Danach: 2-Tage-Anflug als Backup.',
             depthPoints: 5,
           },
           {
             id: 'EXP:STATION-ANDOCK',
             kind: 'experiment',
             title: 'Experiment: Andock-Simulator',
-            summary: 'Schieberegler: Annaeherungsgeschwindigkeit (0-1 m/s), Winkelabweichung (0-10 Grad), Lateralversatz (0-50 cm). ISS-Zielwerte: <0.05 m/s, <2 Grad, <10 cm. Physik: bei 0.5 m/s und 10t Kapsel = 1.25 kJ Aufprallenergie (E = ½·m·v²).',
+            summary: 'Schieberegler: Annäherungsgeschwindigkeit (0-1 m/s), Winkelabweichung (0-10 Grad), Lateralversatz (0-50 cm). ISS-Zielwerte: <0.05 m/s, <2 Grad, <10 cm. Physik: bei 0.5 m/s und 10t Kapsel = 1.25 kJ Aufprallenergie (E = ½·m·v²).',
             interactive: true,
             depthPoints: 9,
           },
@@ -5424,7 +5424,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:STATION-ANDOCKEN',
             kind: 'quiz',
             title: 'Quiz: Andocken und Lebenserhaltung',
-            summary: 'Warum nicht zu langsam anfliegen? Abdriften durch Relativbewegung. ISS recycelt 93% Wasser fuer 6 Personen: nur 1.05L Frischwasser-Zufuhr/Tag noetig. Warum O2 aus Wasser statt Tanks? Gewichtseffizienz: Wasser liefert O2 plus H2.',
+            summary: 'Warum nicht zu langsam anfliegen? Abdriften durch Relativbewegung. ISS recycelt 93% Wasser für 6 Personen: nur 1.05L Frischwasser-Zufuhr/Tag nötig. Warum O2 aus Wasser statt Tanks? Gewichtseffizienz: Wasser liefert O2 plus H2.',
             depthPoints: 15,
           },
         ],
@@ -5435,7 +5435,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-WASSER-VAKUUM-0001',
     title: 'Warum kann man auf dem Mars kein Wasser kochen — und was passiert stattdessen?',
-    subtitle: 'Tripelpunkt, Sublimation, ISRU: Unterhalb 611 Pa gibt es keine fluessige Phase. Mars-Atmosphaere: im Mittel 636 Pa, jahreszeitlich 400 bis 870 Pa – knapp am Tripelpunkt. Wassereis sublimiert meist direkt zu Dampf.',
+    subtitle: 'Tripelpunkt, Sublimation, ISRU: Unterhalb 611 Pa gibt es keine flüssige Phase. Mars-Atmosphäre: im Mittel 636 Pa, jahreszeitlich 400 bis 870 Pa – knapp am Tripelpunkt. Wassereis sublimiert meist direkt zu Dampf.',
     status: 'prototype',
     sourceModuleId: 'PHY-WASSER-VAKUUM-0001',
     kxfModuleId: 'LRN:SSF:PHY-WASSER-VAKUUM-0001',
@@ -5450,30 +5450,30 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:VAKUUM-TRIPELPUNKT',
         title: 'Der Tripelpunkt — wo alle drei Phasen zusammenkommen',
-        entryQuestion: 'Warum gibt es auf dem Mars kaum fluessiges Wasser – obwohl die Temperatur manchmal ueber 0 Grad steigt?',
-        takeaway: 'Fluessiges Wasser braucht mindestens 611.7 Pa Druck. Mars: im Mittel 636 Pa, je nach Jahreszeit 400 bis 870 Pa – also oft knapp darunter, oft knapp darueber. Selbst wo Wasser fluessig sein darf, ist es nicht stabil und verdunstet oder gefriert schnell. Deshalb sublimiert freiliegendes Eis meist direkt zu Dampf. Phoenix-Lander 2008 hat das live beobachtet: weisse Klumpen verschwanden ohne zu schmelzen.',
+        entryQuestion: 'Warum gibt es auf dem Mars kaum flüssiges Wasser – obwohl die Temperatur manchmal über 0 Grad steigt?',
+        takeaway: 'Flüssiges Wasser braucht mindestens 611.7 Pa Druck. Mars: im Mittel 636 Pa, je nach Jahreszeit 400 bis 870 Pa – also oft knapp darunter, oft knapp darüber. Selbst wo Wasser flüssig sein darf, ist es nicht stabil und verdunstet oder gefriert schnell. Deshalb sublimiert freiliegendes Eis meist direkt zu Dampf. Phoenix-Lander 2008 hat das live beobachtet: weiße Klumpen verschwanden ohne zu schmelzen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:VAKUUM-ISRU' },
         sections: [
           {
             id: 'OBS:VAKUUM-PHOENIX',
             kind: 'observation',
             title: 'Phoenix 2008: Eis das verschwindet',
-            summary: 'NASA Phoenix Lander beobachtete weisse Klumpen unter seinem Landegestell. Innerhalb von Tagen verschwanden sie — kein Tropfen, keine Pfuetze. Direktes Sublimieren. Der Marsdruck liegt im Mittel nur knapp ueber dem Tripelpunkt von 611.7 Pa und im Jahreslauf oft darunter – an dieser Grenze kann fluessiges Wasser nicht dauerhaft bestehen.',
+            summary: 'NASA Phoenix Lander beobachtete weiße Klumpen unter seinem Landegestell. Innerhalb von Tagen verschwanden sie — kein Tropfen, keine Pfütze. Direktes Sublimieren. Der Marsdruck liegt im Mittel nur knapp über dem Tripelpunkt von 611.7 Pa und im Jahreslauf oft darunter – an dieser Grenze kann flüssiges Wasser nicht dauerhaft bestehen.',
             depthPoints: 5,
           },
           {
             id: 'EXP:VAKUUM-PHASENDIAGRAMM',
             kind: 'experiment',
             title: 'Experiment: Phasendiagramm Wasser',
-            summary: 'Druck-Schieberegler (1 Pa bis 200000 Pa) und Temperatur-Schieberegler (-100 bis +150 Celsius). Phasendiagramm zeigt live: fest/fluessig/gasfoermig. Tripelpunkt-Marker bei 611.7 Pa. Mars-Bereich 400 bis 870 Pa (Mittel 636 Pa) – direkt am Tripelpunkt, fluessig hoechstens in einem schmalen Streifen knapp ueber 0 Grad. Erde-Meeresniveau bei 101325 Pa.',
+            summary: 'Druck-Schieberegler (1 Pa bis 200000 Pa) und Temperatur-Schieberegler (-100 bis +150 Celsius). Phasendiagramm zeigt live: fest/flüssig/gasförmig. Tripelpunkt-Marker bei 611.7 Pa. Mars-Bereich 400 bis 870 Pa (Mittel 636 Pa) – direkt am Tripelpunkt, flüssig höchstens in einem schmalen Streifen knapp über 0 Grad. Erde-Meeresniveau bei 101325 Pa.',
             interactive: true,
             depthPoints: 10,
           },
           {
             id: 'QUIZ:VAKUUM-TRIPELPUNKT',
             kind: 'quiz',
-            title: 'Quiz: Was waere wenn — Vakuum und Druck',
-            summary: 'Mars-Druck steigt auf 1500 Pa: fluessiges Wasser moeglich? Ja, knapp ueber Tripelpunkt. Raumanzug leckt auf Mond (fast Vakuum): was passiert mit Koerperfluessigkeiten? Sieden bei Koerpertemperatur unter 6.3 kPa Armstrong-Grenze. Warum muss der Wasserextraktor eine Kondensationsfalle haben? Dampf bei Mars-Bodendruck wuerde sonst entweichen.',
+            title: 'Quiz: Was wäre wenn — Vakuum und Druck',
+            summary: 'Mars-Druck steigt auf 1500 Pa: flüssiges Wasser möglich? Ja, knapp über Tripelpunkt. Raumanzug leckt auf Mond (fast Vakuum): was passiert mit Körperflüssigkeiten? Sieden bei Körpertemperatur unter 6.3 kPa Armstrong-Grenze. Warum muss der Wasserextraktor eine Kondensationsfalle haben? Dampf bei Mars-Bodendruck würde sonst entweichen.',
             depthPoints: 12,
           },
         ],
@@ -5481,14 +5481,14 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:VAKUUM-ISRU',
         title: 'Sublimation als Werkzeug — der Wasserextraktor',
-        entryQuestion: 'Wenn Eis auf dem Mars direkt sublimiert — wie gewinnt man daraus Fluessigwasser?',
-        takeaway: 'Wasserextraktor: Regolith erwaermen (Sublimation ausloesen) → Dampf absaugen → Kaeltefalle bei -80 Celsius (Rekondensation zu Frost) → aufschmelzen. Niederdruck ist Vorteil: Sublimation beginnt bei niedrigerer Temperatur als Verdampfung noetig waere.',
+        entryQuestion: 'Wenn Eis auf dem Mars direkt sublimiert — wie gewinnt man daraus Flüssigwasser?',
+        takeaway: 'Wasserextraktor: Regolith erwärmen (Sublimation auslösen) → Dampf absaugen → Kältefalle bei -80 Celsius (Rekondensation zu Frost) → aufschmelzen. Niederdruck ist Vorteil: Sublimation beginnt bei niedrigerer Temperatur als Verdampfung nötig wäre.',
         sections: [
           {
             id: 'EXP:VAKUUM-EXTRAKTOR',
             kind: 'experiment',
             title: 'Experiment: Wasserextraktor-Simulation',
-            summary: 'Vier Phasen: Regolith-Erwaermung, Sublimationsrate (g/h), Kaeltefallen-Temperatur, Rekondensationsrate. Energiebilanz: kW Eingang vs. L/Tag Ausgang. Eisgehalt-Schieberegler (2-40 Gew.-%) zeigt Energiebedarf pro Liter.',
+            summary: 'Vier Phasen: Regolith-Erwärmung, Sublimationsrate (g/h), Kältefallen-Temperatur, Rekondensationsrate. Energiebilanz: kW Eingang vs. L/Tag Ausgang. Eisgehalt-Schieberegler (2-40 Gew.-%) zeigt Energiebedarf pro Liter.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5496,7 +5496,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:VAKUUM-ISRU',
             kind: 'quiz',
             title: 'Quiz: Wasserextraktion auf dem Mars',
-            summary: 'Warum funktioniert atmosphaerische Wassergewinnung auf dem Mars nicht? Kaum Wasserdampf in der Atmosphaere. Perchlorat im Regolith: warum gefaehrlich? Toxisch, muss vor Einspeisung gefiltert werden. Eisgehalt 2% vs. 20%: wie viel mehr Energie? Ca. 10x mehr bei 2%.',
+            summary: 'Warum funktioniert atmosphärische Wassergewinnung auf dem Mars nicht? Kaum Wasserdampf in der Atmosphäre. Perchlorat im Regolith: warum gefährlich? Toxisch, muss vor Einspeisung gefiltert werden. Eisgehalt 2% vs. 20%: wie viel mehr Energie? Ca. 10x mehr bei 2%.',
             depthPoints: 15,
           },
         ],
@@ -5506,7 +5506,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:AST-MARS-REGOLITH-0001',
     title: 'Was steckt im Marsboden — und warum macht das die Kolonisierung schwierig?',
-    subtitle: 'Perchlorat, Wassereis, abrasiver Staub: Marsregolith ist kein Dreck. Was darin steckt bestimmt wo eine Kolonie ueberleben kann.',
+    subtitle: 'Perchlorat, Wassereis, abrasiver Staub: Marsregolith ist kein Dreck. Was darin steckt bestimmt wo eine Kolonie überleben kann.',
     status: 'prototype',
     sourceModuleId: 'AST-MARS-REGOLITH-0001',
     kxfModuleId: 'LRN:SSF:AST-MARS-REGOLITH-0001',
@@ -5521,22 +5521,22 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:REGOLITH-ZUSAMMENSETZUNG',
         title: 'Was ist Marsregolith — und warum ist er kein Dreck',
-        entryQuestion: 'Warum koennen Astronauten den Marsboden nicht einfach als Erde benutzen — weder als Baustoff noch fuer Landwirtschaft?',
-        takeaway: 'Marsregolith enthaelt Perchlorate (0.5-1 Gew.-%, hochtoxisch), keinen organischen Kohlenstoff, extrem feine abrasive Partikel und regional Wassereis. Vor jeder Nutzung muss Perchlorat entfernt werden (Filtration oder thermische Zersetzung bei >600 Celsius).',
+        entryQuestion: 'Warum können Astronauten den Marsboden nicht einfach als Erde benutzen — weder als Baustoff noch für Landwirtschaft?',
+        takeaway: 'Marsregolith enthält Perchlorate (0.5-1 Gew.-%, hochtoxisch), keinen organischen Kohlenstoff, extrem feine abrasive Partikel und regional Wassereis. Vor jeder Nutzung muss Perchlorat entfernt werden (Filtration oder thermische Zersetzung bei >600 Celsius).',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:REGOLITH-EISGEHALT' },
         sections: [
           {
             id: 'OBS:REGOLITH-ROT',
             kind: 'observation',
             title: 'Warum ist der Mars rot — und was steckt darunter?',
-            summary: 'Eisenoxid (Fe2O3, Haematit) macht den Mars rot — Rost. Aber das ist nur die Oberflaeche. Darunter: Silikate, Sulfate, Perchlorate, regional Wassereis. Curiosity-Rover hat Perchlorat in fast allen Bodenproben gefunden. Das macht Marsregolith zu einem Rohstoff der zuerst gereinigt werden muss bevor er nutzbar ist.',
+            summary: 'Eisenoxid (Fe2O3, Hämatit) macht den Mars rot — Rost. Aber das ist nur die Oberfläche. Darunter: Silikate, Sulfate, Perchlorate, regional Wassereis. Curiosity-Rover hat Perchlorat in fast allen Bodenproben gefunden. Das macht Marsregolith zu einem Rohstoff der zuerst gereinigt werden muss bevor er nutzbar ist.',
             depthPoints: 5,
           },
           {
             id: 'EXP:REGOLITH-EXPLORER',
             kind: 'experiment',
             title: 'Experiment: Marsregolith-Analyse',
-            summary: 'Kreisdiagramm Marsregolith: SiO2 ~45%, Fe2O3 ~18%, Al2O3 ~10%, SO3 ~9%, Perchlorate ~0.5-1%, Rest. Klick auf Perchlorat: WHO-Grenzwert 0.7 mg/L vs. Mars-Gehalt. Klick auf Wassereis: regionale Verteilungskarte. Vergleich Marsboden vs. Erdboden fuer Landwirtschaft.',
+            summary: 'Kreisdiagramm Marsregolith: SiO2 ~45%, Fe2O3 ~18%, Al2O3 ~10%, SO3 ~9%, Perchlorate ~0.5-1%, Rest. Klick auf Perchlorat: WHO-Grenzwert 0.7 mg/L vs. Mars-Gehalt. Klick auf Wassereis: regionale Verteilungskarte. Vergleich Marsboden vs. Erdboden für Landwirtschaft.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5544,7 +5544,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:REGOLITH-1',
             kind: 'quiz',
             title: 'Quiz: Marsregolith',
-            summary: 'Warum ist Perchlorat auf dem Mars so ein Problem? Vorkommt fast ueberall, schadigt Schilddruese. Marsregolith direkt fuer Hydroponik? Nein, Perchlorat toetet Pflanzen. Mars-Staub vs. Mondstaub: was ist gefaehrlicher? Mars-Staub enthaelt loesliches Perchlorat, beides scharfkantig.',
+            summary: 'Warum ist Perchlorat auf dem Mars so ein Problem? Vorkommt fast überall, schadigt Schilddrüse. Marsregolith direkt für Hydroponik? Nein, Perchlorat tötet Pflanzen. Mars-Staub vs. Mondstaub: was ist gefährlicher? Mars-Staub enthält lösliches Perchlorat, beides scharfkantig.',
             depthPoints: 12,
           },
         ],
@@ -5552,8 +5552,8 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:REGOLITH-EISGEHALT',
         title: 'Wo steckt das Wasser — und wie findet man es von der Umlaufbahn',
-        entryQuestion: 'Wie weiss eine Kolonie vor der Landung wo im Marsboden Wassereis steckt — ohne einen einzigen Bohrer?',
-        takeaway: 'Neutronenspektrometer-Satelliten (MRO CRISM) messen Wasserstoff-Signatur orbital. Mehr Wasserstoff = mehr Wassereis. Diese Karten existieren fuer den ganzen Mars. Entscheidend: Eisgehalt > 5 Gew.-% und Overburden < 2 m fuer wirtschaftliche Extraktion.',
+        entryQuestion: 'Wie weiß eine Kolonie vor der Landung wo im Marsboden Wassereis steckt — ohne einen einzigen Bohrer?',
+        takeaway: 'Neutronenspektrometer-Satelliten (MRO CRISM) messen Wasserstoff-Signatur orbital. Mehr Wasserstoff = mehr Wassereis. Diese Karten existieren für den ganzen Mars. Entscheidend: Eisgehalt > 5 Gew.-% und Overburden < 2 m für wirtschaftliche Extraktion.',
         sections: [
           {
             id: 'EXP:REGOLITH-STANDORT',
@@ -5567,7 +5567,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:REGOLITH-2',
             kind: 'quiz',
             title: 'Quiz: Eis-Kartierung und Standortwahl',
-            summary: 'Utopia Planitia: hoher Eisgehalt aber hohe Breite. Nachteil? Langer Winter, wenig Sonnenenergie. Arabia Terra: geringerer Eisgehalt, aequatorial. Vorteil? Mehr Sonnenstunden, aber mehr Energie pro Liter. Warum Overburden < 2 m kritisch? Tiefer graben = exponentiell mehr Energie und Maschinenverschleiss.',
+            summary: 'Utopia Planitia: hoher Eisgehalt aber hohe Breite. Nachteil? Langer Winter, wenig Sonnenenergie. Arabia Terra: geringerer Eisgehalt, äquatorial. Vorteil? Mehr Sonnenstunden, aber mehr Energie pro Liter. Warum Overburden < 2 m kritisch? Tiefer graben = exponentiell mehr Energie und Maschinenverschleiß.',
             depthPoints: 15,
           },
         ],
@@ -5577,7 +5577,7 @@ export const learningPaths: LearningPath[] = [
   {
     id: 'PATH:SSF:PHY-MONDSTAUB-VERSCHLEISS-0001',
     title: 'Warum hat Mondstaub Apollo-Astronauten fast den Einsatz gekostet?',
-    subtitle: 'Scharfkantig, elektrostatisch aufgeladen, ueberall: Mondstaub ist das heimtueckischste Ingenieursproblem der Raumfahrt.',
+    subtitle: 'Scharfkantig, elektrostatisch aufgeladen, überall: Mondstaub ist das heimtückischste Ingenieursproblem der Raumfahrt.',
     status: 'prototype',
     sourceModuleId: 'PHY-MONDSTAUB-VERSCHLEISS-0001',
     kxfModuleId: 'LRN:SSF:PHY-MONDSTAUB-VERSCHLEISS-0001',
@@ -5585,29 +5585,29 @@ export const learningPaths: LearningPath[] = [
     suppliedBy: {
       knowledgeGraph: ['PHY-MONDSTAUB-VERSCHLEISS-0001 canonical'],
       kueperCom: [], overtimeArchive: ['OTA-TEC-0035 §3 §13'],
-      ssf: ['Mondstaub-Mikroskop: Vergleich irdischer Staub vs. Mondstaub', 'Verschleiss-Simulator: Abrasionsrate vs. Partikelgroesse', 'Elektrostatik-Demo: Aufladung im Vakuum']
+      ssf: ['Mondstaub-Mikroskop: Vergleich irdischer Staub vs. Mondstaub', 'Verschleiß-Simulator: Abrasionsrate vs. Partikelgröße', 'Elektrostatik-Demo: Aufladung im Vakuum']
     },
     unlocks: ['UNL:NOX:TOOL:DUST-MITIGATION', 'TOOL:DUST-MITIGATION'],
     units: [
       {
         id: 'UNIT:MONDSTAUB-EIGENSCHAFTEN',
         title: 'Mondstaub — das unscheinbarste Problem der Raumfahrt',
-        entryQuestion: 'Warum war Mondstaub eine groessere Herausforderung als Strahlung oder Vakuum bei den Apollo-Missionen?',
-        takeaway: 'Mondstaub ist scharfkantig weil kein Wasser oder Wind die Kanten abrundet. Elektrostatisch aufgeladen weil Sonnenwind ihn belaed. Klebt an allem — Raumanzuege, Gelenke, Solarzellen. Apollo-Astronauten konnten nach Mondausflug Raumanzuege kaum oeffnen. Das ist das Hauptproblem fuer alle Mondoberflaechenoperationen.',
+        entryQuestion: 'Warum war Mondstaub eine größere Herausforderung als Strahlung oder Vakuum bei den Apollo-Missionen?',
+        takeaway: 'Mondstaub ist scharfkantig weil kein Wasser oder Wind die Kanten abrundet. Elektrostatisch aufgeladen weil Sonnenwind ihn auflädt. Klebt an allem — Raumanzüge, Gelenke, Solarzellen. Apollo-Astronauten konnten nach Mondausflug Raumanzüge kaum öffnen. Das ist das Hauptproblem für alle Mondoberflächenoperationen.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MONDSTAUB-TECHNIK' },
         sections: [
           {
             id: 'OBS:MONDSTAUB-APOLLO',
             kind: 'observation',
             title: 'Apollo 17: der Staubproblem-Bericht',
-            summary: 'Gene Cernan und Harrison Schmitt berichteten nach jedem Mondausflug: Dichtungen schwerer zu bedienen, Instrumente beeintraechtigt, Staubpartikel in der Kabine trotz bester Reinigung. Der LRV-Rover zeigte Abrieb an Reifen und Radlagerungen. Mondstaub ist nicht nur laestig — er ist abrasiv auf molekularer Ebene.',
+            summary: 'Gene Cernan und Harrison Schmitt berichteten nach jedem Mondausflug: Dichtungen schwerer zu bedienen, Instrumente beeinträchtigt, Staubpartikel in der Kabine trotz bester Reinigung. Der LRV-Rover zeigte Abrieb an Reifen und Radlagerungen. Mondstaub ist nicht nur lästig — er ist abrasiv auf molekularer Ebene.',
             depthPoints: 5,
           },
           {
             id: 'EXP:MONDSTAUB-VERGLEICH',
             kind: 'experiment',
             title: 'Experiment: Mondstaub unter dem Mikroskop',
-            summary: 'Vergleich: irdischer Strand-Sand (rund, glatt) vs. Mondregolith (scharfkantig, glasartig). Abrasionsrate-Slider: Partikelgroesse (1-1000 Mikrometer) vs. Verschleissrate an Dichtungen. Elektrostatik-Demo: Partikel im Vakuum ohne Feuchtigkeits-Daempfung laden sich auf und kleben.',
+            summary: 'Vergleich: irdischer Strand-Sand (rund, glatt) vs. Mondregolith (scharfkantig, glasartig). Abrasionsrate-Slider: Partikelgröße (1-1000 Mikrometer) vs. Verschleißrate an Dichtungen. Elektrostatik-Demo: Partikel im Vakuum ohne Feuchtigkeits-Dämpfung laden sich auf und kleben.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5615,7 +5615,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:MONDSTAUB-1',
             kind: 'quiz',
             title: 'Quiz: Mondstaub-Eigenschaften',
-            summary: 'Warum ist Mondstaub scharfkantiger als Sandstaub? Kein Wasser-Transport der Kanten abrundet. Warum klebt Mondstaub an Raumanzuegen? Elektrostatische Aufladung durch Sonnenwind. Warum ist Mondstaub schlimmer als Mars-Staub fuer Mechanik? Mond: kein Wind raeumte ihn weg, Mars: leichter Wind hilft leicht. Beide problematisch.',
+            summary: 'Warum ist Mondstaub scharfkantiger als Sandstaub? Kein Wasser-Transport der Kanten abrundet. Warum klebt Mondstaub an Raumanzügen? Elektrostatische Aufladung durch Sonnenwind. Warum ist Mondstaub schlimmer als Mars-Staub für Mechanik? Mond: kein Wind räumte ihn weg, Mars: leichter Wind hilft leicht. Beide problematisch.',
             depthPoints: 12,
           },
         ],
@@ -5623,14 +5623,14 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:MONDSTAUB-TECHNIK',
         title: 'Wie schützt man Technik vor Mondstaub?',
-        entryQuestion: 'Welche Loesungen gibt es gegen das Mondstaub-Problem — und warum sind alle nur teilweise wirksam?',
-        takeaway: 'Mesh-Wheel-Raeder (Drahtgeflecht) statt Luftreifen reduzieren Druckverlust-Risiko aber nicht Abrasion. Elektrische Felder koennen Staub abschiessen (noch experimentell). Regelmaessige Reinigung und Dichtungstausch unvermeidlich. Kein perfektes Verfahren bekannt.',
+        entryQuestion: 'Welche Lösungen gibt es gegen das Mondstaub-Problem — und warum sind alle nur teilweise wirksam?',
+        takeaway: 'Mesh-Wheel-Räder (Drahtgeflecht) statt Luftreifen reduzieren Druckverlust-Risiko aber nicht Abrasion. Elektrische Felder können Staub abschießen (noch experimentell). Regelmäßige Reinigung und Dichtungstausch unvermeidlich. Kein perfektes Verfahren bekannt.',
         sections: [
           {
             id: 'EXP:MONDSTAUB-LOESUNGEN',
             kind: 'experiment',
             title: 'Experiment: Dust-Mitigation-Vergleich',
-            summary: 'Vier Strategien vergleichen: mechanische Buersten, elektrische Felder (aktiv), passive Beschichtungen (Lotus-Effekt-analog), regelmaessiger Wechsel verschleissgefaehrdeter Teile. Effektivitaet-Balken und Energiebedarf-Anzeige. Kein Verfahren erzielt 100%.',
+            summary: 'Vier Strategien vergleichen: mechanische Bürsten, elektrische Felder (aktiv), passive Beschichtungen (Lotus-Effekt-analog), regelmäßiger Wechsel verschleißgefährdeter Teile. Effektivität-Balken und Energiebedarf-Anzeige. Kein Verfahren erzielt 100%.',
             interactive: true,
             depthPoints: 8,
           },
@@ -5647,7 +5647,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     id: 'PATH:SSF:ENG-LIFESUPPORT-MOBIL-0001',
-    title: 'Wie atmet man in einem Fahrzeug das 400 km vom naechsten Habitat entfernt ist?',
+    title: 'Wie atmet man in einem Fahrzeug das 400 km vom nächsten Habitat entfernt ist?',
     subtitle: 'O2-Budget, CO2-Entfernung, Druckkabine: Life-Support im Kleinformat ist das kritischste System eines bemannten Rovers.',
     status: 'prototype',
     sourceModuleId: 'ENG-LIFESUPPORT-MOBIL-0001',
@@ -5662,23 +5662,23 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:LIFESUPPORT-BUDGET',
-        title: 'Das Life-Support-Budget — jede Stunde zaehlt',
-        entryQuestion: 'Wie viel O2 braucht eine Zweipersonen-Crew fuer einen 8-Stunden-Ausflug — und was passiert wenn der Rover liegen bleibt?',
-        takeaway: 'O2-Bedarf: 0.84 kg/Person/Tag (NASA-Baseline). CO2 muss laufend entfernt werden — LiOH-Kartuschen (Apollo) oder CDRA-Systeme (ISS). Notfallreserve: Rueckweg + 20% Sicherheitsmarge. Armstrong-Grenze bei 6.3 kPa: ab hier siedet Blut.',
+        title: 'Das Life-Support-Budget — jede Stunde zählt',
+        entryQuestion: 'Wie viel O2 braucht eine Zweipersonen-Crew für einen 8-Stunden-Ausflug — und was passiert wenn der Rover liegen bleibt?',
+        takeaway: 'O2-Bedarf: 0.84 kg/Person/Tag (NASA-Baseline). CO2 muss laufend entfernt werden — LiOH-Kartuschen (Apollo) oder CDRA-Systeme (ISS). Notfallreserve: Rückweg + 20% Sicherheitsmarge. Armstrong-Grenze bei 6.3 kPa: ab hier siedet Blut.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:LIFESUPPORT-NOTFALL' },
         sections: [
           {
             id: 'OBS:LIFESUPPORT-APOLLO13',
             kind: 'observation',
             title: 'Apollo 13: CO2-Krise',
-            summary: 'Apollo 13, 1970: Explosion beschaedigte die Sauerstofftanks. Die Crew flieh ins Mondlandemodul — aber dessen LiOH-CO2-Filter waren bald erschoepft. NASA und Crew mussten mit Klebeband, Plastiktueten und Socken einen Adapter bauen um die quadratischen Filter des Kommandokapsel-Systems in die runden Schraenke des Mondlandemoduls zu passen. Jede Minute zaehlt bei CO2-Vergiftung.',
+            summary: 'Apollo 13, 1970: Explosion beschädigte die Sauerstofftanks. Die Crew flieh ins Mondlandemodul — aber dessen LiOH-CO2-Filter waren bald erschöpft. NASA und Crew mussten mit Klebeband, Plastiktüten und Socken einen Adapter bauen um die quadratischen Filter des Kommandokapsel-Systems in die runden Schränke des Mondlandemoduls zu passen. Jede Minute zählt bei CO2-Vergiftung.',
             depthPoints: 5,
           },
           {
             id: 'EXP:LIFESUPPORT-BUDGET',
             kind: 'experiment',
             title: 'Experiment: Life-Support-Rechner',
-            summary: 'Eingabe: Crew-Groesse (1-4), Missionsdauer (h), Kabinen-Druck (kPa), Fahrstrecke (km). Ausgabe: O2-Bedarf (kg), CO2-Produktion (kg/h), LiOH-Kartuschen-Anzahl, Notfallreserve (h). Warnung bei zu knappem Budget. Armstrong-Grenze als rote Linie.',
+            summary: 'Eingabe: Crew-Größe (1-4), Missionsdauer (h), Kabinen-Druck (kPa), Fahrstrecke (km). Ausgabe: O2-Bedarf (kg), CO2-Produktion (kg/h), LiOH-Kartuschen-Anzahl, Notfallreserve (h). Warnung bei zu knappem Budget. Armstrong-Grenze als rote Linie.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5686,7 +5686,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:LIFESUPPORT-1',
             kind: 'quiz',
             title: 'Quiz: Life-Support-Budget',
-            summary: 'Warum ist CO2-Entfernung wichtiger als O2-Nachlieferung? CO2 vergiftet schneller als O2-Mangel sichtbar wird. Armstrong-Grenze 6.3 kPa: was bedeutet das? Wasser im Blut siedet bei Koerpertemperatur. Notfallreserve 20%: warum nicht 10%? Systemausfaelle passieren an schlechten Tagen — Murphy-Gesetz.',
+            summary: 'Warum ist CO2-Entfernung wichtiger als O2-Nachlieferung? CO2 vergiftet schneller als O2-Mangel sichtbar wird. Armstrong-Grenze 6.3 kPa: was bedeutet das? Wasser im Blut siedet bei Körpertemperatur. Notfallreserve 20%: warum nicht 10%? Systemausfälle passieren an schlechten Tagen — Murphy-Gesetz.',
             depthPoints: 12,
           },
         ],
@@ -5694,14 +5694,14 @@ export const learningPaths: LearningPath[] = [
       {
         id: 'UNIT:LIFESUPPORT-NOTFALL',
         title: 'Was tun wenn Life-Support versagt?',
-        entryQuestion: 'Was ist der Plan wenn die CO2-Filterung im Rover ausfaellt — 200 km von der Basis entfernt?',
-        takeaway: 'Prioritaet 1: CO2-Level messen. Prioritaet 2: Rueckkehr-Kurs setzen (auch beschaedigter Rover kann meist fahren). Prioritaet 3: Notfallbake aktivieren. Redundanz-Design: zwei unabhaengige Life-Support-Kreise, EVA-Raumanzuege als Backup. Zeit bis CO2-Vergiftung: ca. 2-4 Stunden bei vollstaendigem Filterausfall.',
+        entryQuestion: 'Was ist der Plan wenn die CO2-Filterung im Rover ausfällt — 200 km von der Basis entfernt?',
+        takeaway: 'Priorität 1: CO2-Level messen. Priorität 2: Rückkehr-Kurs setzen (auch beschädigter Rover kann meist fahren). Priorität 3: Notfallbake aktivieren. Redundanz-Design: zwei unabhängige Life-Support-Kreise, EVA-Raumanzüge als Backup. Zeit bis CO2-Vergiftung: ca. 2-4 Stunden bei vollständigem Filterausfall.',
         sections: [
           {
             id: 'EXP:LIFESUPPORT-NOTFALL',
             kind: 'experiment',
             title: 'Experiment: Notfall-Entscheidungsbaum',
-            summary: 'Interaktives Szenario: Filter faellt aus. Entscheide: Sofort umkehren vs. Weiterfahren zum naechsten Waypoint? CO2-Level-Anzeige steigt. Energiereserve-Anzeige. Zeit-bis-Grenzwert-Countdown. Verschiedene Szenarien: 50 km, 150 km, 300 km von Basis.',
+            summary: 'Interaktives Szenario: Filter fällt aus. Entscheide: Sofort umkehren vs. Weiterfahren zum nächsten Waypoint? CO2-Level-Anzeige steigt. Energiereserve-Anzeige. Zeit-bis-Grenzwert-Countdown. Verschiedene Szenarien: 50 km, 150 km, 300 km von Basis.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5709,7 +5709,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:LIFESUPPORT-2',
             kind: 'quiz',
             title: 'Quiz: Notfallprotokolle',
-            summary: 'CO2-Vergiftung: erste Symptome? Kopfschmerzen, Schwindel — werden oft falsch als O2-Mangel interpretiert. Warum sind EVA-Raumanzuege als Backup wichtig? Jeder Anzug hat eigenen Life-Support fuer mehrere Stunden. Warum zwei unabhaengige Life-Support-Kreise? Single-Point-of-Failure vermeiden.',
+            summary: 'CO2-Vergiftung: erste Symptome? Kopfschmerzen, Schwindel — werden oft falsch als O2-Mangel interpretiert. Warum sind EVA-Raumanzüge als Backup wichtig? Jeder Anzug hat eigenen Life-Support für mehrere Stunden. Warum zwei unabhängige Life-Support-Kreise? Single-Point-of-Failure vermeiden.',
             depthPoints: 15,
           },
         ],
@@ -5718,8 +5718,8 @@ export const learningPaths: LearningPath[] = [
   },
   {
     id: 'PATH:SSF:AST-MONDNAVIGATION-0001',
-    title: 'Wie findet ein Rover auf dem Mond den Weg zurueck — wenn es kein GPS gibt?',
-    subtitle: 'Sterne, Gyros, Bakenradio: Navigation auf dem Mond kombiniert antike und moderne Methoden — ohne Satellitenstuetzung.',
+    title: 'Wie findet ein Rover auf dem Mond den Weg zurück — wenn es kein GPS gibt?',
+    subtitle: 'Sterne, Gyros, Bakenradio: Navigation auf dem Mond kombiniert antike und moderne Methoden — ohne Satellitenstützung.',
     status: 'prototype',
     sourceModuleId: 'AST-MONDNAVIGATION-0001',
     kxfModuleId: 'LRN:SSF:AST-MONDNAVIGATION-0001',
@@ -5733,23 +5733,23 @@ export const learningPaths: LearningPath[] = [
     units: [
       {
         id: 'UNIT:MONDNAV-GRUNDLAGEN',
-        title: 'Navigation ohne GPS — fuenf Methoden im Vergleich',
-        entryQuestion: 'Ein Rover ist 200 km von der Basis entfernt. GPS gibt es nicht. Wie findet er den Weg zurueck?',
-        takeaway: 'Fuenf Methoden, alle fehlerbehaftet: (1) Inertialnavigation (Gyroskop-Drift), (2) Sternennavigation (sehr genau, Rechenaufwand), (3) Odometrie (Schlupf auf lockerem Boden), (4) Bakennavigation (nur in Reichweite), (5) Solarnavigation (Sonnenwinkel). Redundanz ist das Prinzip: keine Methode allein ist zuverlaessig.',
+        title: 'Navigation ohne GPS — fünf Methoden im Vergleich',
+        entryQuestion: 'Ein Rover ist 200 km von der Basis entfernt. GPS gibt es nicht. Wie findet er den Weg zurück?',
+        takeaway: 'Fünf Methoden, alle fehlerbehaftet: (1) Inertialnavigation (Gyroskop-Drift), (2) Sternennavigation (sehr genau, Rechenaufwand), (3) Odometrie (Schlupf auf lockerem Boden), (4) Bakennavigation (nur in Reichweite), (5) Solarnavigation (Sonnenwinkel). Redundanz ist das Prinzip: keine Methode allein ist zuverlässig.',
         gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MONDNAV-PRAXIS' },
         sections: [
           {
             id: 'OBS:MONDNAV-APOLL-LRV',
             kind: 'observation',
             title: 'Apollo-LRV: Navigation mit Radumdrehungen und Gyro',
-            summary: 'Der Apollo Lunar Roving Vehicle hatte kein GPS. Er zahlte Radumdrehungen (Odometrie) und nutzte ein Gyroskop fuer die Richtung. Navigation war so genau dass Astronauten stets wussten wo sie waren — aber nur weil sie auf gut kartiertem Terrain fuhren und relativ kurze Strecken. Fuer Langstrecken braucht man mehr.',
+            summary: 'Der Apollo Lunar Roving Vehicle hatte kein GPS. Er zahlte Radumdrehungen (Odometrie) und nutzte ein Gyroskop für die Richtung. Navigation war so genau dass Astronauten stets wussten wo sie waren — aber nur weil sie auf gut kartiertem Terrain fuhren und relativ kurze Strecken. Für Langstrecken braucht man mehr.',
             depthPoints: 5,
           },
           {
             id: 'EXP:MONDNAV-VERGLEICH',
             kind: 'experiment',
             title: 'Experiment: Navigationsmethoden-Vergleich',
-            summary: 'Vier Methoden nebeneinander: Inertial (Drift-Akkumulation visualisiert), Sternen (Winkel-Messung animiert), Odometrie (Schlupf-Simulation auf verschiedenen Untergründen), Baken (Empfangsreichweite-Kreis). Fehler-Akkumulation ueber Zeit/Distanz fuer jede Methode.',
+            summary: 'Vier Methoden nebeneinander: Inertial (Drift-Akkumulation visualisiert), Sternen (Winkel-Messung animiert), Odometrie (Schlupf-Simulation auf verschiedenen Untergründen), Baken (Empfangsreichweite-Kreis). Fehler-Akkumulation über Zeit/Distanz für jede Methode.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5757,7 +5757,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:MONDNAV-1',
             kind: 'quiz',
             title: 'Quiz: Navigationsmethoden',
-            summary: 'Warum ist Sternennavigation auf dem Mond besser als auf der Erde? Kein Atmosphaere, Sterne immer sichtbar, kein Szintillieren. Inertialnavigation: was ist Drift? Kleine Messfehler akkumulieren ueber Zeit. Horizont-Distanz Mond: wie weit sieht man bei 1.8 m Augenhoehe? ~6.7 km (kleinerer Radius als Erde).',
+            summary: 'Warum ist Sternennavigation auf dem Mond besser als auf der Erde? Kein Atmosphäre, Sterne immer sichtbar, kein Szintillieren. Inertialnavigation: was ist Drift? Kleine Messfehler akkumulieren über Zeit. Horizont-Distanz Mond: wie weit sieht man bei 1.8 m Augenhöhe? ~6.7 km (kleinerer Radius als Erde).',
             depthPoints: 12,
           },
         ],
@@ -5766,13 +5766,13 @@ export const learningPaths: LearningPath[] = [
         id: 'UNIT:MONDNAV-PRAXIS',
         title: 'Navigation in der Praxis — Fehler erkennen und korrigieren',
         entryQuestion: 'Der Gyro zeigt 47 Grad Nordwest, die Sternen-Messung zeigt 52 Grad Nordwest — welcher hat recht?',
-        takeaway: 'Beide koennen falsch liegen. Navigations-Fusion: mehrere Methoden werden gewichtet kombiniert. Grosser Unterschied = Fehlerwarnung. Referenz-Fix: bei Sichtlinie zur Basis per Laser oder Bake einmal genau einmessen, dann Inertial von dort weiter. Dead Reckoning als Basis, Sternen-Fix als Kalibrierung.',
+        takeaway: 'Beide können falsch liegen. Navigations-Fusion: mehrere Methoden werden gewichtet kombiniert. Großer Unterschied = Fehlerwarnung. Referenz-Fix: bei Sichtlinie zur Basis per Laser oder Bake einmal genau einmessen, dann Inertial von dort weiter. Dead Reckoning als Basis, Sternen-Fix als Kalibrierung.',
         sections: [
           {
             id: 'EXP:MONDNAV-FUSION',
             kind: 'experiment',
             title: 'Experiment: Sensor-Fusion und Fehlerkorrektur',
-            summary: 'Rover-Simulation: fahre 50 km. Verschiedene Sensor-Kombinationen waehlbar. Fehler-Akkumulation als roten Kreis (Unsicherheitsbereich). Sternen-Fix reduziert Kreis. Baken-Signal eliminiert Drift komplett wenn in Reichweite. Ziel: Basis within 100m Genauigkeit erreichen.',
+            summary: 'Rover-Simulation: fahre 50 km. Verschiedene Sensor-Kombinationen wählbar. Fehler-Akkumulation als roten Kreis (Unsicherheitsbereich). Sternen-Fix reduziert Kreis. Baken-Signal eliminiert Drift komplett wenn in Reichweite. Ziel: Basis within 100m Genauigkeit erreichen.',
             interactive: true,
             depthPoints: 10,
           },
@@ -5780,7 +5780,7 @@ export const learningPaths: LearningPath[] = [
             id: 'QUIZ:MONDNAV-2',
             kind: 'quiz',
             title: 'Quiz: Navigation in der Praxis',
-            summary: 'Was ist Dead Reckoning? Letzter bekannter Punkt + Richtung + Geschwindigkeit + Zeit = geschaetzte Position. Warum Sternen-Fix als Kalibrierung? Keine Drift, absoluter Referenzrahmen. Warum trotzdem Odometrie nutzen? Liefert schnelle Updates zwischen Sternen-Fixes.',
+            summary: 'Was ist Dead Reckoning? Letzter bekannter Punkt + Richtung + Geschwindigkeit + Zeit = geschätzte Position. Warum Sternen-Fix als Kalibrierung? Keine Drift, absoluter Referenzrahmen. Warum trotzdem Odometrie nutzen? Liefert schnelle Updates zwischen Sternen-Fixes.',
             depthPoints: 12,
           },
         ],
