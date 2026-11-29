@@ -1,6 +1,6 @@
 # SSF-Lernpfad-Entwurf: Wann kommt ein Quantenteilchen an? – Ankunftszeit-Problem mit ultrakalten Atomen
 
-Stand 29.11.2026. Quelle (nur Bericht, Studie gelesen): scinexx, 26.11.2026, https://www.scinexx.de/news/physik/ultrakalte-atome-koennten-ein-zeitraetsel-der-quantenphysik-loesen/
+Stand 29.11.2026. Quellen: Studie (unten) und Bericht scinexx, 26.11.2026, https://www.scinexx.de/news/physik/ultrakalte-atome-koennten-ein-zeitraetsel-der-quantenphysik-loesen/
 
 ## Befund (Studie gelesen: arXiv:2606.20278v1, HTML-Fassung; PRL angenommen 9.11.2026, DOI 10.1103/683f-3qxt)
 Titel: *Proposal of quantum arrival-time measurement with a Bose-Einstein condensate*. Autoren: Pascal Naidon (RIKEN, Wakō, und Uni Ulm), Lucas Happ (Ulm, RIKEN), Denis Boiron (Institut d'Optique/CNRS). **Vorschlag, kein Experiment.**
