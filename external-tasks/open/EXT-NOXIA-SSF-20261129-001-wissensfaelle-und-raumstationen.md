@@ -52,3 +52,7 @@ Ein governed Lernpfad „Station am Leben halten“ (prototype) mit Einbindung d
 ## Hinweise
 
 Direkt abgelegt auf Wunsch von Thomas, nicht über den Routing-Loop. Die fünf passenden SSF-Envelopes in noxiagame (`.kueper/outbox/20261129-*-earth-to-ssf-*.json`) wurden entfernt, damit kein Doppel-Task entsteht.
+
+## Nachtrag 29.11.2026
+
+Weiterer Fall (niedrige Priorität, nach den genannten): `learning/knochen-datierung-herkunft-phaleron.md` – Datierung und Herkunft aus Knochen und Scherben (Radiokarbon-Plateau, Strontium). Prototype erst nach KG-IDs.
