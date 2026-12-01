@@ -1,5 +1,5 @@
 # SSF-HEALTH-BOTANICAL-0001 — Knoblauch, Zitrone und Ingwer
-Version: 1.0 (Entwurf) · 2026-11-15 · Status: fachlicher Lernprototyp, nicht freigegeben für medizinische Empfehlungen
+Version: 1.0 (Entwurf) · 2026-11-15 · Status: fachlicher Lernprototyp, nicht freigegeben für medizinische Empfehlungen und nicht im konsumierbaren Lernpfad-Registry veröffentlicht
 
 ## Zweck und Eigentümerschaft
 Solar Science Foundation (SSF) übersetzt geprüfte Wissensbehauptungen in Lernaufgaben. Kanonische, quellengebundene Fachbehauptungen sollen nach Prüfung im KUEPER Knowledge Graph (KG) referenziert werden. Dieser Entwurf begründet **keine** neue KG-/OTA-ID und wird nicht als klinisch validierte Empfehlung exportiert. NOXIA erhält erst nach Freigabe ein versioniertes Lern- und Evidenzpaket.
@@ -35,8 +35,8 @@ Traditionell werden Knoblauch, Ingwer und Zitrone in Hausmitteln verwendet. Die 
 6. **Sicherheitsentscheidung:** die unbelegte Aussage „vier Monate haltbar“ erkennen und zurückweisen.
 7. **Transfer:** Spieler erklärt einem NPC den Unterschied zwischen persönlicher Erfahrung und allgemein belastbarer Wirksamkeit.
 
-## Technische Einbindung (Prototyp)
-Der Prototyp ist als Lernpfad `PATH:SSF:HEALTH-BOTANICAL-0001` in `lib/learningPaths/botanicalHealth.ts` angelegt und über `lib/learningPathRegistry.ts` registriert. Er ist damit über `/learning-paths/PATH:SSF:HEALTH-BOTANICAL-0001` erreichbar. Der Kurztest nutzt den kanonischen Vertrag aus `lib/learningQuiz.ts` (drei Fragen mit je vier Antwortoptionen). Schritt 7 ist als deterministische NPC-Dialogscheibe umgesetzt (`lib/health/botanicalNpc.ts`, `components/learning/BotanicalNpcKitchenScene.tsx`): gleiche Antwort, gleiche Rückmeldung, kein Zufall. `unlocks` bleibt leer; es gibt kein medizinisches oder pharmazeutisches Unlock. Die Schritte 1–6 sind als Beobachtungs-, Erklärungs-, Übungs- und Prüfabschnitte umgesetzt; eine numerische Simulation entfällt bewusst, solange keine belastbaren Messdaten vorliegen.
+## Technische Einbindung (Prototyp, Review-Gate)
+Der Lernpfad `PATH:SSF:HEALTH-BOTANICAL-0001` ist in `lib/learningPaths/botanicalHealth.ts` vorbereitet, aber bewusst **nicht** Teil des konsumierbaren Lernpfad-Registry (`registeredLearningPaths` in `lib/learningPathRegistry.ts`). Solange SSF-Fachprüfung und KG-Provenienzabgleich ausstehen, ist er weder über `/learning-paths/PATH:SSF:HEALTH-BOTANICAL-0001` noch über den NOXIA-Modulindex `/api/noxia/modules` erreichbar; die EP0–EP2-Aussagen erfüllen die Quellenpflicht aus `docs/EDITORIAL.md` R-05 noch nicht. Erst mit kanonischer KG-/OTA-Provenienz wird der Pfad über die Registry-Freigabe (`PENDING_EDITORIAL_REVIEW_PATH_IDS`) in den auslieferbaren Bestand aufgenommen. Der Kurztest nutzt den kanonischen Vertrag aus `lib/learningQuiz.ts` (drei Fragen mit je vier Antwortoptionen). Schritt 7 ist als deterministische NPC-Dialogscheibe umgesetzt (`lib/health/botanicalNpc.ts`, `components/learning/BotanicalNpcKitchenScene.tsx`): gleiche Antwort, gleiche Rückmeldung, kein Zufall. `unlocks` bleibt leer; es gibt kein medizinisches oder pharmazeutisches Unlock. Die Schritte 1–6 sind als Beobachtungs-, Erklärungs-, Übungs- und Prüfabschnitte umgesetzt; eine numerische Simulation entfällt bewusst, solange keine belastbaren Messdaten vorliegen.
 
 ## Prüffragen und Akzeptanz
 - Warum ist Allicinbildung kein Nachweis einer klinischen antiviralen Wirkung?
@@ -46,18 +46,43 @@ Der Prototyp ist als Lernpfad `PATH:SSF:HEALTH-BOTANICAL-0001` in `lib/learningP
 Freischaltung nur nach evidenzgerechter Antwort; kein medizinisches oder pharmazeutisches Unlock. Wissensstand und Provenienz werden versioniert, keine erfundenen KG-/OTA-/UNL-IDs.
 
 ## Maschinenlesbarer späterer Export (Vertragsentwurf)
+Der folgende JSON-Block ist die dokumentierte Fassung des Laufzeitpakets
+`botanicalHealthEvidence` aus `lib/health/botanicalEvidence.ts`. Beide müssen
+identisch bleiben; `tests/botanicalHealthEvidence.test.ts` schlägt fehl, sobald
+Dokument und Implementierung auseinanderlaufen.
 ```json
 {
   "contentKey": "HEALTH:BOTANICAL:GARLIC-LEMON-GINGER",
   "schemaVersion": "0.1-draft",
-  "sourceOfTruth": "KG (pending review)",
-  "educationOwner": "SSF",
+  "status": "educational-prototype",
+  "medicalAdvice": false,
+  "unlocks": [],
   "claims": [
-    {"key":"garlic.allicin.enzyme","evidenceType":"biochemistry","clinicalBenefitEstablished":false},
-    {"key":"garlic.cold.prevent","evidenceType":"limited-human-evidence","clinicalBenefitEstablished":false},
-    {"key":"mixture.shelfLife.fourMonths","evidenceType":"unsupported","publishAsAdvice":false}
-  ],
-  "medicalAdvice": false
+    {
+      "key": "garlic.allicin.enzyme",
+      "statement": "Zerkleinern ermöglicht die enzymatische Bildung von Allicin; das beweist keine Heilwirkung.",
+      "kind": "biochemical-mechanism",
+      "clinicalBenefitEstablished": false,
+      "adviceAllowed": false,
+      "sourceUrls": ["https://www.nccih.nih.gov/health/garlic"]
+    },
+    {
+      "key": "garlic.common-cold.efficacy",
+      "statement": "Die derzeitige klinische Evidenz reicht nicht für eine gesicherte Empfehlung bei Erkältungen.",
+      "kind": "limited-clinical-evidence",
+      "clinicalBenefitEstablished": false,
+      "adviceAllowed": false,
+      "sourceUrls": ["https://www.cochrane.org/evidence/CD006206_garlic-common-cold"]
+    },
+    {
+      "key": "mixture.refrigerated.four-months",
+      "statement": "Vier Monate Haltbarkeit nach kurzem Erhitzen sind für dieses Rezept nicht validiert.",
+      "kind": "unsupported-safety-claim",
+      "clinicalBenefitEstablished": false,
+      "adviceAllowed": false,
+      "sourceUrls": []
+    }
+  ]
 }
 ```
 
@@ -66,4 +91,4 @@ Freischaltung nur nach evidenzgerechter Antwort; kein medizinisches oder pharmaz
 - NCCIH, *Garlic: Usefulness and Safety*: https://www.nccih.nih.gov/health/garlic
 - NIH ODS, *Dietary Supplements for Immune Function and Infectious Diseases*: https://ods.od.nih.gov/factsheets/ImmuneFunction-HealthProfessional/
 
-Review: SSF-Fachprüfung + KG-Provenienzabgleich vor Publikation; periodische Aktualisierung. Offen: originale Thieme-Quelle identifizieren; lebensmitteltechnische Quellen für Lagerung ergänzen.
+Review: SSF-Fachprüfung + KG-Provenienzabgleich vor Publikation; periodische Aktualisierung. Bis dahin bleibt der Lernpfad über `PENDING_EDITORIAL_REVIEW_PATH_IDS` aus dem konsumierbaren Registry ausgeschlossen. Offen: originale Thieme-Quelle identifizieren; lebensmitteltechnische Quellen für Lagerung ergänzen; kanonische KG-/OTA-Provenienz für die EP0–EP2-Aussagen belegen.

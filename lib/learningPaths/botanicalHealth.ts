@@ -28,7 +28,15 @@ const evidenceQuiz: LearningPathSection = {
 };
 
 /**
- * Learner-facing prototype for the botanical health evidence draft.
+ * Staged prototype for the botanical health evidence draft.
+ *
+ * It is intentionally NOT part of the consumable learning-path registry until
+ * SSF editorial review and canonical KG/OTA provenance for the EP0–EP2 claims
+ * are recorded (docs/EDITORIAL.md R-05,
+ * docs/health/SSF-HEALTH-BOTANICAL-0001.md). The registry's
+ * PENDING_EDITORIAL_REVIEW_PATH_IDS gate keeps it off /learning-paths and out
+ * of the NOXIA module index until then.
+ *
  * It deliberately carries no unlocks: the module is education only and does
  * not grant medical or pharmaceutical capabilities.
  */

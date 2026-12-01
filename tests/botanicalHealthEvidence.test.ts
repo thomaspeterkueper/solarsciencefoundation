@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import {
   botanicalHealthEvidence,
@@ -7,6 +8,7 @@ import {
 } from '../lib/health/botanicalEvidence';
 import { botanicalNpcKitchenScene, evaluateBotanicalNpcAnswer } from '../lib/health/botanicalNpc';
 import { parseLearningQuiz, scoreLearningQuiz } from '../lib/learningQuiz';
+import { botanicalHealthLearningPath } from '../lib/learningPaths/botanicalHealth';
 import {
   getRegisteredLearningPathById,
   getRegisteredLearningPathForModule,
@@ -76,16 +78,25 @@ test('player must distinguish evidence from clinical proof and storage claims', 
   assert.throws(() => assessBotanicalHealthQuiz([1, 2, -1]));
 });
 
-test('botanical learning module is registered, reachable and uses the canonical quiz contract', () => {
-  const path = getRegisteredLearningPathById(BOTANICAL_PATH_ID);
-  assert.ok(path, 'botanical path must be registered');
+test('botanical learning module stays staged outside the consumable registry until KG/OTA review', () => {
+  assert.equal(getRegisteredLearningPathById(BOTANICAL_PATH_ID), null, 'unreviewed health path must not be learner-facing');
+  assert.equal(
+    getRegisteredLearningPathForModule('LRN:SSF:HEALTH-BOTANICAL-0001'),
+    null,
+    'unreviewed health path must not resolve through the NOXIA module index',
+  );
+  assert.equal(
+    getRegisteredLearningPathForModule('SSF-HEALTH-BOTANICAL-0001'),
+    null,
+    'legacy module id must not resolve either',
+  );
+  assert.ok(!registeredLearningPaths.some((candidate) => candidate.id === BOTANICAL_PATH_ID));
+
+  const path = botanicalHealthLearningPath;
   assert.equal(path.status, 'prototype');
   assert.equal(path.unlocks.length, 0, 'health education must not unlock game capabilities');
   assert.equal(path.sourceModuleId, 'SSF-HEALTH-BOTANICAL-0001');
   assert.equal(path.kxfModuleId, 'LRN:SSF:HEALTH-BOTANICAL-0001');
-  assert.equal(getRegisteredLearningPathForModule('LRN:SSF:HEALTH-BOTANICAL-0001')?.id, BOTANICAL_PATH_ID);
-  assert.equal(getRegisteredLearningPathForModule('SSF-HEALTH-BOTANICAL-0001')?.id, BOTANICAL_PATH_ID);
-  assert.ok(registeredLearningPaths.some((candidate) => candidate.id === BOTANICAL_PATH_ID));
   assert.ok(path.suppliedBy.ssf.includes(botanicalHealthEvidence.contentKey));
 
   const quizSections = path.units.flatMap((unit) => unit.sections.filter((section) => section.kind === 'quiz'));
@@ -114,6 +125,17 @@ test('botanical learning module is registered, reachable and uses the canonical 
   );
   assert.ok(npcSection, 'claimed NPC kitchen transfer must be wired into the learning path');
   assert.equal(npcSection.kind, 'exercise');
+});
+
+test('documented export contract cannot drift from the runtime health evidence packet', () => {
+  const document = readFileSync('docs/health/SSF-HEALTH-BOTANICAL-0001.md', 'utf8');
+  const contractBlock = document.match(/```json\s*\n([\s\S]*?)\n```/);
+  assert.ok(contractBlock, 'health doc must embed the machine-readable contract as a JSON block');
+  assert.deepEqual(
+    JSON.parse(contractBlock[1]),
+    JSON.parse(JSON.stringify(botanicalHealthEvidence)),
+    'docs/health/SSF-HEALTH-BOTANICAL-0001.md must mirror lib/health/botanicalEvidence.ts',
+  );
 });
 
 test('NPC kitchen scene is deterministic and separates testimony from evidence', () => {
