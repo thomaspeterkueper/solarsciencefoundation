@@ -22,7 +22,7 @@ export default function ImpressumPage() {
     <main style={styles.main}>
       <h1 style={styles.h1}>Impressum</h1>
 
-      <h2 style={styles.h2}>Angaben gemäß § 5 TMG</h2>
+      <h2 style={styles.h2}>Angaben gemäß § 5 DDG</h2>
       <p style={styles.p}>
         Thomas Peter Küper<br />
         Mörfelder Landstraße 103<br />
