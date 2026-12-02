@@ -33,3 +33,12 @@ test('legacy privacy URLs resolve to the single privacy route without duplicate 
     assert.match(readFileSync(path, 'utf8'), /redirect\('\/de\/datenschutz'\)/);
   }
 });
+
+ test('imprint aliases and footer use one local legal destination', () => {
+  for (const path of ['app/de/impressum/page.tsx', 'app/impressum/page.tsx', 'app/en/impressum/page.tsx']) {
+    assert.ok(readFileSync(path, 'utf8').includes("permanentRedirect('/imprint')"));
+  }
+  const footer = readFileSync('components/SiteFooter.tsx', 'utf8');
+  for (const href of ['/imprint', '/legal/privacy', '/de/nutzungsbedingungen']) assert.ok(footer.includes('href="' + href + '"'));
+  assert.ok(readFileSync('app/imprint/page.tsx', 'utf8').includes('§ 5 DDG'));
+});
