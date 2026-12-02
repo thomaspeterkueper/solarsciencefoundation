@@ -22,7 +22,7 @@ export default async function ImprintPage() {
 
       <div className="ui-container ui-container-narrow legal-content">
         <section className="ui-card legal-card">
-          <h2>Anbieterkennzeichnung</h2>
+          <h2>Anbieterkennzeichnung gemäß § 5 DDG</h2>
           <p><strong>{info.projectName}</strong></p>
           <p>{info.statusNote}</p>
 
@@ -46,8 +46,7 @@ export default async function ImprintPage() {
 
           <h2>Haftung für Inhalte</h2>
           <p>
-            Die Inhalte dieses Projekts werden mit Sorgfalt erstellt. Eine Gewähr für Richtigkeit,
-            Vollständigkeit und Aktualität kann dennoch nicht übernommen werden.
+            Die Inhalte dieses Projekts werden mit Sorgfalt erstellt. Für Haftung, Mängelrechte und Gewährleistung gelten die gesetzlichen Bestimmungen.
           </p>
 
           <h2>Haftung für Links</h2>
