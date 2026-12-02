@@ -9,7 +9,7 @@ export default async function ImprintPage() {
   const info = await getLegalProjectInfo();
 
   return (
-    <main className="legal-page">
+    <main className="legal-page" lang="de">
       <header className="ui-page-header">
         <div className="ui-container ui-container-narrow">
           <p className="ui-eyebrow">Legal</p>
