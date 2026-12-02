@@ -24,3 +24,12 @@ test('public privacy route does not render legacy cross-project snapshot or appr
   assert.match(route, /export const metadata/);
   assert.doesNotMatch(route, /fetchLegalContent|legalSnapshot\.privacy|draft_productive|nicht juristisch freigegeben|Rechtlicher Inhalt konnte/i);
 });
+
+test('legacy privacy URLs resolve to the single privacy route without duplicate claims', () => {
+  const legacy = readFileSync('app/de/datenschutz/page.tsx', 'utf8');
+  assert.match(legacy, /permanentRedirect\('\/legal\/privacy'\)/);
+  assert.doesNotMatch(legacy, /Auftragsverarbeitungsvertrag|6 Monaten|EU-Region/);
+  for (const path of ['app/datenschutz/page.tsx', 'app/en/privacy/page.tsx']) {
+    assert.match(readFileSync(path, 'utf8'), /redirect\('\/de\/datenschutz'\)/);
+  }
+});
