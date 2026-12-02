@@ -42,3 +42,11 @@ test('legacy privacy URLs resolve to the single privacy route without duplicate 
   for (const href of ['/imprint', '/legal/privacy', '/de/nutzungsbedingungen']) assert.ok(footer.includes('href="' + href + '"'));
   assert.ok(readFileSync('app/imprint/page.tsx', 'utf8').includes('§ 5 DDG'));
 });
+
+ test('canonical German legal routes declare language before hydration and after navigation', () => {
+  for (const path of ['app/imprint/page.tsx', 'app/legal/privacy/page.tsx']) {
+    assert.match(readFileSync(path, 'utf8'), /<main[^>]*lang="de"/);
+  }
+  const sync = readFileSync('components/LocaleDocumentSync.tsx', 'utf8');
+  for (const route of ['/imprint', '/legal/privacy']) assert.ok(sync.includes("pathname === '" + route + "'"));
+});
