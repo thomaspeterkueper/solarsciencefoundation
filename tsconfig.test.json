@@ -14,6 +14,7 @@
   "include": [
     "lib/research-watch/**/*.ts",
     "lib/modules.ts",
+    "lib/draftModules.ts",
     "lib/subjects.ts",
     "lib/learningQuiz.ts",
     "lib/learningPathAssessment.ts",
@@ -38,6 +39,7 @@
     "tests/surveyingLearningPaths.test.ts",
     "tests/experimentSemanticContracts.test.ts",
     "tests/levitatedOptomechanics.test.ts",
+    "tests/goldTransmutationModule.test.ts",
     "tests/orbitalInteractives.test.ts",
     "tests/machineFundamentalsLearningPath.test.ts",
     "tests/dynamicsFoundationsLearningPath.test.ts",
