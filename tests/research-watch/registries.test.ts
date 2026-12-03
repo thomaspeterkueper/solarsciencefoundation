@@ -12,6 +12,8 @@ import assert from 'node:assert/strict';
 import { getWatchTopics, getActiveWatchTopics, watchScopeGap } from '../../lib/research-watch/topics';
 import { getWatchSources, getEnabledWatchSources } from '../../lib/research-watch/sources';
 import { getDefaultAdapters } from '../../lib/research-watch/adapters';
+import { learningModules } from '../../lib/modules';
+import { draftLearningModules } from '../../lib/draftModules';
 
 test('topic registry is valid and covers the current module scope', () => {
   const topics = getWatchTopics();
@@ -31,6 +33,26 @@ test('topic registry is valid and covers the current module scope', () => {
 
   assert.deepEqual(watchScopeGap(topics), [], 'every current SSF module must be covered by a topic');
   assert.equal(getActiveWatchTopics().length, topics.length);
+});
+
+test('each module is covered by exactly one active watch topic', () => {
+  const coverage = new Map<string, string[]>();
+  for (const topic of getActiveWatchTopics()) {
+    for (const moduleId of topic.modules ?? []) {
+      coverage.set(moduleId, [...(coverage.get(moduleId) ?? []), topic.id]);
+    }
+  }
+
+  // Draft lessons are included so duplicate coverage cannot hide behind a
+  // gated module (the gold lesson stays draft until its KG gate is met).
+  for (const module of [...learningModules, ...draftLearningModules]) {
+    const coveringTopics = coverage.get(module.id) ?? [];
+    assert.equal(
+      coveringTopics.length,
+      1,
+      `module ${module.id} must be covered by exactly one active watch topic (found: ${coveringTopics.join(', ') || 'none'})`
+    );
+  }
 });
 
 test('source registry is valid, explicit and adapter-resolvable', () => {

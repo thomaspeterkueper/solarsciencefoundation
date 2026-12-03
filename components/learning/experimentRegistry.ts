@@ -19,6 +19,8 @@ import CupResonanceExperiment from './CupResonanceExperiment';
 import KaramellTempExperiment from './KaramellTempExperiment';
 import ZuckerartenExperiment from './ZuckerartenExperiment';
 import KaramellSimulatorExperiment from './KaramellSimulatorExperiment';
+import EggSetExperiment from './EggSetExperiment';
+import MilkAcidExperiment from './MilkAcidExperiment';
 import WaterMoleculeExperiment from './WaterMoleculeExperiment';
 import HeatingCurveExperiment from './HeatingCurveExperiment';
 import DensityAnomalyExperiment from './DensityAnomalyExperiment';
@@ -51,6 +53,7 @@ import RotweinExperiment from './RotweinExperiment';
 import SpiralExperiment from './SpiralExperiment';
 import ColonyExperiment from './ColonyExperiment';
 import HohmannExperiment from './HohmannExperiment';
+import TransferComparisonExperiment from './TransferComparisonExperiment';
 import KreditExperiment from './KreditExperiment';
 import StationExperiment from './StationExperiment';
 import WaterTreatmentExperiment from './WaterTreatmentExperiment';
@@ -72,6 +75,8 @@ import HydrogenBondExperiment from './HydrogenBondExperiment';
 import OsmosisExperiment from './OsmosisExperiment';
 import BatteryManagementExperiment from './BatteryManagementExperiment';
 import BatteryFastChargeExperiment from './BatteryFastChargeExperiment';
+import { GearboxCastingExperiment, GearboxAssemblyExperiment } from './GearboxHousingExperiment';
+import { PressureLeakExperiment, AirlockCycleExperiment, Co2BuildupExperiment, ThermalDriftExperiment, RadiationShelterExperiment, MonitoringTrendExperiment, RedundancyCommonCauseExperiment, MarsStormExperiment, SmeltingFurnaceExperiment, RobotDrillExperiment, CalibrationSeriesExperiment, CollateralFrameExperiment, ArbitrageRouteExperiment, LandValuePaybackExperiment } from './habitat/HabitatModelExperiments';
 
 export type ExperimentModelType = 'interactive-model' | 'simulation' | 'calculator' | 'visualization';
 export type ExperimentDefinition = { component: ComponentType; modelType: ExperimentModelType; concepts?: string[] };
@@ -107,6 +112,8 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:KARAMELL-TEMP': { component: KaramellTempExperiment, modelType: 'interactive-model' },
   'EXP:ZUCKERARTEN': { component: ZuckerartenExperiment, modelType: 'interactive-model' },
   'EXP:KARAMELL-SIMULATION': { component: KaramellSimulatorExperiment, modelType: 'simulation' },
+  'EXP:REZEPTE:EI-BINDET': { component: EggSetExperiment, modelType: 'interactive-model' },
+  'EXP:REZEPTE:MILCH-SAEURE': { component: MilkAcidExperiment, modelType: 'interactive-model' },
   'EXP:WASSER-MOLEKUEL': { component: WaterMoleculeExperiment, modelType: 'visualization' },
   'EXP:ERWAERMUNGSKURVE': { component: HeatingCurveExperiment, modelType: 'interactive-model' },
   'EXP:DICHTE-KURVE': { component: DensityAnomalyExperiment, modelType: 'interactive-model' },
@@ -177,6 +184,8 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:PUMPENKENNLINIE': { component: PumpExperiment, modelType: 'interactive-model' },
   'EXP:COULOMB-QUIZ': { component: CoulombQuizExperiment, modelType: 'interactive-model' },
   'EXP:HOHMANN-TRANSFER': { component: HohmannExperiment, modelType: 'simulation' },
+  'hohmann-rechner': { component: HohmannExperiment, modelType: 'simulation' },
+  'transferbahn-vergleich': { component: TransferComparisonExperiment, modelType: 'simulation' },
   'EXP:KREDIT-RECHNER': { component: KreditExperiment, modelType: 'calculator' },
   'EXP:KREDIT-NOXIA': { component: KreditExperiment, modelType: 'calculator' },
   'EXP:COLONY-STANDORT': { component: ColonyExperiment, modelType: 'simulation' },
@@ -189,7 +198,6 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:FLECK-BEHANDLUNG': { component: RotweinExperiment, modelType: 'interactive-model' },
   'EXP:ABSORPTIONSLINIEN': { component: SpectralAnalysisExperiment, modelType: 'interactive-model' },
   'EXP:LICHTSPEKTRUM': { component: SpectralAnalysisExperiment, modelType: 'interactive-model' },
-  'EXP:SOLAR-SYSTEM': { component: SpectralAnalysisExperiment, modelType: 'interactive-model' },
   'EXP:DIFFERENTIAL-MECHANIK': { component: DifferentialExperiment, modelType: 'interactive-model' },
   'EXP:DIFFERENTIAL-SIMULATION': { component: DifferentialExperiment, modelType: 'simulation' },
   'EXP:DIFFERENTIAL-VERGLEICH': { component: DifferentialExperiment, modelType: 'interactive-model' },
@@ -197,6 +205,22 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:NOX-WATER-DESTILLATION': { component: WaterTreatmentExperiment, modelType: 'interactive-model' },
   'EXP:NOX-WATER-CHAIN': { component: WaterTreatmentExperiment, modelType: 'simulation' },
   'EXP:NOX-RESOURCE-CHAIN': { component: ResourceSeparationExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:PRESSURE-LEAK': { component: PressureLeakExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:AIRLOCK-CYCLE': { component: AirlockCycleExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:CO2-BUILDUP': { component: Co2BuildupExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:THERMAL-DRIFT': { component: ThermalDriftExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:RADIATION-SHELTER': { component: RadiationShelterExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:MONITORING-TREND': { component: MonitoringTrendExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:REDUNDANCY-COMMON-CAUSE': { component: RedundancyCommonCauseExperiment, modelType: 'simulation' },
+  'EXP:HABITAT:MARS-STORM': { component: MarsStormExperiment, modelType: 'simulation' },
+  'EXP:NOX:SMELTING-FURNACE': { component: SmeltingFurnaceExperiment, modelType: 'simulation' },
+  'EXP:NOX:ROBOT-DRILL': { component: RobotDrillExperiment, modelType: 'simulation' },
+  'EXP:NOX:CALIBRATION-SERIES': { component: CalibrationSeriesExperiment, modelType: 'simulation' },
+  'EXP:NOX:COLLATERAL-FRAME': { component: CollateralFrameExperiment, modelType: 'calculator' },
+  'EXP:NOX:ARBITRAGE-ROUTE': { component: ArbitrageRouteExperiment, modelType: 'calculator' },
+  'EXP:NOX:LAND-VALUE-PAYBACK': { component: LandValuePaybackExperiment, modelType: 'calculator' },
+  'EXP:GEHAEUSE-SANDGUSS': { component: GearboxCastingExperiment, modelType: 'visualization', concepts: ['CON:MTL:sand-casting','CON:ENG:design-for-casting'] },
+  'EXP:GETRIEBE-MONTAGE': { component: GearboxAssemblyExperiment, modelType: 'visualization', concepts: ['CON:ENG:assembly-sequence','CON:ENG:locating-floating-bearing'] },
 };
 
 export function getExperimentDefinition(id: string | undefined): ExperimentDefinition | undefined { return id ? registry[id] : undefined; }

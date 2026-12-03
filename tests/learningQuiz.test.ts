@@ -9,7 +9,7 @@ const valid = [
 ].join('---');
 
 test('parses exactly three governed quiz questions', () => {
-  const quiz = parseLearningQuiz(valid);
+  const quiz = parseLearningQuiz(valid, { authoredOrder: true });
   assert.ok(quiz);
   assert.equal(quiz.length, 3);
   assert.equal(quiz[0].options.length, 4);
@@ -24,6 +24,30 @@ test('rejects self-check or incomplete quiz structures', () => {
 
 test('scores only explicit answers against the governed key', () => {
   const quiz = parseLearningQuiz(valid)!;
-  assert.equal(scoreLearningQuiz(quiz, [2, 0, 1]), 3);
-  assert.equal(scoreLearningQuiz(quiz, [0, 0, 1]), 2);
+  const key = quiz.map((question) => question.correctIndex);
+  const wrong = (index: number) => (key[index] + 1) % 4;
+  assert.equal(scoreLearningQuiz(quiz, key), 3);
+  assert.equal(scoreLearningQuiz(quiz, [key[0], wrong(1), wrong(2)]), 1);
+  assert.equal(scoreLearningQuiz(quiz, [wrong(0), wrong(1), wrong(2)]), 0);
+});
+
+test('richtige Antwort wird deterministisch umplatziert, Inhalt und falsche Antworten bleiben erhalten', () => {
+  const authored = parseLearningQuiz(valid, { authoredOrder: true })!;
+  const first = parseLearningQuiz(valid)!;
+  const second = parseLearningQuiz(valid)!;
+  assert.deepEqual(first, second, 'gleiche Eingabe, gleiche Anordnung');
+  first.forEach((question, index) => {
+    const original = authored[index];
+    assert.equal(question.options[question.correctIndex], original.options[original.correctIndex]);
+    assert.deepEqual([...question.options].sort(), [...original.options].sort());
+    const distractors = question.options.filter((_, position) => position !== question.correctIndex);
+    const originalDistractors = original.options.filter((_, position) => position !== original.correctIndex);
+    assert.deepEqual(distractors, originalDistractors, 'falsche Antworten behalten ihre Reihenfolge');
+    assert.equal(question.prompt, original.prompt);
+  });
+});
+
+test('die drei richtigen Antworten eines Quiz liegen an verschiedenen Positionen', () => {
+  const quiz = parseLearningQuiz(valid)!;
+  assert.equal(new Set(quiz.map((question) => question.correctIndex)).size, 3);
 });

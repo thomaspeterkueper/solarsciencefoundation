@@ -46,6 +46,16 @@ const CLUSTERS: Record<string, {
       'PATH:SSF:CHE-KUECHE-KARAMELL-0001','PATH:SSF:CHE-REINIGUNG-EMULSION-0001',
       'PATH:SSF:CHE-REINIGUNG-OSMOSE-0001','PATH:SSF:PHY-KUECHE-SIEDEPUNKT-0001',
       'PATH:SSF:PHY-KUECHE-EMULSION-0001','PATH:SSF:CHE-KUECHE-KOLLAGEN-0001',
+      'PATH:SSF:CHE-KUECHE-ALTE-REZEPTE-0001',
+    ],
+  },
+  geschichte: {
+    label: 'Geschichte & Chronomaps', icon: '🏺', color: '#A0522D',
+    horizon: 'Als nächstes: Wie reisten Nachrichten um das Jahr 30? — Boten, Briefe, Feuersignale',
+    ids: [
+      'PATH:SSF:HIS-ALLTAG-GALILAEA-30-0001',
+      'PATH:SSF:HIS-GLAUBE-FEIERN-GALILAEA-30-0001',
+      'PATH:SSF:HIS-RECHT-MACHT-GALILAEA-30-0001',
     ],
   },
   auto: {
