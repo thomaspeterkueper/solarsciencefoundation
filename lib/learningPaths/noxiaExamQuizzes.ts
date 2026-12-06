@@ -352,10 +352,10 @@ const tests: Record<string, QuizTriple> = {
   // ── Energieerzeugung ────────────────────────────────────────────────────────
   'QUIZ:POWER:CONVERSION': [
     q(
-      'Ein Solarmodul liefert Strom, eine Batterie speichert ihn, eine Lampe nutzt ihn. Welches Bauteil ist der Wandler?',
+      'Eine Habitat-Lampe wird nachts aus einer Batterie versorgt, die tagsüber geladen wird; Sonne, Solarmodul, Batterie und Lampe bilden die Kette. Welches Bauteil wandelt die ankommende Sonnenstrahlung in elektrische Energie um?',
       ['die Sonne', 'das Solarmodul', 'die Batterie', 'die Lampe'],
       1,
-      'Das Solarmodul wandelt Strahlungsenergie in elektrische Energie. Die Sonne ist die Quelle, die Batterie ein Speicher und die Lampe der Verbraucher. Energie wird umgewandelt und nicht erzeugt.',
+      'Das Solarmodul wandelt Strahlungsenergie in elektrische Energie. Die Sonne ist die Quelle, die Batterie ein Speicher. Auch die Lampe wandelt Energie um, aber in die Gegenrichtung (elektrische Energie in Licht und Wärme); in der Kette ist sie der Verbraucher. Energie wird umgewandelt und nicht erzeugt.',
     ),
     q(
       'Warum kann nachts das Licht ausgehen, obwohl die Sonne als Quelle „unerschöpflich“ ist?',
