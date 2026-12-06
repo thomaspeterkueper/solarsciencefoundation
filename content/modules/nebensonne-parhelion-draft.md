@@ -1,8 +1,11 @@
 # Nebensonne (Parhelion) – warum die Sonne Begleiter bekommt
 
-**Status:** fachlicher Lernentwurf, nicht produktiv registriert; Freischaltung erst nach KG-Registrierung (siehe Provenienz)  
+**Status:** fachlicher Lernentwurf; im KG als Lernmodul registriert (Status `planned`), noch nicht produktiv veröffentlicht; keine NOXIA-Freischaltung vergeben  
+**KG-Modul-ID:** `PHY-L1-000035` (KD:PHYS:N1, `kueper-knowledge-graph/learning/ssf-phy-nebensonne-parhelion.yaml`)  
+**KG-Konzepte:** `CON:L1:nebensonne-parhelion`, `CON:L1:halo-eiskristalle`, `CON:L1:prisma-minimalablenkung`, `CON:L1:atmosphaerischer-eiskristall`  
+**Empfohlen vorher (keine harte Voraussetzung):** `PHY-L1-000030` (Lichtbrechung am Horizont)  
 **Grundlagen-ID:** `DOC:KUE:KUE-SCI-0246-2026-DE` (Entwurf, kueper.com) – alle Sachaussagen stützen sich auf dieses Dokument; hier keine Kopie, nur didaktische Aufbereitung  
-**Quelle der Dokumentmetadaten:** KUEPER Knowledge Graph (nach Registrierung)  
+**Quelle der Dokumentmetadaten:** KUEPER Knowledge Graph  
 **Request:** `EXT-KUE-SSF-20261203-001` (Parent: kueper.com#19)  
 **Dauer:** etwa 20 Minuten · **Schwierigkeit:** 2 (Schulgeometrie, Prismenformel wird gegeben)
 
@@ -81,7 +84,9 @@ Bei n′ = 2 tritt Totalreflexion an der Austrittsfläche ein; das ist bei einer
 
 Nebensonnen sind die Bündelung des 22°-Ring-Effekts an zwei Stellen, weil die Plättchen ausgerichtet sind. Bei tiefer Sonne liegen sie auf dem Ring, bei höherer Sonne außerhalb.
 
-## 5. Verständnisprüfung (Grundlage für die spätere Freischaltung)
+## 5. Verständnisprüfung (Abschlussprüfung zu `PHY-L1-000035`)
+
+Die fünf Aufgaben sind die Verständnisprüfung des KG-Lernmoduls `PHY-L1-000035`; das Modul gilt als abgeschlossen, wenn die Bewertungsregel unten erfüllt ist.
 
 1. **Warum ist die Innenkante einer Nebensonne rot?**
 2. **Warum sieht man mittags im Hochsommer (in mittleren Breiten) kaum Nebensonnen?**
@@ -100,7 +105,7 @@ Nebensonnen sind die Bündelung des 22°-Ring-Effekts an zwei Stellen, weil die 
 4. B.
 5. Die Kristalle sind überwiegend ungeordnet orientiert (22°-Ring); waagerecht ausgerichtete Plättchen, die Nebensonnen bündeln würden, fehlen oder sind zu wenige.
 
-**Bewertungsregel für die Freischaltung (Vorschlag):** Freischaltung nur, wenn alle fünf Aufgaben fachlich korrekt beantwortet sind; Aufgaben 1–3 erfordern jeweils den genannten physikalischen Grund (Dispersion, Sonnenhöhe/Totalreflexion, Brechung in Richtung der Sonne), nicht nur ein Schlagwort. Eine NOXIA-Freischaltungs-ID ist noch nicht vergeben.
+**Bewertungsregel für die Freischaltung (Vorschlag):** Freischaltung nur, wenn alle fünf Aufgaben fachlich korrekt beantwortet sind; Aufgaben 1–3 erfordern jeweils den genannten physikalischen Grund (Dispersion, Sonnenhöhe/Totalreflexion, Brechung in Richtung der Sonne), nicht nur ein Schlagwort. Eine NOXIA-Freischaltungs-ID ist nicht vergeben; sie entscheidet `noxiagame`.
 
 ## Was die Beobachtung belegt – und was nicht **[T]**
 
@@ -115,4 +120,5 @@ Die Werke *Dvārakā*, *Lösch das* und noχ¹ᐃ verwenden Nebensonnen als Moti
 
 - Fachliche Grundlage: `DOC:KUE:KUE-SCI-0246-2026-DE` v0.1 (Entwurf, 03.12.2026). Rechenwerte (21,8°; 21,6–22,4°; h ≈ 61°) für diesen Lernentwurf am 04.12.2026 nachgerechnet; die Tabellenwerte zur Sonnenhöhe sind Richtwerte aus dem Grundlagenartikel.
 - Ändert sich der Grundlagenartikel bei seiner ersten Begutachtung (ECO-ARC-0037), ist dieser Entwurf anzugleichen.
-- Vor produktiver Registrierung: KG-Lernmodul-ID, KG-Entitäten (Halo, Lichtbrechung, Eiskristall) und Freischaltungs-ID im Wissensgraphen anlegen – angefragt per `.kueper/outbox/20261204-ssf-to-kg-nebensonne-modul.json`.
+- KG-Registrierung (06.12.2026, auf `.kueper/outbox/20261204-ssf-to-kg-nebensonne-modul.json` bzw. EXT-SSF-KG-20261204-001): Modul-ID `PHY-L1-000035` mit Status `planned` und die vier Konzepte oben; hier eingetragen per EXT-KG-SSF-20261206-001.
+- Offen: Soll das Modul produktiv werden (KG-Status `planned` → `draft_productive`), meldet SSF das dem KG zurück. Eine NOXIA-Freischaltung entscheidet `noxiagame`.
