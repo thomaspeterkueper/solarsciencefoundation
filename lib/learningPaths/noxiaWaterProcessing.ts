@@ -1,4 +1,5 @@
 import type { LearningPath } from '../learningPaths';
+import { quiz } from './quizAuthoring';
 
 /**
  * SSF foundation path for NOXIA's canonical water-processing unlock.
@@ -61,7 +62,26 @@ export const noxiaWaterProcessingLearningPath: LearningPath = {
           id: 'QUIZ:NOX-WATER-1',
           kind: 'quiz',
           title: 'Kann man klares Wasser automatisch trinken?',
-          summary: 'Ein klares Wasser aus unbekannter Quelle soll genutzt werden. Welche Entscheidung ist fachlich sinnvoll?||Es ohne weitere Prüfung trinken||Zuerst mögliche gelöste Stoffe und Mikroorganismen beurteilen — denn beide sind mit bloßem Auge nicht erkennbar*||Nur nach sichtbaren Partikeln suchen||Es ausschließlich durch ein grobes Sieb geben---Warum kann optisch klares Wasser trotzdem ungeeignet sein?||Weil nur gefärbtes Wasser gelöste Stoffe enthält||Weil gelöste Stoffe und Mikroorganismen unsichtbar sein können — Klarheit bedeutet nicht, dass keine Gefahr vorhanden ist*||Weil klares Wasser keine Mikroorganismen enthalten kann||Weil sich alle Gefahren durch Farbe, Geruch oder Geschmack bemerkbar machen---Ein zweites klares Wasser enthält viel gelöstes Salz. Was folgt aus dem bisher Gelernten?||Sein Aussehen reicht nicht zur Beurteilung der Nutzbarkeit — gelöste Ionen bleiben auch in klarem Wasser unsichtbar*||Ein normaler Partikelfilter entfernt das Salz sicher||Klares Salzwasser enthält keine gelösten Stoffe||Nur sichtbarer Sand bestimmt die Wasserqualität',
+          summary: quiz([
+            {
+              q: 'Ein klares Wasser aus unbekannter Quelle soll genutzt werden. Welche Entscheidung ist fachlich sinnvoll?',
+              a: ['Es trinken, weil klares Wasser keine Belastung enthält', 'Es auf gelöste Stoffe und Mikroorganismen untersuchen', 'Es durch ein feines Sieb gießen und danach trinken', 'Es einen Tag stehen lassen, bis sich alles abgesetzt hat'],
+              correct: 1,
+              why: 'Gelöste Stoffe und Mikroorganismen sind mit bloßem Auge nicht erkennbar. Sieb und Absetzen erfassen nur Partikel, deshalb steht die Untersuchung vor der Wahl des Verfahrens.',
+            },
+            {
+              q: 'Warum kann optisch klares Wasser trotzdem ungeeignet sein?',
+              a: ['Gelöste Stoffe und Keime trüben es oft nicht sichtbar', 'Klares Wasser enthält grundsätzlich zu wenig Sauerstoff', 'Belastetes Wasser wird erst beim Erwärmen trüb', 'Nur gefärbtes Wasser enthält gelöste Stoffe'],
+              correct: 0,
+              why: 'Klarheit sagt nur, dass wenig Licht gestreut wird. Gelöste Ionen und geringe Keimzahlen verändern das Aussehen nicht merklich.',
+            },
+            {
+              q: 'Ein zweites klares Wasser enthält viel gelöstes Salz. Was folgt daraus?',
+              a: ['Ein feiner Partikelfilter macht es zu Süßwasser', 'Klares Salzwasser ist durch das Salz keimfrei', 'Das Aussehen reicht zur Beurteilung nicht aus', 'Das Salz setzt sich mit der Zeit am Boden ab'],
+              correct: 2,
+              why: 'Gelöste Ionen sind unsichtbar, passieren Partikelfilter und setzen sich in einer ungesättigten Lösung nicht ab. Salz macht Wasser auch nicht automatisch keimfrei.',
+            },
+          ]),
           depthPoints: 5,
         },
       ],
@@ -106,7 +126,26 @@ export const noxiaWaterProcessingLearningPath: LearningPath = {
           id: 'QUIZ:NOX-WATER-2',
           kind: 'quiz',
           title: 'Verfahren passend zum Problem',
-          summary: 'Trübes Wasser enthält Partikel und Mikroorganismen. Welche Kombination adressiert beide Belastungsarten am direktesten?||Nur Sedimentation||Mechanische Filtration und anschließend Desinfektion — Filtration hält Partikel zurück, Desinfektion wirkt gegen Mikroorganismen*||Nur Aktivkohle||Nur ein grobes Sieb---Warum werden Filtration, Adsorption und Desinfektion unterschieden?||Weil jedes Verfahren gegen andere Belastungsarten wirkt — Partikel, gelöste Stoffe und Mikroorganismen brauchen unterschiedliche Wirkprinzipien*||Weil alle drei Verfahren ausschließlich Salze entfernen||Weil Desinfektion Sand mechanisch zurückhält||Weil Adsorption jedes Wasserproblem vollständig löst---Nach Filtration und Desinfektion wird zusätzlich eine problematische organische Spur festgestellt. Welches Prinzip ergänzt die Kette sinnvoll?||Sedimentation als universelle Entsalzung||Adsorption an einem geeigneten Material — organische Spuren binden an großen inneren Oberflächen wie Aktivkohle*||Ein größeres Partikelsieb als einzige Maßnahme||Keine weitere Behandlung, weil das Wasser klar ist',
+          summary: quiz([
+            {
+              q: 'Trübes Wasser enthält Partikel und Mikroorganismen. Welche Kombination geht beide Belastungen am direktesten an?',
+              a: ['Erst Sedimentation, danach ein grobes Sieb', 'Erst Adsorption, danach Sedimentation', 'Erst Desinfektion, danach keine Filtration', 'Erst Filtration, danach Desinfektion'],
+              correct: 3,
+              why: 'Filtration hält Partikel zurück, Desinfektion wirkt gegen Mikroorganismen. Die Reihenfolge zählt: Trübstoffe können Keime abschirmen und die Desinfektion schwächen.',
+            },
+            {
+              q: 'Warum werden Filtration, Adsorption und Desinfektion unterschieden?',
+              a: ['Sie entfernen Salze unterschiedlich schnell', 'Sie wirken gegen verschiedene Belastungsarten', 'Sie unterscheiden sich nur im Energiebedarf', 'Sie sind drei Stufen desselben Siebprinzips'],
+              correct: 1,
+              why: 'Partikel, bestimmte gelöste Stoffe und Mikroorganismen brauchen unterschiedliche Wirkprinzipien. Keines der drei Verfahren ist eine allgemeine Entsalzung.',
+            },
+            {
+              q: 'Nach Filtration und Desinfektion bleibt eine problematische organische Spur im Wasser. Welches Prinzip ergänzt die Kette sinnvoll?',
+              a: ['Adsorption an einem Material wie Aktivkohle', 'Sedimentation in einem größeren Absetzbecken', 'Filtration durch ein zusätzliches Partikelsieb', 'Desinfektion mit einer längeren Einwirkzeit'],
+              correct: 0,
+              why: 'Viele gelöste organische Stoffe binden an die große innere Oberfläche von Aktivkohle. Absetzen und Sieben erfassen gelöste Stoffe nicht, Desinfektion zielt auf Mikroorganismen.',
+            },
+          ]),
           depthPoints: 5,
         },
       ],
@@ -144,7 +183,26 @@ export const noxiaWaterProcessingLearningPath: LearningPath = {
           id: 'QUIZ:NOX-WATER-3',
           kind: 'quiz',
           title: 'Warum reicht ein normaler Filter nicht gegen Salz?',
-          summary: 'Salzhaltiges Wasser soll entsalzt werden. Welches Verfahren passt zum Problem?||Ein grobes Sieb||Sedimentation allein||Umkehrosmose mit geeigneter Membran — sie hält gelöste Ionen zurück, benötigt dafür aber Druck und Energie*||Nur mechanische Vorfiltration---Warum entfernt ein gewöhnlicher Partikelfilter gelöstes Salz nicht zuverlässig?||Gelöste Ionen sind nicht wie suspendierte Partikel mechanisch zurückzuhalten — sie sind molekular verteilt und passieren die Poren*||Weil gelöstes Salz beim Auflösen verschwindet und nicht mehr im Wasser ist||Partikelfilter erhöhen automatisch den Salzgehalt||Gelöste Stoffe existieren nur in trübem Wasser---Eine Marsbasis entsalzt Wasser mit Umkehrosmose. Welche zusätzliche Systemfrage muss sie berücksichtigen?||Wie der konzentrierte Reststrom behandelt wird — Umkehrosmose erzeugt neben Süßwasser eine konzentrierte Sole, mit der die Anlage umgehen muss*||Wie die Membran ohne zusätzliche Energie von selbst trennt||Wie Adsorption jede Sole vollständig beseitigt||Wie das Salz in der Membran zurückbleibt und kein Reststrom entsteht',
+          summary: quiz([
+            {
+              q: 'Salzhaltiges Wasser soll entsalzt werden. Welches Verfahren passt zum Problem?',
+              a: ['Sedimentation in einem Absetzbecken', 'Mechanische Filtration durch Sand', 'Umkehrosmose mit passender Membran', 'Desinfektion mit einem Chlormittel'],
+              correct: 2,
+              why: 'Eine geeignete Umkehrosmose-Membran hält gelöste Ionen weitgehend zurück, braucht dafür aber Druck und Energie. Absetzen, Sandfilter und Desinfektion lassen das Salz im Wasser.',
+            },
+            {
+              q: 'Warum entfernt ein gewöhnlicher Partikelfilter gelöstes Salz nicht?',
+              a: ['Das Salz löst das Filtermaterial nach und nach auf', 'Das Salz verbindet sich im Filter wieder zu Kristallen', 'Das Salz ist nach dem Auflösen nicht mehr vorhanden', 'Die gelösten Ionen sind viel kleiner als die Poren'],
+              correct: 3,
+              why: 'Beim Auflösen verteilt sich Salz als einzelne Ionen im Wasser. Sie sind weiter vorhanden, aber viel zu klein, um an den Poren eines Partikelfilters hängen zu bleiben.',
+            },
+            {
+              q: 'Eine Marsbasis entsalzt Wasser mit Umkehrosmose. Welche Systemfrage muss sie zusätzlich klären?',
+              a: ['Wie das Salz in der Membran dauerhaft gespeichert wird', 'Wohin der konzentrierte Reststrom geleitet wird', 'Wie die Membran ohne Druckunterschied weiterarbeitet', 'Wann das Salz im gewonnenen Wasser wieder entsteht'],
+              correct: 1,
+              why: 'Umkehrosmose erzeugt neben dem gewonnenen Wasser eine konzentrierte Sole. Das Salz verschwindet nicht, und ohne Druck trennt die Membran nicht.',
+            },
+          ]),
           depthPoints: 5,
         },
       ],
@@ -181,7 +239,26 @@ export const noxiaWaterProcessingLearningPath: LearningPath = {
           id: 'QUIZ:NOX-WATER-FINAL',
           kind: 'quiz',
           title: 'Kannst du eine Prozesskette begründen?',
-          summary: 'Ein Rohwasser enthält Partikel, gelöste Salze und mögliche Mikroorganismen. Welche Kette ist als Lernmodell am plausibelsten?||Nur Desinfektion||Mechanische Vorbehandlung, Entsalzung und geeignete Desinfektionsbarriere — jede Belastungsart braucht ein eigenes Wirkprinzip in der Kette*||Nur Aktivkohle||Nur Sedimentation---Was ist das zentrale Prinzip beim Entwurf einer Aufbereitungskette?||Möglichst jedes verfügbare Verfahren einsetzen||Verfahren passend zu Rohwasser, Zielqualität und verbleibenden Belastungen kombinieren — die Kette richtet sich nach der konkreten Belastung, nicht nach maximaler Technik*||Nur die sichtbare Klarheit maximieren||Restströme grundsätzlich ignorieren---Eine Marsbasis kann dieselbe Zielqualität mit zwei Prozessketten erreichen. Was sollte sie zusätzlich vergleichen?||Nur die Anschaffungskosten der Anlage||Energiebedarf, Rückgewinnung und entstehende Restströme — bei gleicher Zielqualität entscheidet der Betriebsaufwand über die sinnvollste Kette*||Nur die Leistungsfähigkeit der größten Einzelkomponente||Nur die Größe der Anlage',
+          summary: quiz([
+            {
+              q: 'Ein Rohwasser enthält Partikel, gelöste Salze und mögliche Mikroorganismen. Welche Kette ist als Lernmodell am plausibelsten?',
+              a: ['Vorfiltration, Entsalzung, Desinfektion', 'Sedimentation, Vorfiltration, Feinfilter', 'Desinfektion, Adsorption, Sedimentation', 'Adsorption, Vorfiltration, Desinfektion'],
+              correct: 0,
+              why: 'Jede Belastungsart braucht ein passendes Wirkprinzip. Nur die Kette mit Entsalzung erfasst auch das gelöste Salz; die Vorfiltration schützt zugleich die Membran.',
+            },
+            {
+              q: 'Was ist das zentrale Prinzip beim Entwurf einer Aufbereitungskette?',
+              a: ['Möglichst viele verfügbare Verfahren hintereinander schalten', 'Immer mit dem energieärmsten Verfahren allein auskommen', 'Verfahren nach Rohwasser und Zielqualität auswählen', 'So lange filtern, bis das Wasser vollkommen klar aussieht'],
+              correct: 2,
+              why: 'Die Kette richtet sich nach der konkreten Belastung und dem Ziel. Mehr Technik kostet Energie und Wartung, und Klarheit allein belegt keine Wasserqualität.',
+            },
+            {
+              q: 'Eine Marsbasis kann dieselbe Zielqualität mit zwei Prozessketten erreichen. Was sollte sie zusätzlich vergleichen?',
+              a: ['Anzahl, Größe und Gewicht der eingebauten Filter', 'Anschaffungspreis und Lieferzeit der beiden Anlagen', 'Leistung der jeweils größten Einzelkomponente', 'Energiebedarf, Rückgewinnung und Restströme'],
+              correct: 3,
+              why: 'Bei gleicher Zielqualität entscheidet im geschlossenen System vor allem der laufende Betrieb: wie viel Energie nötig ist, wie viel Wasser zurückkommt und welche Reststoffe anfallen.',
+            },
+          ]),
           depthPoints: 8,
         },
       ],

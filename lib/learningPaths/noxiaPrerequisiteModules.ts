@@ -473,30 +473,30 @@ export const ecoArbitrageLearningPath: LearningPath = {
       nextUnitId: 'UNIT:ECO-ARBITRAGE:ZEIT',
       observation: ['Zwei Märkte, zwei Preise', 'Dieselbe Ware kostet an zwei Orten verschieden viel, weil dort Angebot und Nachfrage verschieden sind. Wer sie am billigen Ort kauft und am teuren verkauft, kann daran verdienen – muss sie aber zuerst dorthin bringen.'],
       explanations: [
-        ['KOSTEN', 'Was vom Preisunterschied übrig bleibt', 'Vom Erlös gehen Einkaufspreis, Transportkosten und Gebühren ab. In NOXIA nehmen Spediteure (bis 40 t je Fahrt) 12 % vom Erlös. Ein Preisunterschied lohnt sich nur, wenn er größer ist als diese Kosten.'],
+        ['KOSTEN', 'Was vom Preisunterschied übrig bleibt', 'Vom Erlös gehen Einkaufspreis, Transportkosten und Gebühren ab. In NOXIA sind das zwei verschiedene Posten: Die Transaktionssteuer des Ortes fällt bei jedem Kauf und jedem Verkauf auf den Warenwert an, ihr Satz ist von Ort zu Ort verschieden. Die Spediteursgebühr zahlt nur, wer ohne eigenes Schiff verkauft; sie beträgt derzeit 12 % vom Erlös nach Steuer (bis 40 t je Fahrt). Die Beispiele hier rechnen zur Vereinfachung ohne Transaktionssteuer. Ein Preisunterschied lohnt sich nur, wenn er größer ist als diese Kosten.'],
         ['AUSGLEICH', 'Warum Unterschiede verschwinden', 'Wenn viele Händler dieselbe Route nutzen, steigt am billigen Ort die Nachfrage und am teuren Ort das Angebot. Die Preise nähern sich an, und der Gewinn schrumpft. Arbitrage ist deshalb eher ein Ausgleichsprozess als ein dauerhaftes Geschenk.'],
       ],
       exercise: [
         'Gewinn einer Route',
-        'Du kaufst 40 t zu 100 Cr/t und verkaufst sie am anderen Ort zu 140 Cr/t. Der Spediteur nimmt 12 % vom Erlös. Wie hoch ist dein Gewinn?',
+        'Beispiel ohne Transaktionssteuer: Du kaufst 40 t zu 100 Cr/t und verkaufst sie am anderen Ort zu 140 Cr/t. Der Spediteur nimmt 12 % vom Erlös. Wie hoch ist dein Gewinn?',
         'Erlös: 40 · 140 = 5600 Cr. Einkauf: 40 · 100 = 4000 Cr. Spediteur: 0,12 · 5600 = 672 Cr. Gewinn: 5600 − 4000 − 672 = 928 Cr. Der Roh-Unterschied von 1600 Cr schrumpft auf knapp 60 %.',
       ],
       quiz: [
         {
-          q: 'Du kaufst 40 t zu 100 Cr/t und verkaufst sie am anderen Ort zu 140 Cr/t. Ein Spediteur nimmt 12 % vom Erlös. Wie hoch ist der Gewinn?',
+          q: 'Beispiel ohne Transaktionssteuer: Du kaufst 40 t zu 100 Cr/t und verkaufst sie am anderen Ort zu 140 Cr/t. Ein Spediteur nimmt 12 % vom Erlös. Wie hoch ist der Gewinn?',
           a: ['1600 Cr', '672 Cr', '928 Cr', '5600 Cr'],
           correct: 2,
           why: 'Erlös 5600 Cr, Einkauf 4000 Cr, Spediteur 672 Cr: 5600 − 4000 − 672 = 928 Cr. Die 1600 Cr sind nur der Preisunterschied vor Kosten.',
         },
         {
           q: 'Warum schrumpft ein Arbitragegewinn, wenn viele Händler dieselbe Route nutzen?',
-          a: ['Weil Zusatzangebot am Zielort den Preis drückt und die Nachfrage am Startort den Preis hebt', 'Weil Transportkosten automatisch steigen', 'Weil Ware beim Transport leichter wird', 'Weil Steuern nie bezahlt werden'],
+          a: ['Weil sich die Preise an beiden Orten einander annähern', 'Weil die Spediteure dann einen höheren Anteil verlangen', 'Weil der Preis am Startort sinkt und am Zielort steigt', 'Weil sich die Händler eine feste Gewinnsumme teilen'],
           correct: 0,
           why: 'Mehr Ware am Zielort senkt dort den Preis, stärkere Nachfrage am Startort hebt ihn. Der Unterschied – und damit der Gewinn – wird kleiner.',
         },
         {
-          q: 'Der Preisunterschied zwischen zwei Orten beträgt 8 %, der Spediteur nimmt 12 % vom Erlös. Lohnt sich die Route?',
-          a: ['Ja, weil 8 % positiv sind', 'Nein – die Kosten übersteigen den Preisvorteil, auch bei größerer Menge wächst der Verlust nur', 'Ja, weil Transportkosten bei Arbitrage nie zählen', 'Ja, wenn die Ware besonders schwer ist'],
+          q: 'Beispiel ohne Transaktionssteuer: Der Preisunterschied zwischen zwei Orten beträgt 8 %, der Spediteur nimmt 12 % vom Erlös. Lohnt sich die Route?',
+          a: ['Ja, der Verkaufspreis liegt über dem Einkaufspreis', 'Nein, die Gebühr ist größer als der Preisvorteil', 'Ja, sobald die Menge groß genug gewählt wird', 'Nein, unter 10 % lohnt sich Handel grundsätzlich nie'],
           correct: 1,
           why: 'Bei Einkauf 100 und Verkauf 108 kostet der Spediteur 12,96: 108 − 100 − 12,96 ≈ −5. Eine größere Menge vergrößert nur den Verlust.',
         },
@@ -521,19 +521,19 @@ export const ecoArbitrageLearningPath: LearningPath = {
       quiz: [
         {
           q: 'Route A bringt 900 Cr Gewinn in 10 Tagen, Route B 600 Cr in 5 Tagen. Beide binden dasselbe Kapital. Welche Aussage stimmt?',
-          a: ['A ist besser, weil 900 größer als 600 ist', 'B bringt pro Tag mehr (120 gegenüber 90 Cr)', 'Beide sind exakt gleich gut', 'Die Dauer spielt keine Rolle'],
+          a: ['A bringt pro Tag mehr, weil 900 größer als 600 ist', 'B bringt pro Tag mehr, weil die Fahrt kürzer bindet', 'Beide bringen pro Tag gleich viel, das Kapital ist gleich', 'A und B lassen sich ohne den Warenpreis nicht vergleichen'],
           correct: 1,
           why: 'Gewinn je Tag: A = 90 Cr, B = 120 Cr. Wird B wiederholt, erzielt es in 10 Tagen 1200 Cr und schlägt A.',
         },
         {
           q: 'Warum kann der Zielpreis ein Risiko für den Händler sein?',
-          a: ['Weil er bis zur Ankunft sinken kann und der erwartete Gewinn dann kleiner ausfällt', 'Weil Preise nie ändern', 'Weil Ware schwerer wird', 'Weil Spediteure den Preis festlegen'],
+          a: ['Weil er bis zur Ankunft der Ware sinken kann', 'Weil er erst nach dem Verkauf bekannt wird', 'Weil er vom Spediteur festgelegt wird', 'Weil er immer unter dem Einkaufspreis liegt'],
           correct: 0,
           why: 'Der Gewinn entsteht erst beim Verkauf. Ändert sich der Preis unterwegs, passt die ursprüngliche Rechnung nicht mehr.',
         },
         {
           q: 'Ein Händler hat nur Geld für eine Ladung und kann zwischen einer riskanten Route mit hohem Einzelgewinn und einer sicheren mit kleinerem Gewinn wählen. Was ist eine sinnvolle Überlegung?',
-          a: ['Immer die riskante Route, weil der Gewinn höher ist', 'Erwarteten Gewinn, Dauer und mögliche Verluste gemeinsam vergleichen', 'Nur die Farbe der Ware beachten', 'Gar nicht handeln, weil jede Route riskant ist'],
+          a: ['Die riskante Route wählen, weil ihr Einzelgewinn höher ist', 'Erwarteten Gewinn, Dauer und möglichen Verlust vergleichen', 'Die sichere Route wählen, weil Risiko sich nie auszahlt', 'Die kürzere Route wählen, weil nur die Dauer entscheidet'],
           correct: 1,
           why: 'Ein einzelner Maximalwert sagt wenig. Sinnvoll sind erwarteter Ertrag, Dauer und die Frage, ob ein möglicher Verlust verkraftbar ist.',
         },
@@ -752,7 +752,8 @@ export const noxiaMagnetobiologyExperimentDesignLearningPath: LearningPath = {
     overtimeArchive: ['OTA-SCI-0096-2026-DE (Archivbezug laut KG)'],
     ssf: ['Evidenzgrenzen der zwei Primärquellen', 'Planungsschema für Magnetfeld-Experimente', 'Kurztests mit Erklärung'],
   },
-  unlocks: ['UNL:NOX:research:magnetobiology-experiment-design', 'UNL:NOX:RESEARCH:MAGNETOBIOLOGY-EXPERIMENT-DESIGN'],
+  // Nur die Kennung aus der NOXIA-Registry; die frühere Großschreibung kennt NOXIA nicht (EXT-NOXIA-SSF-20261204-002).
+  unlocks: ['UNL:NOX:research:magnetobiology-experiment-design'],
   units: [
     unit({
       id: 'UNIT:BIO-MAGEXP-NOXIA-1',
@@ -774,19 +775,19 @@ export const noxiaMagnetobiologyExperimentDesignLearningPath: LearningPath = {
       quiz: [
         {
           q: 'Eine Studie findet bei einer Fliegenmutante unter stark abgeschirmtem Feld bei einem Endpunkt einen Unterschied, beim Wildtyp nicht. Welche Aussage ist durch diesen Befund gedeckt?',
-          a: ['Magnetfeldentzug verlängert das Leben von Tieren', 'Unter diesen Bedingungen zeigte dieser Genotyp bei diesem Endpunkt einen Unterschied', 'Menschen in Raumstationen altern schneller', 'Der Mechanismus ist damit bewiesen'],
+          a: ['Abgeschirmte Felder verändern die Lebensdauer von Fliegen allgemein', 'Dieser Genotyp zeigte hier bei diesem Endpunkt einen Unterschied', 'Das mutierte Gen ist der Magnetfeldsensor der Fliege', 'Der Wildtyp reagiert auch auf stärkere Felder nicht'],
           correct: 1,
-          why: 'Gedeckt ist nur, was gemessen wurde: Organismus, Genotyp, Feldzustand, Endpunkt. Die anderen Antworten verallgemeinern auf andere Tiere, auf Menschen oder auf einen Mechanismus.',
+          why: 'Gedeckt ist nur, was gemessen wurde: Organismus, Genotyp, Feldzustand, Endpunkt. Die anderen Antworten gehen darüber hinaus: auf alle Fliegen, auf einen Mechanismus oder auf nicht geprüfte Feldstärken.',
         },
         {
           q: 'Warum ist ein guter Fit von Messdaten an ein Radikalpaar-Modell noch kein Nachweis dieses Mechanismus?',
-          a: ['Weil Modelle grundsätzlich falsch sind', 'Weil Radikalpaare in Lebewesen nicht vorkommen können', 'Weil andere Mechanismen dieselben Daten ebenfalls erklären könnten und der Fit sie nicht ausschließt', 'Weil Planarien zu klein für Messungen sind'],
+          a: ['Weil ein Modell nur mit Daten vom Menschen gültig wird', 'Weil Radikalpaare in lebenden Zellen nicht vorkommen', 'Weil andere Mechanismen dieselben Daten erklären könnten', 'Weil ein guter Fit meist auf Messfehler hinweist'],
           correct: 2,
           why: 'Ein Fit zeigt, dass Daten und Modell zusammenpassen. Ein Nachweis verlangt, dass konkurrierende Erklärungen geprüft und unabhängige Vorhersagen bestätigt werden.',
         },
         {
           q: 'Eine Habitat-Planerin fragt, ob ihr Habitat wegen dieser Studien ein künstliches Erdmagnetfeld braucht. Was ist die ehrliche Antwort?',
-          a: ['Ja, sonst altern die Bewohner schneller', 'Nein, Magnetfelder sind biologisch immer wirkungslos', 'Ja, aber nur für Fliegen an Bord', 'Das lässt sich aus diesen Tierdaten nicht ableiten; dafür bräuchte es replizierte, artspezifische Untersuchungen'],
+          a: ['Ja, die Befunde an Tieren gelten auch für die Besatzung', 'Nein, die Befunde schließen eine Wirkung auf Menschen aus', 'Ja, zur Vorsicht ist der Bedarf damit ausreichend belegt', 'Offen, aus diesen Tierdaten lässt sich das nicht ableiten'],
           correct: 3,
           why: 'Die Studien betreffen Taufliegen und Planarien unter bestimmten Bedingungen. Sie belegen weder einen Bedarf noch schließen sie jede Wirkung aus – die Frage bleibt offen.',
         },
@@ -817,13 +818,13 @@ export const noxiaMagnetobiologyExperimentDesignLearningPath: LearningPath = {
         },
         {
           q: 'Warum sitzt die Kontrollgruppe in einem baugleichen Scheinapparat statt einfach ohne Gerät daneben?',
-          a: ['Weil sonst Wärme, Vibration, Licht und Standort zwischen den Gruppen verschieden wären und man sie dem Feld zuschreiben würde', 'Weil Fliegen ohne Gerät nicht überleben', 'Weil das Gerät die Tiere zählt', 'Weil Kontrollgruppen immer kleiner sein müssen'],
+          a: ['Damit sich beide Gruppen nur im Magnetfeld unterscheiden', 'Damit beide Gruppen dieselbe Feldstärke erhalten', 'Damit die Kontrollgruppe vor dem Erdfeld geschützt ist', 'Damit für den Versuch weniger Tiere gebraucht werden'],
           correct: 0,
           why: 'Nur wenn sich die Gruppen allein im Feld unterscheiden, lässt sich ein Unterschied dem Feld zuordnen. Alle anderen Gerätewirkungen müssen in beiden Gruppen gleich sein.',
         },
         {
           q: 'Ein zweites, unabhängiges Labor wiederholt deinen Versuch und findet keinen Effekt. Was ist der richtige nächste Schritt?',
-          a: ['Den Nullbefund verschweigen, weil er nicht interessant ist', 'Nullbefund berichten, Unterschiede in Bedingungen prüfen und die Gesamtevidenz neu gewichten', 'Den eigenen Befund als bewiesen ansehen, weil er zuerst kam', 'So lange neue Endpunkte testen, bis einer signifikant ist'],
+          a: ['Den eigenen Befund verwerfen, weil er nun widerlegt ist', 'Den Nullbefund berichten und die Bedingungen vergleichen', 'Den eigenen Befund behalten, weil er zuerst erhoben wurde', 'Weitere Endpunkte testen, bis einer signifikant wird'],
           correct: 1,
           why: 'Ein Nullbefund ist Information. Er kann auf Zufall im ersten Versuch, auf andere Bedingungen oder auf eine echte Kontextabhängigkeit hinweisen – das klärt man offen, nicht durch Weglassen oder Nachsuchen.',
         },
