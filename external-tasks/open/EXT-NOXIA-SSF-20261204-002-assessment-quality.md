@@ -35,3 +35,14 @@ Im Katalog geprüft und umgesetzt:
 Offen:
 - In 472 von 756 Fragen des Gesamtbestands ist die richtige Antwort noch mehr als 30 % länger als jede falsche. Modulweise überarbeiten und in `BALANCED_MODULES` (Test) aufnehmen; zuerst die NOXIA-Prüfungen `NOX-SCIENTIFIC-OBSERVATION`, `NOX-POWER-GENERATION`, `NOX-SMELTING`, `NOX-RESOURCE-EXTRACTION`.
 - `docs/SSF-QUIZ-RICHTLINIEN.md` (kanonisch) erlaubt die Begründung in der richtigen Antwort ausdrücklich; das steht im Widerspruch zu diesem Auftrag und ist hier nicht geändert.
+
+### 07.12.2026, Teil 2 (Claude, Ökosystem-Kreislauf) – Branch `claude/EXT-NOXIA-SSF-20261204-002-teil2`
+
+Die vier vorrangigen NOXIA-Prüfungen sind überarbeitet: `NOX-SCIENTIFIC-OBSERVATION`, Energieerzeugung (`LRN:SSF:ENG-POWER-GENERATION-0001`), `NOX-SMELTING`, `NOX-RESOURCE-EXTRACTION` (39 Fragen geprüft).
+
+- Richtige und falsche Antworten ähnlich lang, Begründungen stehen in der Erklärung nach der Abgabe.
+- Absurde Distraktoren durch typische Missverständnisse ersetzt.
+- `NOX-RESOURCE-EXTRACTION` hatte keine Erklärungen; alle neun Fragen haben jetzt eine.
+- Alle vier Module stehen in `BALANCED_MODULES` (Test). Modul-IDs, Fragen und Freischaltungen unverändert.
+
+Weiter offen: In 452 von 756 Fragen des Gesamtbestands ist die richtige Antwort noch mehr als 30 % länger als jede falsche. Der Widerspruch zu `docs/SSF-QUIZ-RICHTLINIEN.md` besteht fort.

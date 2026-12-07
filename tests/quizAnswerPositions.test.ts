@@ -44,7 +44,15 @@ test('die richtigen Antworten eines Kurztests folgen keinem fortlaufenden Muster
 });
 
 /** Nach EXT-NOXIA-SSF-20261204-002 überarbeitete Module; weitere hier ergänzen, sobald sie überarbeitet sind. */
-const BALANCED_MODULES = ['LRN:SSF:NOX-WATER-PROCESSING', 'LRN:SSF:ECO-L1-000001', 'LRN:SSF:BIO-L2-000003'];
+const BALANCED_MODULES = [
+  'LRN:SSF:NOX-WATER-PROCESSING',
+  'LRN:SSF:ECO-L1-000001',
+  'LRN:SSF:BIO-L2-000003',
+  'LRN:SSF:NOX-SCIENTIFIC-OBSERVATION',
+  'LRN:SSF:ENG-POWER-GENERATION-0001',
+  'LRN:SSF:NOX-SMELTING',
+  'LRN:SSF:NOX-RESOURCE-EXTRACTION',
+];
 
 test('überarbeitete NOXIA-Prüfungen verraten die richtige Antwort nicht durch Länge oder Begründung', () => {
   for (const id of BALANCED_MODULES) {
