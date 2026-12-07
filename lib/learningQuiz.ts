@@ -38,9 +38,10 @@ function stableHash(text: string): number {
  * Autorinnen und Autoren setzen die richtige Antwort überwiegend nach vorn
  * (im Bestand über die Hälfte an Position A). Damit sie nicht erratbar ist,
  * wird sie je Frage an eine feste, aus dem Fragetext abgeleitete Position gelegt.
- * Die Startposition ergibt sich aus dem Text der ersten Frage, die weiteren Fragen
- * des Quiz folgen fortlaufend: die drei richtigen Antworten liegen so an drei
- * verschiedenen Positionen. Die falschen Antworten behalten ihre relative
+ * Aus dem Text der ersten Frage ergibt sich eine der 24 Reihenfolgen der vier
+ * Positionen; die drei richtigen Antworten liegen so an drei verschiedenen
+ * Positionen, ohne fortlaufendes Muster (früher immer A-B-C, B-C-D, …;
+ * EXT-NOXIA-SSF-20261204-002). Die falschen Antworten behalten ihre relative
  * Reihenfolge; das Ergebnis ist deterministisch und ändert sich nur, wenn sich
  * der Text der ersten Frage ändert.
  */
@@ -54,6 +55,17 @@ function placeCorrectOption(
   return { options: placed as [string, string, string, string], correctIndex: target };
 }
 
+/** Drei verschiedene Positionen für die richtigen Antworten eines Quiz, abgeleitet aus dem Hash. */
+function correctPositions(hash: number): number[] {
+  const free = [0, 1, 2, 3];
+  let rest = hash % 24;
+  return [4, 3, 2].map((size) => {
+    const [position] = free.splice(rest % size, 1);
+    rest = Math.floor(rest / size);
+    return position;
+  });
+}
+
 export function parseLearningQuiz(
   summary: string | undefined,
   parseOptions: ParseLearningQuizOptions = {}
@@ -64,7 +76,7 @@ export function parseLearningQuiz(
   if (blocks.length !== 3) return null;
 
   const questions: LearningQuizQuestion[] = [];
-  const startPosition = stableHash(blocks[0].split('||')[0]?.trim() ?? '');
+  const positions = correctPositions(stableHash(blocks[0].split('||')[0]?.trim() ?? ''));
   for (const [blockIndex, block] of blocks.entries()) {
     const parts = block.split('||').map((part) => part.trim());
     if ((parts.length !== 5 && parts.length !== 6) || !parts[0]) return null;
@@ -87,7 +99,7 @@ export function parseLearningQuiz(
 
     const placement = parseOptions.authoredOrder
       ? { options: options as [string, string, string, string], correctIndex: marked[0] }
-      : placeCorrectOption(options, marked[0], (startPosition + blockIndex) % options.length);
+      : placeCorrectOption(options, marked[0], positions[blockIndex]);
 
     questions.push({
       prompt: parts[0],
