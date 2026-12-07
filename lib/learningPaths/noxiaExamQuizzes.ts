@@ -353,21 +353,21 @@ const tests: Record<string, QuizTriple> = {
   'QUIZ:POWER:CONVERSION': [
     q(
       'Eine Habitat-Lampe wird nachts aus einer Batterie versorgt, die tagsüber geladen wird; Sonne, Solarmodul, Batterie und Lampe bilden die Kette. Welches Bauteil wandelt die ankommende Sonnenstrahlung in elektrische Energie um?',
-      ['die Sonne', 'das Solarmodul', 'die Batterie', 'die Lampe'],
+      ['die Sonne', 'das Solarmodul', 'die Batterie', 'die Habitat-Lampe'],
       1,
       'Das Solarmodul wandelt Strahlungsenergie in elektrische Energie. Die Sonne ist die Quelle, die Batterie ein Speicher. Auch die Lampe wandelt Energie um, aber in die Gegenrichtung (elektrische Energie in Licht und Wärme); in der Kette ist sie der Verbraucher. Energie wird umgewandelt und nicht erzeugt.',
     ),
     q(
       'Warum kann nachts das Licht ausgehen, obwohl die Sonne als Quelle „unerschöpflich“ ist?',
-      ['Weil Solarmodule nachts Energie verbrauchen.', 'Weil nachts keine Strahlung ankommt und ohne Speicher oder Zusatzquelle nichts zur Verfügung steht.', 'Weil die Lampe nachts mehr Leistung braucht.', 'Weil die Sonne nachts weniger Energie abgibt, aber trotzdem ausreicht.'],
+      ['Weil Solarmodule nachts mehr Energie verbrauchen, als sie liefern.', 'Weil nachts keine Strahlung am Solarmodul ankommt.', 'Weil die Lampe nachts mehr Leistung braucht als am Tag.', 'Weil die Sonne nachts insgesamt weniger Energie abgibt.'],
       1,
       'Eine Quelle ist nur so nützlich wie ihr Zugang zur Last. Nachts kommt keine Strahlung an. Ohne Speicher oder regelbare Zusatzquelle bricht die Versorgung ab, auch wenn die Quelle an sich unerschöpflich ist.',
     ),
     q(
       'Ein Habitat hat Solarmodule, aber weder Speicher noch weitere Quelle. Was fehlt, damit die Nachtlast versorgt wird?',
-      ['Ein größerer Verbraucher.', 'Ein Speicher oder eine regelbare Zusatzquelle, die Energie vom Tag in die Nacht verschiebt oder ersetzt.', 'Ein zweites Solarmodul gleicher Bauart am selben Platz.', 'Ein Sensor, der die Dunkelheit meldet.'],
+      ['Ein Wechselrichter mit höherem Wirkungsgrad.', 'Ein Speicher oder eine regelbare Zusatzquelle.', 'Ein zweites Solarmodul gleicher Bauart am selben Platz.', 'Ein Solarmodul mit höherer Nennleistung.'],
       1,
-      'Ein zweites gleichartiges Modul liefert nachts ebenfalls nichts. Es braucht ein Element, das Energie zeitlich verschiebt (Speicher) oder unabhängig vom Licht liefert. Das ist der Grund, warum Versorgung als System betrachtet wird.',
+      'Ein zweites oder stärkeres Modul liefert nachts ebenfalls nichts, und ein besserer Wechselrichter hat dann nichts umzuwandeln. Es braucht ein Element, das Energie zeitlich verschiebt (Speicher) oder unabhängig vom Licht liefert. Das ist der Grund, warum Versorgung als System betrachtet wird.',
     ),
   ],
   'QUIZ:POWER:P-VS-E': [
@@ -399,9 +399,9 @@ const tests: Record<string, QuizTriple> = {
     ),
     q(
       'Ein Hersteller wirbt mit 98 % Wirkungsgrad für den Wechselrichter. Was sagt das über das Gesamtsystem?',
-      ['Das Gesamtsystem hat ebenfalls 98 %.', 'Nur etwas über diese Stufe; der Gesamtwirkungsgrad ist das Produkt aller Stufen.', 'Es sagt aus, dass die Batterie verlustfrei arbeitet.', 'Es zeigt, dass das Solarmodul 98 % des Lichts nutzt.'],
+      ['Das Gesamtsystem hat ebenfalls 98 % Wirkungsgrad.', 'Der Wert gilt nur für diese eine Stufe der Kette.', 'Das Gesamtsystem verliert höchstens 2 % der Energie.', 'Das Solarmodul nutzt 98 % des einfallenden Lichts.'],
       1,
-      'Ein hoher Wert in einer Stufe sagt nichts über die anderen. Die Systemgrenze muss festgelegt werden, bevor man von „Wirkungsgrad“ spricht.',
+      'Ein hoher Wert in einer Stufe sagt nichts über die anderen; der Gesamtwirkungsgrad ist das Produkt aller Stufen. Die Systemgrenze muss festgelegt werden, bevor man von „Wirkungsgrad“ spricht.',
     ),
     q(
       'Eine Kette hat Solarmodul 20 %, Wechselrichter 90 %, Batterie 90 %. Eine Verbesserung um 10 Prozentpunkte ist an jeder Stelle möglich (Wechselrichter und Batterie nur bis 100 %). Welche Stufe verbessert den Gesamtwirkungsgrad am stärksten?',
@@ -419,15 +419,15 @@ const tests: Record<string, QuizTriple> = {
     ),
     q(
       'Ein Habitat hat 6 kW Dauerlast (144 kWh/Tag). Die Solaranlage liefert 100 kWh/Tag. Löst eine größere Batterie das Problem?',
-      ['Ja, eine ausreichend große Batterie gleicht jedes Defizit aus.', 'Nein, eine Batterie verschiebt nur Energie; die Tagesbilanz von −44 kWh muss durch eine regelbare Quelle oder weniger Verbrauch ausgeglichen werden.', 'Ja, Batterien erzeugen zusätzliche Energie.', 'Nein, weil Batterien nachts nie entladen werden können.'],
+      ['Ja, eine ausreichend große Batterie gleicht jedes Defizit aus.', 'Nein, denn jeden Tag fehlen weiterhin 44 kWh.', 'Ja, sofern sie tagsüber vollständig geladen wird.', 'Nein, denn Batterien liefern nachts keine Dauerlast.'],
       1,
-      'Speicher erzeugen keine Energie. Sie verschieben sie vom Überschuss in die Lücke. Wenn die Tagessumme negativ ist, leert sich jeder Speicher irgendwann.',
+      'Speicher erzeugen keine Energie. Sie verschieben sie vom Überschuss in die Lücke. Wenn die Tagessumme negativ ist (100 − 144 = −44 kWh), leert sich jeder Speicher irgendwann. Abhilfe schaffen mehr Erzeugung oder weniger Verbrauch.',
     ),
     q(
       'Zwei Solarfelder und zwei Batterien sind über denselben Wechselrichter angeschlossen. Wie robust ist die Versorgung?',
-      ['Sehr robust, weil alles doppelt vorhanden ist.', 'Nur begrenzt, weil der gemeinsame Wechselrichter ein Single Point of Failure ist.', 'Gar nicht, weil Batterien nicht redundant sein können.', 'Robuster als bei zwei getrennten Wechselrichtern.'],
+      ['Sehr robust, weil Felder und Batterien doppelt vorhanden sind.', 'Nur begrenzt, weil beide Pfade am selben Wechselrichter hängen.', 'Gar nicht, weil Batterien grundsätzlich nicht redundant sein können.', 'Robuster als bei zwei getrennten Wechselrichtern.'],
       1,
-      'Dopplung allein macht noch keine Redundanz. Fällt das gemeinsame Bauteil aus, fallen beide Pfade gleichzeitig aus. Unabhängige Pfade brauchen getrennte Komponenten.',
+      'Dopplung allein macht noch keine Redundanz. Der gemeinsame Wechselrichter ist ein Single Point of Failure: Fällt er aus, fallen beide Pfade gleichzeitig aus. Unabhängige Pfade brauchen getrennte Komponenten.',
     ),
   ],
 
