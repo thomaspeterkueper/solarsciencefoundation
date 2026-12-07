@@ -1,8 +1,0 @@
-{
-  "target": "KG",
-  "title": "BIO-L2-000003: Alt-Alias der Magnetobiologie-Freischaltung aus dem KXF-Export nehmen",
-  "reason": "NOXIA meldete nach der Prüfung zwei Schreibweisen derselben Freischaltung (EXT-NOXIA-SSF-20261204-002). Die NOXIA-Registry kennt nur UNL:NOX:research:magnetobiology-experiment-design. SSF liefert im Lernpfad nur noch diese Kennung, der KXF-Export führt daneben weiter UNL:NOX:RESEARCH:MAGNETOBIOLOGY-EXPERIMENT-DESIGN.",
-  "requested_change": "Prüfen, ob der Alt-Alias UNL:NOX:RESEARCH:MAGNETOBIOLOGY-EXPERIMENT-DESIGN in exports/kxf-learning-modules-0.1.json und exports/kxf-learning-paths-0.1.json (samt Quelldaten) noch gebraucht wird; wenn nicht, aus den unlocks von BIO-L2-000003 entfernen.",
-  "expected_result": "BIO-L2-000003 exportiert genau eine Magnetobiologie-Freischaltung in der Schreibweise der NOXIA-Registry.",
-  "priority": "low"
-}
