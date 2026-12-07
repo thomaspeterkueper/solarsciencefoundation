@@ -25,9 +25,9 @@ export default function SiteFooter() {
           </div>
           <div className="site-footer-group">
             <span>{isGerman ? 'Rechtliches' : 'Legal'}</span>
-            <Link href={`${prefix}/impressum`}>{isGerman ? 'Impressum' : 'Imprint'}</Link>
-            <Link href={`${prefix}/datenschutz`}>{isGerman ? 'Datenschutz' : 'Privacy'}</Link>
-            <Link href={`${prefix}/nutzungsbedingungen`}>{isGerman ? 'Nutzungsbedingungen' : 'Terms'}</Link>
+            <Link href="/imprint">{isGerman ? 'Impressum' : 'Imprint'}</Link>
+            <Link href="/legal/privacy">{isGerman ? 'Datenschutz' : 'Privacy'}</Link>
+            <Link href="/de/nutzungsbedingungen">{isGerman ? 'Nutzungsbedingungen' : 'Terms'}</Link>
             <Link href="/ki-transparenz">KI-Transparenz</Link>
           </div>
         </nav>

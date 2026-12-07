@@ -37,34 +37,30 @@ export default function NutzungsbedingungenPage() {
 
       <h2 style={styles.h2}>Urheberrecht</h2>
       <p style={styles.p}>
-        Alle Inhalte dieser Website — einschließlich Texte, Kursmaterialien, Grafiken
-        und Strukturen — sind urheberrechtlich geschützt. Vervielfältigung und
-        Verbreitung sind ohne ausdrückliche Genehmigung nicht gestattet. Zitate im
-        Rahmen wissenschaftlicher Arbeit sind unter Quellenangabe zulässig.
+        Inhalte dieser Website können urheberrechtlich geschützt sein. Gesetzliche
+        Nutzungsbefugnisse und ausdrücklich ausgewiesene Lizenzen bleiben unberührt.
       </p>
 
       <h2 style={styles.h2}>Haftung</h2>
       <p style={styles.p}>
-        Die Inhalte der Plattform werden sorgfältig gepflegt, Vollständigkeit und
-        Richtigkeit können jedoch nicht garantiert werden. Der Betreiber haftet nicht
-        für Schäden, die aus der Nutzung der Inhalte entstehen. Verweise auf externe
-        Seiten liegen außerhalb unseres Verantwortungsbereichs.
+        Für Haftung, Mängelrechte und Gewährleistung gelten die gesetzlichen Bestimmungen.
       </p>
 
       <h2 style={styles.h2}>Änderungen</h2>
       <p style={styles.p}>
-        Der Betreiber behält sich vor, diese Nutzungsbedingungen jederzeit zu ändern.
-        Es gilt jeweils die zum Zeitpunkt der Nutzung veröffentlichte Fassung.
+        Änderungen erfolgen unter Beachtung bestehender vertraglicher Pflichten und
+        gesetzlicher Informations-, Zustimmungs- und Beendigungsrechte.
       </p>
 
       <h2 style={styles.h2}>Anwendbares Recht</h2>
       <p style={styles.p}>
-        Es gilt das Recht der Bundesrepublik Deutschland.
-        Gerichtsstand ist Frankfurt am Main.
+        Es gilt deutsches Recht. Zwingende Verbraucherschutzbestimmungen des Staates
+        des gewöhnlichen Aufenthalts des Verbrauchers bleiben unberührt. Für die
+        gerichtliche Zuständigkeit gelten die gesetzlichen Vorschriften.
       </p>
 
       <p style={{ ...styles.p, marginTop: '2rem', fontSize: '0.85rem', color: 'var(--muted)' }}>
-        Stand: August 2026
+        Stand: 02.12.2026
       </p>
     </main>
   );

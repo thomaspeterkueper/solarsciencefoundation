@@ -46,7 +46,9 @@
     "tests/galileeFaithLearningPath.test.ts",
     "tests/galileeLawLearningPath.test.ts",
     "tests/playingCardsLearningPaths.test.ts",
-    "tests/atmosphericRefractionLearningPath.test.ts"
+    "tests/atmosphericRefractionLearningPath.test.ts",
+    "lib/legal.ts",
+    "tests/legal.test.ts"
   ],
   "exclude": [
     "node_modules"

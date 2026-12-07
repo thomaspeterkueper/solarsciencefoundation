@@ -8,7 +8,7 @@
  * Source: REQ-KG-LEGAL-ACCESS-20260710
  */
 
-const KG_RAW = 'https://raw.githubusercontent.com/thomaspeterkueper/kueper-knowledge-graph/main';
+import { legalSnapshot } from './legalSnapshot';
 const SITE_URL = 'https://solarsciencefoundation.vercel.app';
 
 export interface ImpressumData {
@@ -46,40 +46,9 @@ function resolveTemplate(text: string, impressum: ImpressumData): string {
     .replace(/\{\{\s*impressum\.updated\s*\}\}/g, impressum.updated);
 }
 
-async function fetchText(url: string) {
-  const response = await fetch(url, { next: { revalidate: 86400 } });
-  if (!response.ok) throw new Error(`Legal content request failed with HTTP ${response.status}`);
-  return response.text();
-}
-
-async function fetchJson<T>(url: string): Promise<T> {
-  const response = await fetch(url, { next: { revalidate: 86400 } });
-  if (!response.ok) throw new Error(`Legal registry request failed with HTTP ${response.status}`);
-  return response.json() as Promise<T>;
-}
-
 export async function fetchLegalContent(): Promise<LegalContent> {
-  const [impressumRaw, privacyRaw, termsRaw] = await Promise.all([
-    fetchJson<{ responsible?: { name?: string; address?: string; email?: string }; updated?: string }>(
-      `${KG_RAW}/registry/legal/impressum-master.json`
-    ),
-    fetchText(`${KG_RAW}/registry/legal/datenschutz.de.md`),
-    fetchText(`${KG_RAW}/registry/legal/terms.de.md`),
-  ]);
-
-  const impressum: ImpressumData = {
-    name: impressumRaw.responsible?.name?.trim() ?? '',
-    address: impressumRaw.responsible?.address?.trim() ?? '',
-    email: impressumRaw.responsible?.email?.trim() ?? '',
-    updated: impressumRaw.updated ?? '2026-07-10',
-  };
-
-  return {
-    impressum,
-    privacy: resolveTemplate(privacyRaw, impressum),
-    terms: resolveTemplate(termsRaw, impressum),
-    status: 'draft_productive',
-  };
+  const impressum: ImpressumData = { ...legalSnapshot.impressum.responsible, updated: legalSnapshot.impressum.updated };
+  return { impressum, privacy: resolveTemplate(legalSnapshot.privacy, impressum), terms: resolveTemplate(legalSnapshot.terms, impressum), status: 'draft_productive' };
 }
 
 export function buildConfirmSignupEmailText(info: LegalProjectInfo, locale: 'de' | 'en'): string {
@@ -131,13 +100,13 @@ export async function getLegalProjectInfo(): Promise<LegalProjectInfo> {
     return {
       projectName: 'Solar Science Foundation',
       operatorName: 'Thomas Peter Küper',
-      contactEmail: '',
-      postalAddress: '',
+      contactEmail: legalSnapshot.impressum.responsible.email,
+      postalAddress: legalSnapshot.impressum.responsible.address,
       websiteUrl: SITE_URL,
       imprintUrl: `${SITE_URL}/imprint`,
       privacyUrl: `${SITE_URL}/legal/privacy`,
       statusNote: 'Independent science learning project. Not an accredited institution or a legally incorporated foundation.',
-      updated: '2026-07-10',
+      updated: legalSnapshot.impressum.updated,
       source: 'ssf-fallback',
     };
   }

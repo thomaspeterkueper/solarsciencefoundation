@@ -7,7 +7,7 @@ export default function LocaleDocumentSync() {
   const pathname = usePathname() || '/';
 
   useEffect(() => {
-    const isGerman = pathname === '/de' || pathname.startsWith('/de/');
+    const isGerman = pathname === '/de' || pathname.startsWith('/de/') || pathname === '/imprint' || pathname === '/legal/privacy';
     document.documentElement.lang = isGerman ? 'de' : 'en';
   }, [pathname]);
 

@@ -1,10 +1,15 @@
 import { getLegalProjectInfo } from '../../lib/legal';
 
+export const metadata = {
+  title: 'Impressum | Solar Science Foundation',
+  description: 'Anbieterkennzeichnung und Kontakt zur Solar Science Foundation.',
+};
+
 export default async function ImprintPage() {
   const info = await getLegalProjectInfo();
 
   return (
-    <main className="legal-page">
+    <main className="legal-page" lang="de">
       <header className="ui-page-header">
         <div className="ui-container ui-container-narrow">
           <p className="ui-eyebrow">Legal</p>
@@ -17,16 +22,16 @@ export default async function ImprintPage() {
 
       <div className="ui-container ui-container-narrow legal-content">
         <section className="ui-card legal-card">
-          <h2>Angaben gemäß Anbieterkennzeichnung</h2>
+          <h2>Anbieterkennzeichnung gemäß § 5 DDG</h2>
           <p><strong>{info.projectName}</strong></p>
           <p>{info.statusNote}</p>
 
           <h2>Diensteanbieter und verantwortlich für den Inhalt</h2>
           <p>{info.operatorName}</p>
-          {info.postalAddress ? <p className="legal-preline">{info.postalAddress}</p> : <p className="legal-missing">Postanschrift ist im Knowledge Graph noch nicht veröffentlicht.</p>}
+          {info.postalAddress ? <p className="legal-preline">{info.postalAddress}</p> : null}
 
           <h2>Kontakt</h2>
-          {info.contactEmail ? <p>E-Mail: <a href={`mailto:${info.contactEmail}`}>{info.contactEmail}</a></p> : <p className="legal-missing">Kontaktadresse ist im Knowledge Graph noch nicht veröffentlicht.</p>}
+          {info.contactEmail ? <p>E-Mail: <a href={`mailto:${info.contactEmail}`}>{info.contactEmail}</a></p> : null}
           <p>Website: <a href={info.websiteUrl}>{info.websiteUrl}</a></p>
 
           <h2>Art des Angebots</h2>
@@ -41,8 +46,7 @@ export default async function ImprintPage() {
 
           <h2>Haftung für Inhalte</h2>
           <p>
-            Die Inhalte dieses Projekts werden mit Sorgfalt erstellt. Eine Gewähr für Richtigkeit,
-            Vollständigkeit und Aktualität kann dennoch nicht übernommen werden.
+            Die Inhalte dieses Projekts werden mit Sorgfalt erstellt. Für Haftung, Mängelrechte und Gewährleistung gelten die gesetzlichen Bestimmungen.
           </p>
 
           <h2>Haftung für Links</h2>
@@ -61,7 +65,7 @@ export default async function ImprintPage() {
           <p><a href="/legal/privacy">Datenschutzerklärung öffnen →</a></p>
 
           <p className="legal-meta">
-            Stand: {info.updated} · Quelle: {info.source === 'kxf' ? 'KUEPER Knowledge Graph' : 'SSF-Fallback'}
+            Stand: {info.updated}
           </p>
         </section>
       </div>
