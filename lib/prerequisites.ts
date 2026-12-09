@@ -47,6 +47,10 @@ type RawPrerequisite = {
   documentId?: unknown;
   document?: unknown;
   target?: unknown;
+  /** KG-Exportformat: Dokument (from) verlangt Wissensgebiet (to), Relation DOCUMENT_REQUIRES_DOMAIN. */
+  from?: unknown;
+  to?: unknown;
+  relation?: unknown;
   domainId?: unknown;
   knowledgeDomain?: unknown;
   domain?: unknown;
@@ -182,9 +186,13 @@ export async function getKnowledgeLevelScale() {
   ];
 }
 
-function normalisePrerequisite(item: RawPrerequisite): DocumentPrerequisite | null {
-  const documentId = asString(item.documentId) ?? asString(item.document) ?? asString(item.target);
-  const domainId = asString(item.domainId) ?? asString(item.knowledgeDomain) ?? asString(item.domain);
+export function normalisePrerequisite(item: RawPrerequisite): DocumentPrerequisite | null {
+  // Das KG exportiert Voraussetzungen als from/to-Kante (DOCUMENT_REQUIRES_DOMAIN).
+  const isDocumentEdge = item.relation === undefined || item.relation === 'DOCUMENT_REQUIRES_DOMAIN';
+  const documentId = asString(item.documentId) ?? asString(item.document) ?? asString(item.target)
+    ?? (isDocumentEdge ? asString(item.from) : null);
+  const domainId = asString(item.domainId) ?? asString(item.knowledgeDomain) ?? asString(item.domain)
+    ?? (isDocumentEdge ? asString(item.to) : null);
   const level = asLevel(item.level) ?? (domainId ? levelFromId(domainId) : null);
   if (!documentId || !domainId || !level) return null;
   const code = asString(item.code) ?? codeFromId(domainId);

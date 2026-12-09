@@ -403,3 +403,18 @@ img { display: block; max-width: 100%; }
   .section-row { display: block; }
   .fields-grid { grid-template-columns: 1fr; }
 }
+
+/* Research: Dokumentkarte (Hover per CSS, da die Seite eine Server-Komponente ist) */
+.research-doc-card {
+  border-radius: 16px;
+  padding: 32px 36px;
+  border: 1.5px solid var(--border);
+  background: var(--panel);
+  box-shadow: 0 4px 20px rgba(30,78,140,.06);
+  transition: box-shadow .2s, border-color .2s;
+  cursor: pointer;
+}
+.research-doc-card:hover {
+  box-shadow: 0 12px 40px rgba(30,78,140,.13);
+  border-color: var(--gold);
+}

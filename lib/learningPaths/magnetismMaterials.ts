@@ -11,7 +11,7 @@ export const magnetismMaterialsLearningPath: LearningPath = {
   suppliedBy: {
     knowledgeGraph: [
       'Kanonische Modul-IDs PHY-L1-000017 bis PHY-L1-000024',
-      'Abhaengigkeitskette und fachlicher Scope im KXF-Export'
+      'Abhängigkeitskette und fachlicher Scope im KXF-Export'
     ],
     kueperCom: [],
     overtimeArchive: [],
@@ -40,36 +40,36 @@ export const magnetismMaterialsLearningPath: LearningPath = {
       takeaway: 'Magnetische Eigenschaften entstehen aus mikroskopischen Momenten und ihrer kollektiven Ordnung im Material.',
       gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MAG-003' },
       sections: [
-        { id: 'EXPL:MAG-002', kind: 'explanation', title: 'Momente und Domaenen', summary: 'Magnetische Momente, Dia-, Para- und Ferromagnetismus sowie magnetische Domaenen.', depthPoints: 8 },
-        { id: 'QUIZ:MAG-002', kind: 'quiz', title: 'Quiz: Materialverhalten', summary: 'Dia-, Para- und Ferromagnetismus sowie Domaenen einordnen.', depthPoints: 12 }
+        { id: 'EXPL:MAG-002', kind: 'explanation', title: 'Momente und Domänen', summary: 'Magnetische Momente, Dia-, Para- und Ferromagnetismus sowie magnetische Domänen.', depthPoints: 8 },
+        { id: 'QUIZ:MAG-002', kind: 'quiz', title: 'Quiz: Materialverhalten', summary: 'Dia-, Para- und Ferromagnetismus sowie Domänen einordnen.', depthPoints: 12 }
       ]
     },
     {
       id: 'UNIT:MAG-003',
       title: 'Weich- und hartmagnetische Werkstoffe',
       entryQuestion: 'Warum braucht ein Transformator einen anderen Magnetwerkstoff als ein Permanentmagnet?',
-      takeaway: 'Hysterese, Remanenz und Koerzitivfeldstaerke bestimmen, ob ein Werkstoff leicht ummagnetisierbar oder dauerhaft magnetisiert ist.',
+      takeaway: 'Hysterese, Remanenz und Koerzitivfeldstärke bestimmen, ob ein Werkstoff leicht ummagnetisierbar oder dauerhaft magnetisiert ist.',
       gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MAG-004' },
       sections: [
-        { id: 'EXPL:MAG-003', kind: 'explanation', title: 'Hysterese lesen', summary: 'Hysteresekurve, Remanenz, Koerzitivfeldstaerke und die funktionale Trennung weich- und hartmagnetischer Werkstoffe.', depthPoints: 10 },
+        { id: 'EXPL:MAG-003', kind: 'explanation', title: 'Hysterese lesen', summary: 'Hysteresekurve, Remanenz, Koerzitivfeldstärke und die funktionale Trennung weich- und hartmagnetischer Werkstoffe.', depthPoints: 10 },
         { id: 'QUIZ:MAG-003', kind: 'quiz', title: 'Quiz: Werkstoffwahl', summary: 'Transformator, Elektromagnet und Permanentmagnet passenden Werkstofftypen zuordnen.', depthPoints: 14 }
       ]
     },
     {
       id: 'UNIT:MAG-004',
       title: 'Permanentmagnete als Werkstoffe',
-      entryQuestion: 'Ist der staerkste Magnet automatisch der beste Magnet?',
+      entryQuestion: 'Ist der stärkste Magnet automatisch der beste Magnet?',
       takeaway: 'Ferrit, AlNiCo, SmCo und NdFeB sind Kompromisse aus magnetischer Leistung, Temperatur, Korrosion, Kosten und Rohstofflage.',
       gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MAG-005' },
       sections: [
         { id: 'EXPL:MAG-004', kind: 'explanation', title: 'Vier Magnetklassen', summary: 'Ferrit, AlNiCo, SmCo und NdFeB anhand technischer Auswahlkriterien vergleichen.', depthPoints: 10 },
-        { id: 'QUIZ:MAG-004', kind: 'quiz', title: 'Quiz: Permanentmagnete', summary: 'Magnetwerkstoffe fuer unterschiedliche Einsatzprofile auswaehlen.', depthPoints: 14 }
+        { id: 'QUIZ:MAG-004', kind: 'quiz', title: 'Quiz: Permanentmagnete', summary: 'Magnetwerkstoffe für unterschiedliche Einsatzprofile auswählen.', depthPoints: 14 }
       ]
     },
     {
       id: 'UNIT:MAG-005',
       title: 'Magnetismus und Temperatur',
-      entryQuestion: 'Wann verliert ein Magnet seine Wirkung — und kommt sie beim Abkuehlen zurueck?',
+      entryQuestion: 'Wann verliert ein Magnet seine Wirkung — und kommt sie beim Abkühlen zurück?',
       takeaway: 'Arbeitstemperatur, reversible Verluste und Curie-Temperatur sind verschiedene Grenzen eines Magnetwerkstoffs.',
       gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MAG-006' },
       sections: [
@@ -84,7 +84,7 @@ export const magnetismMaterialsLearningPath: LearningPath = {
       takeaway: 'Technische Eigenschaften entstehen aus Zusammensetzung, Mikrostruktur und Verarbeitung — nicht aus dem Elementnamen allein.',
       gate: { type: 'quiz_all_correct', unlocksUnitId: 'UNIT:MAG-007' },
       sections: [
-        { id: 'EXPL:MAG-006', kind: 'explanation', title: 'Die Werkstoffkette', summary: 'Rohstoff, Zusammensetzung, Mikrostruktur, Verarbeitung, Recycling und Bauteilfunktion als zusammenhaengende Prozesskette.', depthPoints: 12 },
+        { id: 'EXPL:MAG-006', kind: 'explanation', title: 'Die Werkstoffkette', summary: 'Rohstoff, Zusammensetzung, Mikrostruktur, Verarbeitung, Recycling und Bauteilfunktion als zusammenhängende Prozesskette.', depthPoints: 12 },
         { id: 'QUIZ:MAG-006', kind: 'quiz', title: 'Quiz: Prozesskette', summary: 'Einfluss von Verarbeitung und Mikrostruktur auf die Magnetfunktion einordnen.', depthPoints: 16 }
       ]
     },
@@ -103,10 +103,10 @@ export const magnetismMaterialsLearningPath: LearningPath = {
       id: 'UNIT:MAG-008',
       title: 'Fortgeschrittene magnetische Funktionen',
       entryQuestion: 'Welche magnetischen Effekte werden interessant, wenn klassische Permanentmagnete nicht mehr ausreichen?',
-      takeaway: 'Wirbelstroeme, Abschirmung, Magnetokalorik, Supraleitung und Flux Pinning erweitern Magnetismus zu einer Familie funktionaler Materialeffekte.',
+      takeaway: 'Wirbelströme, Abschirmung, Magnetokalorik, Supraleitung und Flux Pinning erweitern Magnetismus zu einer Familie funktionaler Materialeffekte.',
       sections: [
-        { id: 'EXPL:MAG-008', kind: 'explanation', title: 'Jenseits des Permanentmagneten', summary: 'Elektromagnete, Wirbelstroeme, magnetische Abschirmung, Magnetokalorik, Supraleitung und Flux Pinning als weiterfuehrende Funktionen.', depthPoints: 14 },
-        { id: 'QUIZ:MAG-008', kind: 'quiz', title: 'Abschlussquiz', summary: 'Magnetische Materialfunktionen auf physikalische Prinzipien und Werkstoffeigenschaften zurueckfuehren.', depthPoints: 20 }
+        { id: 'EXPL:MAG-008', kind: 'explanation', title: 'Jenseits des Permanentmagneten', summary: 'Elektromagnete, Wirbelströme, magnetische Abschirmung, Magnetokalorik, Supraleitung und Flux Pinning als weiterführende Funktionen.', depthPoints: 14 },
+        { id: 'QUIZ:MAG-008', kind: 'quiz', title: 'Abschlussquiz', summary: 'Magnetische Materialfunktionen auf physikalische Prinzipien und Werkstoffeigenschaften zurückführen.', depthPoints: 20 }
       ]
     }
   ]
