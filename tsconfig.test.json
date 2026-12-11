@@ -24,6 +24,7 @@
     "lib/learningInteractives.ts",
     "lib/learningPathRegistry.ts",
     "lib/experimentSemanticContracts.ts",
+    "lib/kgEntityIds.ts",
     "lib/learningPaths/**/*.ts",
     "tests/research-watch/**/*.ts",
     "tests/learningQuiz.test.ts",
@@ -47,7 +48,8 @@
     "tests/galileeLawLearningPath.test.ts",
     "tests/playingCardsLearningPaths.test.ts",
     "tests/atmosphericRefractionLearningPath.test.ts",
-    "tests/researchMethodsLearningPath.test.ts"
+    "tests/researchMethodsLearningPath.test.ts",
+    "tests/kgEntityIds.test.ts"
   ],
   "exclude": [
     "node_modules"

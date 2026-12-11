@@ -9,6 +9,7 @@ import { getSemanticExperimentId, resolveExperimentComponent } from '../componen
 import { buildUnlocks } from './progress';
 import { parseLearningQuiz } from './learningQuiz';
 import { pathAssessment } from './learningPathAssessment';
+import { kgEntityIds } from './kgEntityIds';
 
 export { pathAssessment };
 
@@ -113,7 +114,7 @@ function toNoxiaModule(module: Awaited<ReturnType<typeof getKxfLearningModules>>
     durationMinutes: didactic?.durationMinutes ?? module.durationMinutes,
     summary: module.summary,
     unlocks: module.unlocks,
-    sourceEntityIds: module.source.kxfEntityIds,
+    sourceEntityIds: kgEntityIds(module.source.kxfEntityIds),
     ssfUrl: `${site}/modules/${module.id}`,
     detailUrl: `${site}/api/noxia/modules/${encodeURIComponent(module.id)}`
   };
@@ -139,7 +140,7 @@ function toNoxiaPathModule(path: LearningPath): NoxiaKnowledgeModule {
     durationMinutes: Math.max(5, (path.units?.length ?? 1) * 7),
     summary: path.subtitle ?? '',
     unlocks: path.unlocks ?? [],
-    sourceEntityIds: path.suppliedBy?.knowledgeGraph ?? [],
+    sourceEntityIds: kgEntityIds(path.suppliedBy?.knowledgeGraph),
     ssfUrl: `${site}/learning-paths/${encodeURIComponent(path.id)}`,
     detailUrl: `${site}/api/noxia/modules/${encodeURIComponent(id)}`
   };

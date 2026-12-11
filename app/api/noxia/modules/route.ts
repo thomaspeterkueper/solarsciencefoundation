@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { registeredLearningPaths } from '../../../../lib/learningPathRegistry';
+import { kgEntityIds } from '../../../../lib/kgEntityIds';
 
 /**
  * GET /api/noxia/modules
@@ -40,7 +41,7 @@ export async function GET(_req: NextRequest) {
       durationMinutes,
       summary:         p.subtitle ?? '',
       unlocks,
-      sourceEntityIds: p.suppliedBy?.knowledgeGraph ?? [],
+      sourceEntityIds: kgEntityIds(p.suppliedBy?.knowledgeGraph),
       ssfUrl:          `https://solarsciencefoundation.vercel.app/learning-paths/${encodeURIComponent(p.id)}`,
       detailUrl:       `https://solarsciencefoundation.vercel.app/api/noxia/modules/${encodeURIComponent(p.kxfModuleId ?? p.sourceModuleId ?? p.id)}`,
       status:          p.status,
