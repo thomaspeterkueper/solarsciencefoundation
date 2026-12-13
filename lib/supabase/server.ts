@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { SSF_DB_SCHEMA } from './schema';
 
 function getPublicSupabaseConfig() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -15,12 +16,13 @@ function getPublicSupabaseConfig() {
 
 export function createServerSupabaseClient() {
   const { url, publicKey } = getPublicSupabaseConfig();
-  return createClient(url, publicKey);
+  return createClient(url, publicKey, { db: { schema: SSF_DB_SCHEMA } });
 }
 
 export function createUserScopedSupabaseClient(accessToken: string) {
   const { url, publicKey } = getPublicSupabaseConfig();
   return createClient(url, publicKey, {
+    db: { schema: SSF_DB_SCHEMA },
     global: {
       headers: {
         Authorization: `Bearer ${accessToken}`

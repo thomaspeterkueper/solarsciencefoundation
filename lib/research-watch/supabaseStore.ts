@@ -25,7 +25,8 @@ export class StoreError extends Error {
 }
 
 export class SupabaseEvidenceStore implements EvidenceStore {
-  constructor(private readonly supabase: SupabaseClient) {}
+  // Schema "ssf" im KG-Projekt (seit 13.12.2026), siehe lib/supabase/schema.ts
+  constructor(private readonly supabase: SupabaseClient<any, any, any>) {}
 
   async findByIdentityKeys(keys: string[]): Promise<EvidenceRecord | null> {
     if (keys.length === 0) return null;

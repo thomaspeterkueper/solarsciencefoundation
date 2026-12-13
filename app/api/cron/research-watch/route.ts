@@ -19,6 +19,7 @@
 
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
+import { SSF_DB_SCHEMA } from '@/lib/supabase/schema';
 import { verifyCronSecret } from '@/lib/cronSecret'
 import { runResearchWatch } from '@/lib/research-watch/engine'
 import { MemoryEvidenceStore } from '@/lib/research-watch/store'
@@ -31,7 +32,8 @@ const DRY_RUN = process.env.RESEARCH_WATCH_DRY_RUN !== 'false'
 function getServiceClient() {
   return createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!
+    process.env.SUPABASE_SERVICE_ROLE_KEY!,
+    { db: { schema: SSF_DB_SCHEMA } }
   )
 }
 
