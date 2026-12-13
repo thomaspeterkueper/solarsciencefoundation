@@ -139,6 +139,8 @@ img { display: block; max-width: 100%; }
   box-shadow: none;
 }
 .nav a.nav-login:hover { background: rgba(30,78,140,.06); color: var(--navy-2); border-color: rgba(30,78,140,.42); }
+.nav .nav-logout { background: none; border: 0; padding: 6px 4px; color: var(--steel); font-size: 13px; cursor: pointer; }
+.nav .nav-logout:hover { color: var(--navy-2); text-decoration: underline; }
 .mobile-menu-button {
   display: none;
   align-items: center;
@@ -166,14 +168,17 @@ img { display: block; max-width: 100%; }
   padding: 12px;
   z-index: 200;
 }
-.mobile-menu a {
+.mobile-menu a,
+.mobile-menu button {
   display: block;
   padding: 12px 13px;
   border-radius: 9px;
   color: var(--navy);
   font-weight: 600;
 }
-.mobile-menu a:hover { background: var(--soft); color: var(--navy-2); }
+.mobile-menu button { background: none; border: 0; width: 100%; text-align: left; font-family: inherit; font-size: inherit; cursor: pointer; }
+.mobile-menu a:hover,
+.mobile-menu button:hover { background: var(--soft); color: var(--navy-2); }
 .nav .sep { color: var(--border); }
 
 /* ── Buttons ── */
@@ -388,7 +393,8 @@ img { display: block; max-width: 100%; }
   .nav-utility { padding-left: 0; gap: 10px; }
   .nav-utility > .nav-noxia,
   .nav-utility > .lang-switcher,
-  .nav-utility > .nav-login { display: none; }
+  .nav-utility > .nav-login,
+  .nav-utility > .nav-logout { display: none; }
   .mobile-menu-button { display: inline-flex; }
   .mobile-menu { display: block; }
   .container { padding: 0 22px; }

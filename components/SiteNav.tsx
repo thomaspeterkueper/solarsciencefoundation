@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
+import { createBrowserSupabaseClient } from '../lib/supabase/client';
 
 function toGermanPath(pathname: string): string {
   if (pathname === '/') return '/de';
@@ -18,6 +19,31 @@ function toEnglishPath(pathname: string): string {
 
 export default function SiteNav({ mode = 'main' }: { mode?: 'main' | 'utility' }) {
   const [open, setOpen] = useState(false);
+  const [signedIn, setSignedIn] = useState(false);
+  const router = useRouter();
+
+  // Anmeldestatus anzeigen (Sitzung liegt im Browser, @supabase/supabase-js)
+  useEffect(() => {
+    let supabase: ReturnType<typeof createBrowserSupabaseClient>;
+    try {
+      supabase = createBrowserSupabaseClient();
+    } catch {
+      return;
+    }
+    void supabase.auth.getSession().then(({ data }) => setSignedIn(Boolean(data.session)));
+    const { data: listener } = supabase.auth.onAuthStateChange((_event, session) => setSignedIn(Boolean(session)));
+    return () => listener.subscription.unsubscribe();
+  }, []);
+
+  async function signOut() {
+    try {
+      await createBrowserSupabaseClient().auth.signOut();
+    } finally {
+      setSignedIn(false);
+      setOpen(false);
+      router.refresh();
+    }
+  }
   const pathname = usePathname() || '/';
   const isGerman = pathname === '/de' || pathname.startsWith('/de/');
   const prefix = isGerman ? '/de' : '';
@@ -31,6 +57,8 @@ export default function SiteNav({ mode = 'main' }: { mode?: 'main' | 'utility' }
         participate: 'Mitwirken',
         foundation: 'Stiftung',
         login: 'Anmelden',
+        account: 'Mein Fortschritt',
+        logout: 'Abmelden',
         lang: 'DE'
       }
     : {
@@ -41,6 +69,8 @@ export default function SiteNav({ mode = 'main' }: { mode?: 'main' | 'utility' }
         participate: 'Participate',
         foundation: 'Foundation',
         login: 'Sign in',
+        account: 'My progress',
+        logout: 'Sign out',
         lang: 'EN'
       };
 
@@ -60,7 +90,14 @@ export default function SiteNav({ mode = 'main' }: { mode?: 'main' | 'utility' }
           <span aria-hidden="true">◉</span>
           <Link href={languageHref} className="mono">{labels.lang}⌄</Link>
         </span>
-        <Link href={`${prefix}/login`} className="nav-login">{labels.login}</Link>
+        {signedIn ? (
+          <>
+            <Link href={`${prefix}/progress`} className="nav-login">{labels.account}</Link>
+            <button type="button" className="nav-logout mono" onClick={() => void signOut()}>{labels.logout}</button>
+          </>
+        ) : (
+          <Link href={`${prefix}/login`} className="nav-login">{labels.login}</Link>
+        )}
         <button className="mobile-menu-button" type="button" aria-expanded={open} aria-controls="ssf-mobile-menu" onClick={() => setOpen((value) => !value)}>
           <span aria-hidden="true">☰</span>
           <span>{open ? labels.close : labels.menu}</span>
@@ -72,7 +109,14 @@ export default function SiteNav({ mode = 'main' }: { mode?: 'main' | 'utility' }
             ))}
             <a href="https://noxiagame.vercel.app" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>NOχ¹Δ ↗</a>
             <Link href={languageHref} onClick={() => setOpen(false)}>◉ {labels.lang}⌄</Link>
-            <Link href={`${prefix}/login`} onClick={() => setOpen(false)}>{labels.login}</Link>
+            {signedIn ? (
+              <>
+                <Link href={`${prefix}/progress`} onClick={() => setOpen(false)}>{labels.account}</Link>
+                <button type="button" onClick={() => void signOut()}>{labels.logout}</button>
+              </>
+            ) : (
+              <Link href={`${prefix}/login`} onClick={() => setOpen(false)}>{labels.login}</Link>
+            )}
           </div>
         )}
       </nav>
