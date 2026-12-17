@@ -49,6 +49,7 @@
     "tests/playingCardsLearningPaths.test.ts",
     "tests/atmosphericRefractionLearningPath.test.ts",
     "tests/researchMethodsLearningPath.test.ts",
+    "tests/radiotrophicFungiLearningPath.test.ts",
     "tests/kgEntityIds.test.ts"
   ],
   "exclude": [
