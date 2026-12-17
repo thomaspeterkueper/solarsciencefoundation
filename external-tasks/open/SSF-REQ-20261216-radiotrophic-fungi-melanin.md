@@ -25,3 +25,8 @@ Lernpfad (Vorschlag) mit Evidenzstufen und Jahreszahlen:
    - „Radiosynthese“ als Hypothese kennzeichnen.
 
 Correct the narrative „Pilz frisst Strahlung und schützt Astronauten“. Nicht als neue Entdeckung darstellen: Die Befunde stammen von 2007 bzw. 2020/2022.
+
+## Umsetzung (2026-12-17)
+- Lernpfad `PATH:SSF:RADIOTROPHIC-FUNGI-0001` in `lib/learningPaths/radiotrophicFungi.ts` (Prototyp, 5 Units, 15 Quizfragen, keine Spiel-Freischaltung), registriert in `lib/learningPathRegistry.ts`.
+- Test `tests/radiotrophicFungiLearningPath.test.ts`, in `tsconfig.test.json` eingetragen; voller Testlauf 154/154 grün.
+- Entwurf ChatGPT, Prüfung und Kürzung Claude. Offen: Sichtprüfung im Frontend; KG-Konzepte (EXT-NOXIA-KG-20261216-001).
