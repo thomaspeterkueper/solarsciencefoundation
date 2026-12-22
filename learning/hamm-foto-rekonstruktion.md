@@ -1,7 +1,7 @@
 # Lernpfad-Entwurf: Was verrät uns ein altes Foto – und was nicht?
 
-**Erstfassung:** 2026-12-22 · **Letzte Überarbeitung:** 2026-12-22 · **Version:** 0.1  
-**Status:** Authoring-Prototyp (nicht als aktiver Lernpfad registriert); SSF #136. KG: [Dossier](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/research/hamm-mumienverein/README.md), [Entitätsregister](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/exports/entity-registry-history-hamm-0.1.json) (KG-PR #495).
+**Erstfassung:** 2026-12-22 · **Letzte Überarbeitung:** 2026-12-22 · **Version:** 0.2  
+**Status:** Authoring-Prototyp; native Registrierung als Prototyp, nicht als aktiver Lernpfad freigegeben. SSF #136. Modul: `HIS-L1-000002`, Pfad: `PATH:SSF:HIS-HAMM-REKONSTRUKTION-0001`. KG: [Dossier](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/research/hamm-mumienverein/README.md), [Entitätsregister](https://github.com/thomaspeterkueper/kueper-knowledge-graph/blob/main/exports/entity-registry-history-hamm-0.1.json) (KG-PR #495).
 
 **Zielgruppe:** ab ca. 14 Jahren, 25–35 Minuten. **Kompetenz:** Beobachtung, Schlussfolgerung, Hypothese und Rekonstruktion unterscheiden; neue Evidenz als Einschränkung von Hypothesen verstehen. Keine Freischaltung in NOXIA.
 
@@ -44,6 +44,6 @@ Transfer: Entwickle ein Mini-Dossier für ein verlorenes Gebäude anhand zweier 
 
 ## Freigabekriterien
 
-- KG- und KXF-Lernmodul-IDs/-Domänen für fachliches Lernen verbindlich abgleichen; keine fiktiven Modul- oder Unlock-IDs.
-- Native Lernpfadoberfläche, Quiz-Gates und Barrierefreiheit prüfen; Interaktion mit eigenen geometrischen SVGs oder CSS-Modellen, kein fremdes Bildmaterial.
+- KG/KXF-Modul und nativen Pfad mit kanonischer ID verknüpft; keine Gameplay-Unlocks.
+- Native Quiz-Gates automatisiert prüfen; Browser-/Barrierefreiheitstest und optionale eigene geometrische Visualisierung noch offen. Kein fremdes Bildmaterial.
 - Fachlich-didaktische Prüfung und Rechtefreigabe; erst dann als aktiven Pfad veröffentlichen.
