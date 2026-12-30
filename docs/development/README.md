@@ -42,11 +42,11 @@ Einstieg nach [`kueper-ecosystem/docs/development-checkpoints.md`](https://githu
 
 - Ziel: neue Lernmodule bzw. -pfade außerhalb der Chronomap-Reihe; jeder PR ist sein eigener Checkpoint.
 - Status: implementiert, nicht gemergt (Stand 26.11.2026).
-- Branch / PR: #95 (Dione), #94 (Knoblauch–Ingwer–Zitrone), #86 (schwebende Nanokugel), #84 (Kerntransmutation, Issue #83), #79 und #62 (Saturn-Hexagon), #61 und #60 (atmosphärische Refraktion, Issue #57); Lernbaustein ohne PR: [`docs/handoffs/OTA-225-physical-residual-vs-numerical-artifact.md`](../handoffs/OTA-225-physical-residual-vs-numerical-artifact.md).
+- Branch / PR: #95 (Dione), #94 (Knoblauch–Ingwer–Zitrone), #86 (schwebende Nanokugel), #84 (Kerntransmutation, Issue #83), #61 und #60 (atmosphärische Refraktion, Issue #57); Lernbaustein ohne PR: [`docs/handoffs/OTA-225-physical-residual-vs-numerical-artifact.md`](../handoffs/OTA-225-physical-residual-vs-numerical-artifact.md).
 - Letzte verifizierte Revision: Head-Commits laut GitHub am 26.11.2026.
 - Tests: `npm test` je PR.
 - Offene Schritte: die PRs selbst; Lernpfad-Requests in `external-tasks/open/`.
-- Risiken / offene Fragen: #62/#79 und #60/#61 behandeln jeweils dasselbe Thema – vor einem Merge klären, welcher PR weitergeführt wird.
+- Risiken / offene Fragen: #60/#61 behandeln dasselbe Thema – vor einem Merge klären, welcher PR weitergeführt wird. Saturn-Hexagon ist entschieden (30.12.2026): #79 gemergt (`23e12cb`), #62 abgelöst; der Lernkeim `content/modules/saturn-polygonal-jets.md` ist noch nicht registriert.
 - Abschlusskriterien: PR gemergt oder geschlossen; danach Zeile hier entfernen.
 - Maßgebliche Dokumente: PR-Beschreibungen, [`docs/SSF-LERNPFAD-TEMPLATE.md`](../SSF-LERNPFAD-TEMPLATE.md).
 

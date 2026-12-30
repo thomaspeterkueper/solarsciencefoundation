@@ -27,7 +27,7 @@ Do not delete distinct acceptance criteria when closing duplicates.
 - #54 exact-head review governance (draft)
 - #60 atmospheric refraction learning journey
 - #61 KG-grounded NOXIA experiment (draft)
-- #62 Saturn hexagon
+- #62 Saturn hexagon — superseded by #79, merged 2026-12-30
 
 All five were reported non-mergeable at triage time. Rebase/conflict investigation and exact-head checks precede merging. #54 requires a separate governance decision to enable enforcement. Do not merge or activate by inference.
 

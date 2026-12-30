@@ -1,6 +1,6 @@
 # Saturn Hexagon: Why can a jet become polygonal?
 
-Status: learning-path seed
+Status: learning-path seed – not registered as a module or learning path, no KG mapping yet
 
 ## Learning outcome
 Learners can distinguish an observed atmospheric structure from laboratory analogues and competing dynamical explanations.
@@ -28,4 +28,12 @@ Given an observed six-fold pattern and a laboratory experiment producing a hexag
 ## NOXIA transfer
 Completion teaches atmospheric-model comparison. It must not automatically unlock a claim that Saturn's hexagon has been 'solved'.
 
-Sources: NASA Cassini; Aguiar et al. 2010; Espa & Lacorata 2026; Johnson 2026; exact Lagrangian perturbation study 2026.
+## Sources
+
+Existence and bibliographic data of S2–S5 checked in OpenAlex on 2026-12-30; full texts not reviewed.
+
+- S1: NASA, Cassini, Saturn's hexagon in motion – https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion/ (link taken from kueper-knowledge-graph #150, not re-opened)
+- S2 (laboratory analogue): Barbosa Aguiar et al., *A laboratory model of Saturn's North Polar Hexagon*, Icarus (2010) – https://doi.org/10.1016/j.icarus.2009.10.022
+- S3 (laboratory analogue): Espa & Lacorata, *Self-Organized Hexagon-Shaped Jets in Rotating Fluid Experiments*, JGR Space Physics 131 (2026) – https://doi.org/10.1029/2025JA034520
+- S4 (model): R. S. Johnson, *Saturn's hexagon: a nonlinear dynamical theory in the thin-shell approximation*, Monatshefte für Mathematik (2026) – https://doi.org/10.1007/s00605-026-02181-7
+- S5 (model): T. Li, J. Wang, *Exact Lagrangian solution and short-wavelength perturbations for Saturn's hexagonal circumpolar jet rotating westward*, Chinese Journal of Physics (2026) – https://doi.org/10.1016/j.cjph.2026.06.011
