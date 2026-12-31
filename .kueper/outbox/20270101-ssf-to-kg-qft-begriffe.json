@@ -1,0 +1,11 @@
+{
+  "target": "KG",
+  "title": "Begriffe für Quantenfeldtheorie, Gittereichtheorie und Quantensimulation prüfen und registrieren",
+  "reason": "Das Curriculum docs/QFT-SIMULATION-CURRICULUM.md in solarsciencefoundation braucht kanonische Kennungen. Vorhanden sind KD:PHYS-QM:N2, KD:PHYS-EM:N2 und KD:PHYS-PARTICLE:N2; für die folgenden Themen wurden unter entities/ keine Einträge gefunden.",
+  "requested_change": "Bestand prüfen und fehlende Begriffe samt Voraussetzungen anlegen: klassisches Feld, zweite Quantisierung, Quantenfeldtheorie, Gitterfeldtheorie, Eichsymmetrie und Gaußsches Gesetz auf dem Gitter, Quantensimulation (analog, digital, hybrid), Qudit, Realzeitdynamik nach einem Quench, Fadenriss. Gezeigtes Experiment, theoretischer Rahmen und mögliche Anwendung getrennt halten. Quellen mit DOI stehen im Curriculum.",
+  "expected_result": "Kennungen und Voraussetzungsbeziehungen, auf die SSF ab Stufe 5 verweisen kann, oder ein Hinweis auf bereits passende Einträge.",
+  "priority": "medium",
+  "parent_task": "EXT-SSF-NOXIA-20260928-QFT-SIMULATION-CURRICULUM",
+  "depth": 1,
+  "affects": ["KG", "SSF"]
+}
