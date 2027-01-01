@@ -70,6 +70,7 @@ import PowerEnergyExperiment from './PowerEnergyExperiment';
 import EnergyFlowExperiment from './EnergyFlowExperiment';
 import HabitatPowerExperiment from './HabitatPowerExperiment';
 import PowerRedundancyExperiment from './PowerRedundancyExperiment';
+import GridBottleneckExperiment from './GridBottleneckExperiment';
 import PolarityExperiment from './PolarityExperiment';
 import HydrogenBondExperiment from './HydrogenBondExperiment';
 import OsmosisExperiment from './OsmosisExperiment';
@@ -86,6 +87,7 @@ const registry: Record<string, ExperimentDefinition> = {
   'EXP:POWER:FLOW': { component: EnergyFlowExperiment, modelType: 'interactive-model', concepts: ['CON:ENG:energy-conversion-chain','CON:ENG:generation-efficiency'] },
   'EXP:POWER:HABITAT': { component: HabitatPowerExperiment, modelType: 'simulation', concepts: ['CON:ENG:generation-profile','CON:ENG:electrical-generation-balance'] },
   'EXP:POWER:REDUNDANCY': { component: PowerRedundancyExperiment, modelType: 'simulation', concepts: ['CON:ENG:storage-grid-redundancy'] },
+  'EXP:GRID:BOTTLENECK': { component: GridBottleneckExperiment, modelType: 'interactive-model', concepts: ['CON:L1:deliverable-power','CON:L1:grid-congestion','CON:L1:curtailment'] },
   'EXP:POLARITAET': { component: PolarityExperiment, modelType: 'interactive-model' },
   'EXP:HBRUECKEN': { component: HydrogenBondExperiment, modelType: 'interactive-model' },
   'EXP:OSMOSE': { component: OsmosisExperiment, modelType: 'interactive-model' },
