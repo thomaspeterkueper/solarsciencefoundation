@@ -53,6 +53,7 @@
     "tests/hammReconstructionLearningPath.test.ts",
     "tests/radiotrophicFungiLearningPath.test.ts",
     "tests/energyGridCapacityLearningPath.test.ts",
+    "tests/connectednessRecoveryLearningPath.test.ts",
     "tests/kgEntityIds.test.ts"
   ],
   "exclude": [
