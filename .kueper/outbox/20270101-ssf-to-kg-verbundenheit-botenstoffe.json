@@ -1,0 +1,11 @@
+{
+  "target": "KG",
+  "title": "Begriffe zu Oxytocin, Dopamin, Glutamat, GABA und sozialer Inferenz prüfen und registrieren",
+  "reason": "Der SSF-Lernpfad PATH:SSF:MED-CONNECTEDNESS-RECOVERY-0001 nutzt die 13 passenden Begriffe aus exports/ontology-recovery-connectedness-0.1.json. Für die Kapitel 1 und 2 fehlen dort Kennungen zu den Botenstoffen und zur sozialen Inferenz; in exports/ wurden keine gefunden.",
+  "requested_change": "Bestand prüfen und fehlende Begriffe anlegen: Oxytocin, Dopamin, Glutamat, GABA, Rezeptorbindung, neuronaler Netzwerkzustand, soziale Inferenz, psychotische Störung. Außerdem eine kanonische Modulkennung für den Lernpfad vergeben (bisher lokal: LRN:SSF:LOCAL-CONNECTEDNESS-RECOVERY). Korrelation, Mechanismus, Erleben und Beziehung getrennt halten. Quellen mit DOI stehen in lib/learningPaths/connectednessRecovery.ts.",
+  "expected_result": "Kennungen, auf die der Lernpfad verweisen kann, und eine Modulkennung, oder ein Hinweis auf bereits passende Einträge.",
+  "priority": "low",
+  "parent_task": "SSF-20260929-connectedness-clozapine-learning-path",
+  "depth": 1,
+  "affects": ["KG", "SSF"]
+}
