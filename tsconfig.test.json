@@ -25,6 +25,7 @@
     "lib/learningPathRegistry.ts",
     "lib/experimentSemanticContracts.ts",
     "lib/kgEntityIds.ts",
+    "lib/gridCapacity.ts",
     "lib/learningPaths/**/*.ts",
     "tests/research-watch/**/*.ts",
     "tests/learningQuiz.test.ts",
@@ -51,6 +52,7 @@
     "tests/researchMethodsLearningPath.test.ts",
     "tests/hammReconstructionLearningPath.test.ts",
     "tests/radiotrophicFungiLearningPath.test.ts",
+    "tests/energyGridCapacityLearningPath.test.ts",
     "tests/kgEntityIds.test.ts"
   ],
   "exclude": [

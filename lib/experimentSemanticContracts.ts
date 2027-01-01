@@ -6,6 +6,7 @@ export const CRITICAL_EXPERIMENT_CONTRACTS = {
   'EXP:POWER:FLOW': 'EnergyFlowExperiment',
   'EXP:POWER:HABITAT': 'HabitatPowerExperiment',
   'EXP:POWER:REDUNDANCY': 'PowerRedundancyExperiment',
+  'EXP:GRID:BOTTLENECK': 'GridBottleneckExperiment',
   'EXP:GEHAEUSE-SANDGUSS': 'GearboxCastingExperiment',
   'EXP:GETRIEBE-MONTAGE': 'GearboxAssemblyExperiment',
   'EXP:REZEPTE:EI-BINDET': 'EggSetExperiment',
